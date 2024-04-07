@@ -40,7 +40,7 @@ The board itself is called a Remora1 - Remora version 1. Our first prototype was
 
 If you don't understand any aspect of this please ask. We know its alot of information. Do not be shy - there are no silly questions - we are all here to learn.
 
-The best place to ask is the [ESCape32 Discord server](https://discord.gg/fCuSxaQuJD). 
+The best place to ask is the [ESCape32 Discord server](https://discord.gg/vSEcgavYkf). 
 
 # Github Repo Organization
 
