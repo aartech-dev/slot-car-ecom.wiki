@@ -100,7 +100,7 @@ Note: the CMake is configured to use the gnu arm cross compiler and it assumes i
 
 Once we get past some initial testing, if you want one of these - you have a few choices, namely:
 
-  1. Ask us (nicely) for one.
+  1. [Buy one from us.](https://aart.dev)
   2. Make one yourself.
   3. And hopefully sometime in the future - call your favorite slot car parts vendor - maybe Betta in the UK, and maybe do-slot in Germany and in the USA(?)
 
