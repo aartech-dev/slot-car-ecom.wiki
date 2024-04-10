@@ -133,12 +133,12 @@ We have provided the bootloader binary and a couple of different builds of the d
 In the bin directory you'll find the following binaries: 
 
     BOOT3_PA2_XF-rev2.bin     
-    REMORA_198_2178-rev10.bin    
-    REMORA_324_1800-rev10.bin   
-    REMORA_324_1800-rev10.bin    
-    REMORA_369_2178-rev10.bin   
-    REMORA_396_1803-rev10.bin    
-    REMORA_540_1803-rev10.bin    
+    REMORA_198_2178-rev11.bin    
+    REMORA_324_1800-rev11.bin   
+    REMORA_324_1800-rev11.bin    
+    REMORA_369_2178-rev11.bin   
+    REMORA_396_1803-rev11.bin    
+    REMORA_540_1803-rev11.bin    
  
 They are all built on Linux from the latest ESCape32 sources. 
 
@@ -159,9 +159,9 @@ For the firmware:
 
 The firmware build is more complex, there's an explanation below which describes the parameters, there is a complete description of all the build options on the [ESCape32 WiKi](https://github.com/neoxic/ESCape32/wiki/BuildOptions).
 
-All the binaries are built from sources for ESCape32 and have no sofware added DEAD_TIME, which introduces a slight delay in switching. Dead time is delegated to the hardware. If you wish to test with dead time (which we know is unnecessary) please build your own or ask us for a build with a specific setting.
+All the binaries are built from sources for ESCape32 and have no software added DEAD_TIME, which introduces a slight delay in switching. Dead time is delegated to the hardware. If you wish to test with dead time (which we know is unnecessary) please build your own or ask us for a build with a specific setting.
 
-The names of the binaries indicate the ANALOG_MIN and ANALOG_MAX values with which they were built. Refer to the [braking discussion below]( https://github.com/adrianblakey/slot-car-ecom/blob/main/README.md#notes-on-braking) in making your choice. The Ramora shall be supplied fully flashed and eady to go with the best choice based on our testing. Should you want to try something else, pick one of the above, download it and use the WiFi Link to upload a new binary. All of them have 100% duty cycle and no ramping. Use the WiFi Link to set specific parameter values to suit your precise needs.
+The names of the binaries indicate the ANALOG_MIN and ANALOG_MAX values with which they were built. Refer to the [braking discussion below]( https://github.com/adrianblakey/slot-car-ecom/blob/main/README.md#notes-on-braking) in making your choice. The Ramora shall be supplied fully flashed and ready to go with the best choice based on our testing. Should you want to try something else, pick one of the above, download it and use the WiFi Link to upload a new binary. All of them have 100% duty cycle and no ramping. Use the WiFi Link to set specific parameter values to suit your precise needs.
 
 Note: The firmware has NOT been compiled with the "ANALOG" option so that the board and ESCape32 can be configured either by connecting a computer serial interface, or a WiFi "dongle" to the signal pins.
 
@@ -190,11 +190,11 @@ In ESCape32/boot/CMakeLists.txt
 
 In ESCape32/CMakeLists.txt  
 
-    add_target(REMORA AT32F421 DEAD_TIME=0 COMP_MAP=123 ANALOG_PIN=6 ARM=0 VOLUME=0 INPUT_MODE=1 IO_AUX ANALOG_MIN=200 ANALOG_MAX=2218)  
+    add_target(REMORA AT32F421 DEAD_TIME=0 COMP_MAP=123 ANALOG_PIN=6 ARM=0 VOLUME=0 INPUT_MODE=1 IO_AUX ANALOG_MIN=200 ANALOG_MAX=2218 FULL_DUTY)  
 
 ***Do not alter the build string for the bootloader.***
 
-***Do not alter the COMP_MAP, ANALOG_PIN, ARM, VOLUME, INPUT_MODE, IO_AUX parameters for the firmware.***
+***Do not alter the DEAD_TIME, COMP_MAP, ANALOG_PIN, ARM, VOLUME, INPUT_MODE, IO_AUX parameters for the firmware.***
 
 ## Duty Cycle Ramping and Drag Brake
 
@@ -202,9 +202,9 @@ The ANALOG_MIN value sets the voltage below which the drag brake takes effect an
 
 There will be a quadratic throttle curve when both voltage level and pwm duty cycle are applied. For example: motor voltage is 1/4 at 1/2 "throttle" voltage.
 
-The drag brake determines the duty cycle of the eneergized phases when the analog voltage drops below ANALOG_MIN. In effect the phases act like a brake, how much of this is applied is determined by the duty drag setting.
+The drag brake determines the duty cycle of the energized phases when the analog voltage drops below ANALOG_MIN. In effect the phases act like a brake, how much of this is applied is determined by the duty drag setting.
 
-The duty drag is set by default in the firmware to 0 and is an alterable parameter that can be set by means of the WiFi dongle or command line.
+The duty drag is set by default in the firmware to 0 and is an alterable parameter that can be set by means of the WiFi dongle or command line. It determines the percentage duty cycle of the drag brake that is applied when the voltage drops below ANALOG_MIN.
 
 The calculated and measured voltage to which the circuit will operate down to is 1.1VDC. The calculated and measured starting voltage is 1.3VDC. These voltages are a result of adding the buck booster circuit to the board.
 
@@ -214,8 +214,8 @@ Therefore if it's important to be able to set the drag brake to something other 
 
 Calculating the ANALOG_MIN/MAX values: 
 
-  1) Let's assume the minimum input voltage is ~2.2VDC, and the maximum input voltage is 10VDC. This corresponds roughly at the low end to the smallest "useful" track voltage to get the motor running and where we want to start ramping up the duty cycle (dc), and below which we want to apply motor drag brakes. At the top end this is a track voltage at which we want to hit 100% duty cycle (we choose 10VDC not 12.4VDC say because often we run low voltage club race nights and still want 100% dc at this maximum voltage)
-  2) A 10K/2.2K ohm voltage divider circuit on the back EMF of each pole is used to detect the voltages in the mcu. Using the formula r2/(r1+r2), we get a factor of 2.2/(10 + 2.2) = .18 
+  1) Let's assume the minimum input voltage is ~2.2VDC, and the maximum input voltage is 10VDC. This corresponds roughly at the low end to the smallest "useful" track voltage to get the motor running and where we want to start ramping up the duty cycle (dc), and below which we want to apply motor drag brakes. At the top end this is a track voltage at which we want to hit 100% duty cycle (we choose 10VDC not 12.4VDC say because often we run low voltage club race nights and still want 100% dc at this maximum voltage)   
+  2) A 10K/2.2K ohm voltage divider circuit on the back EMF of each pole is used to detect the voltages in the mcu. Using the formula r2/(r1+r2), we get a factor of 2.2/(10 + 2.2) = .180   
   3) So 2.2VDC translates to 2.2 * .18 = 397mV, 10VDC translates to 10 * .18 = 1803mV on the voltage divider pin, so we'd set the following options:  
   
     ANALOG_MIN=397  
@@ -223,27 +223,27 @@ Calculating the ANALOG_MIN/MAX values:
 
 ## Options
 
-     REMORA = name of the binary  
-     AT32F421 = specify the Artery F421 mcu  
-     DEAD_TIME = microseconds to wait for the high/low side switching(?) 
-     COMP_MAP = Comparator map. Maps the A/B/C (U/V/W) phase back emf signals to mcu pins PA0, PA4, PA5, namely 1, 2, 3 
-     ANALOG_MIN = the voltage at which the pwm duty cycle starts ramping up, 200 is about 1.1VDC  
-     ANALOG_MAX = the voltage at which the duty cycle reaches 99% = 2218 is about 12.2VDC  
+     REMORA = name of the binary.    
+     AT32F421 = specify the Artery F421 mcu.  
+     DEAD_TIME = microseconds to wait in the firmware for the high/low side switching.  
+     COMP_MAP = Comparator map. Maps the A/B/C (U/V/W) phase back emf signals to mcu pins PA0, PA4, PA5, namely 1, 2, 3, 
+     ANALOG_MIN = the voltage at which the pwm duty cycle starts ramping up.  
+     ANALOG_MAX = the voltage at which the duty cycle reaches 99%.  
      ANALOG_PIN - assign analog throttle to pin 6 on the AT32F421 MCU.  
-     ARM=1  
+     ARM=1.  
      VOLUME=0 turn off sounds - the board does not have sound :-)  
-     INPUT_MODE=1 - Analog  
-     FREQ_MIN = lowest pwm frequency  
-     FREQ_MAX = highest pwm frequency  
+     INPUT_MODE=1 - Analog.  
+     FREQ_MIN = lowest pwm frequency.  
+     FREQ_MAX = highest pwm frequency.   
      DUTY_DRAG = duty cycle for braking, to enable say 70% dc, set this to 70. 
-     IO_AUX = detect whether on not full duplex signal IO
-     FULL_DUTY = enables access to 100% duty cycle
+     IO_AUX = detect whether on not full duplex signal IO.  
+     FULL_DUTY = enables access to 100% duty cycle.  
 
-The REMORA-REV1_0_198|368 binaries are built uing the following target in the CMakeLists.txt file
+The REMORA-REV1_0_198|368 binaries are built using the following target in the CMakeLists.txt file
 
     add_target(REMORA AT32F421 DEAD_TIME=66 COMP_MAP=123 ANALOG_PIN=6 ARM=0 VOLUME=0 INPUT_MODE=1 IO_AUX ANALOG_MIN=200 ANALOG_MAX=2218 FULL_DUTY)   
 
-The ANALOG_MIN is set to a minimum voltage of about 1.1v, which is below the voltage the board theoretically powers up. You'll note that ANALOG_MIN and ANALOG_MAX need to be compiled in to the firmware and are not setable parameters. 
+The ANALOG_MIN is set to a minimum voltage of about 1.1v, which is below the voltage the board theoretically powers up. You'll note that ANALOG_MIN and ANALOG_MAX need to be compiled in to the firmware and are not settable parameters. 
 
 If for example you want the eCom to always run at 100% duty cycle from its starting voltage with no ramp up in the duty cycle, then you need to attach a WiFi link dongle to set and save duty_min to 100, this is the first non-zero duty cycle. When throttle becomes non-zero (voltage above 1.1VDC in our case), it's applied after synchronization. If you wanted 100% throttle at every voltage, change throt_set=100. See https://github.com/neoxic/ESCape32/wiki/Settings#throt_set-0 Note: throt_set is the minimum throttle value in analog mode and it's what ANALOG_MIN translates to. When you set it to some non-zero value, you'll get that throttle value at ANALOG_MIN voltages and lower. 
 
@@ -263,7 +263,7 @@ Normally you can't disable arming (arm=0) in analog mode (unless you build with 
 
 ANALOG_PIN forces the firmware to sample analog throttle values on a different pin. By default, it's the same pin, e.g. PA2 or PA6. However in our case, PA2 is digital input and PA6 is analog. Since they are separated, there's no aforementioned problem, hence no there is no restriction on arming.
 
-The FULL_DUTY build opton allows you to set DUTY_MIN to 100% so that you can run at full 100% duty at any input voltage (once the start-up is completed). If you then set DAMP=ON, TIMING=4, FREQ_MIN=24, FREQ_MAX=24 the increase in speed at a 5V supply, compared to firmware that is built without the FULL_DUTY opton, is about 0.3% higher.
+The FULL_DUTY build option allows you to set DUTY_MIN to 100% so that you can run at full 100% duty at any input voltage (once the start-up is completed). If you then set DAMP=ON, TIMING=4, FREQ_MIN=24, FREQ_MAX=24 the increase in speed at a 5V supply, compared to firmware that is built without the FULL_DUTY opton, is about 0.3% higher.
 
 # Misc. Notes
 
@@ -275,7 +275,7 @@ The AT32F421 startup delay is measured at ~4.2ms.
 
 After startup, there's a little bit of extra time needed to switch clock source, lock PLL, calibrate ADC, etc. For the STM32G071, it all stays within about 1ms altogether. On the other hand, it takes another extra ~1ms for the AT32F421. Not too bad, but since there's an inevitable extra 4.2ms boot delay, it all comes down to ~5.5ms that Richard witnessed in his analysis.
 
-We chose the Artery F421 MCU because of its (low) cost and (high) speed so that we had a fast enough clock speed to commutate a 12 pole motor at very high rpm, say 180,000 rpm+. As motor technogology matures we might need to revist this decision and it's an obvious change to the design that should be fairly simple to make. If you do that, please contribute it back.
+We chose the Artery F421 MCU because of its (low) cost and (high) speed so that we had a fast enough clock speed to commutate a 12 pole motor at very high rpm, say 180,000 rpm+. As motor technology matures we might need to revisit this decision and it's an obvious change to the design that should be fairly simple to make. If you do that, please contribute it back.
 
 ## To Start a 10,000+K<sub>v</sub> Motor (say)
 
@@ -287,7 +287,7 @@ The default acceleration ramp, DUTY_RATE value is 25 (conservative 2.5%/ms) whic
 
 It's important that increased DUTY_SPUP has much less effect under load. In a real life situation, a motor with a relatively significant load simply can't reach maximum RPM in just 40ms. Increased acceleration ramping might speed it up a bit, but with a progressively diminishing effect, so care must be taken. On the other hand, too rapid a power increase often leads to desyncs in some bigger motors (not our case). That is why the default value of 2.5%/ms is somewhat conservative as a one size fits all value.
 
-Why would you want to override DUTY_SPUP? Is it not alright for a motor to sync on moderate power? Why and how would you want to override DUTY_RATE? Is it not alright for a motor to reach its maximum RPM in 40ms (with no load)? If it's not, then what time is okay? 30ms, 20ms? Do the calcualation and go from there.
+Why would you want to override DUTY_SPUP? Is it not alright for a motor to sync on moderate power? Why and how would you want to override DUTY_RATE? Is it not alright for a motor to reach its maximum RPM in 40ms (with no load)? If it's not, then what time is okay? 30ms, 20ms? Do the calculation and go from there.
 
 [This blog post](https://www.miniquadtestbench.com/brushless-drive-and-esc-basics.html) is a good primer and might provide some more insight. 
 
@@ -409,7 +409,7 @@ Before you flash the device connect the device to your computer using a suitable
   Hold the board between thumb and index finger in left hand.  
   Plug the USB-C cable at right.  
   With right index finger hold the "0" button in.  
-  With thumb, press RST button and relese it.  
+  With thumb, press RST button and release it.  
   Release the "0" button.  
 
 On a Mac, use the esptool python program to flash it. Detect the correct USB port by listing the devices before and after plugging it in, using this command from a terminal window:
@@ -429,7 +429,7 @@ To flash it on Windows download the flash tools from here: https://www.espressif
     - WorkMode Develop   
     - LoadModu'le USB   
   - Hit OK  
-  - Another window is displayed with a single tab lableed SPIDownload  
+  - Another window is displayed with a single tab labeled SPIDownload  
   - In the top line, navigate to the binary (ESCape32-WiFi-Link-1.1-ESP32-S2.bin) by clicking on the elipise "..."   
   - After the "@" enter "0x00000"  
   - Check the box to the left of the file name - the whole line then should be highlighted in green.  
@@ -503,7 +503,7 @@ These boards are an amalgam of the ESP32 and the adapter circuit. They can be or
 He advertises them on EBay: [https://www.ebay.ca/itm/126321893290](https://www.ebay.ca/itm/126321893290)
 
 
-## Saving Values inm the UI
+## Saving Values in the UI
 
 You can't save settings if the motor is spinning.
 
@@ -587,7 +587,7 @@ You might occasionally need to update the installed packages by typing:
 
 Close the window by typing: exit
 
-Get back in again by openineg a Windows Powershell and typing: Arch
+Get back in again by opening a Windows Powershell and typing: Arch
 
 To see what you've got: wsl --list
 
