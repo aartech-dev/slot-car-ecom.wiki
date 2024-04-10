@@ -402,7 +402,7 @@ Here's the process we used:
 
 Follow the link in the [ESCape32 Wiki](https://github.com/neoxic/ESCape32/wiki/WiFiLink) and install the tooling. Connect the board to a computer using a USB-C cable. Make sure you can see the device in the computer's USB device list. I had issues getting it to appear in Linux and resorted to using a Mac. We have also flashed the device using Windows.
 
-Download the [binary](https://github.com/neoxic/ESCape32-WiFi-Link/releases/tag/1.1) from git. 
+Download the [binary](https://github.com/neoxic/ESCape32-WiFi-Link/releases/tag/1.2) from git. 
 
 Before you flash the device connect the device to your computer using a suitable USB-C cable. Then, reset the device by following this process:  
 
@@ -418,7 +418,7 @@ On a Mac, use the esptool python program to flash it. Detect the correct USB por
   
 Plug it in and reset it using the process above. Then from a terminal window run something like this (substitute your device).
  
-  esptool.py -p /dev/cu.usbmodem01 write_flash 0x00000 ESCape32-WiFi-Link-1.1-ESP32-S2.bin  
+  esptool.py -p /dev/cu.usbmodem01 write_flash 0x00000 ESCape32-WiFi-Link-1.2-ESP32-S2.bin  
 
 To flash it on Windows download the flash tools from here: https://www.espressif.com/en/support/download/other-tools. Install it by extracting the contents from the zip file. Read the instructions in the associated pdf file entitled "Regular Download Example". It's intuitive to use but it does have a couple of "gotchas".
 
@@ -430,7 +430,7 @@ To flash it on Windows download the flash tools from here: https://www.espressif
     - LoadModu'le USB   
   - Hit OK  
   - Another window is displayed with a single tab labeled SPIDownload  
-  - In the top line, navigate to the binary (ESCape32-WiFi-Link-1.1-ESP32-S2.bin) by clicking on the elipise "..."   
+  - In the top line, navigate to the binary (ESCape32-WiFi-Link-1.2-ESP32-S2.bin) by clicking on the elipise "..."   
   - After the "@" enter "0x00000"  
   - Check the box to the left of the file name - the whole line then should be highlighted in green.  
   - You can just use the default values - or, I like to set SPI Speed to 20MHz. Note clicking on "Default" resets all of these values.  
