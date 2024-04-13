@@ -12,5 +12,3 @@
 * Hold the solder wire above the pad, touch the iron on the pad and quickly feed in a tiny blob of solder. 
 * If the iron is hot and you do it right, the solder will melt on the pad in <½ second.
 * Take the iron away quickly as soon as the solder melts on the pad to leave a small shiny lump. DO NOT KEEP THE IRON ON THE PAD.
-
-If you position the power pads on the underside of the board facing down, the plus, positive pad is on the right hand side where you'll conventionally connect it to the guide. 
