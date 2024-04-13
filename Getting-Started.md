@@ -16,7 +16,7 @@ There are a couple of different parts to the Remora1. They are:
 
 If you are already familiar with brushless motors and slot cars then the Remora1 is no different from what you already know - connect it and use it. It's that simple.
 
-The Remora1 works out-of-the-box. [Solder a couple of wires](https://github.com/adrianblakey/slot-car-ecom/wiki/Soldering-Tips) on its input power pads and connect a motor to the output phase pads, and as the voltage rises above about 1.2V the motor will run up to it maximum rpm for the applied voltage.
+The Remora1 works out-of-the-box. [Solder a couple of wires](https://github.com/adrianblakey/slot-car-ecom/wiki/Soldering-Tips) on its input power pads and connect a motor to the output phase pads, and as the voltage rises above about 1.2V the motor will run up to its maximum rpm for the applied voltage.
 
 ## Connecting the Lead Wires
 
@@ -32,10 +32,10 @@ There is a fifty/fifty chance that you'll connect the motor so that it spins in 
 
 You'll notice that the motor phase soldering pads are drilled to accept connectors to help you if you'd like to use them. So, instead of soldering wires to the power pads you could solder on connectors. If you choose to do this, make sure the connectors you choose have appropriate mechanical and electrical properties. Note: the board itself is capable of carrying up to 18V, and current of 18amps - for a short duration. Slot car motors are capable of drawing a lot of current especially when they start and if they do not synchronize. 
 
-Soldering is a better solution because it's electrically and mechanically sound. And in an accident there is (if you've done it right) less chance of a connector coming loose.
+Soldering is a better solution because it's electrically and mechanically sound. And in an accident there is, if you've done it right less chance of a connector coming loose.
 
 ## Connecting a High Kv Motor
 
-Motors up to about 10,000Kv will work without any changes to the Remora1. However, when you first connect a motor, **DO NOT** immediately apply full power. Work up to doing this until you know the motor will successfully synchronize on start. If a motor "cogs" or stutters when it starts, or this happens after its running - **STOP APPLYING POWER IMMEDIATELY** and [https://github.com/adrianblakey/slot-car-ecom/wiki/Increasing-the-Timing](increase the timing).
+Motors up to about 10,000Kv will work without any changes to the Remora1. However, when you first connect a motor, **DO NOT** immediately apply full power. Work up to doing this until you know the motor will successfully synchronize on start. If a motor "cogs" or stutters when it starts, or this happens after its running - **STOP APPLYING POWER IMMEDIATELY** and (increase the timing)[https://github.com/adrianblakey/slot-car-ecom/wiki/Increasing-the-Timing].
 
 If you continue to power the motor when it's stuttering both the motor and eCom will get hot, because the motor will draw a huge amount of current and you run the risk of burning out not only the motor but also the eCom. 
