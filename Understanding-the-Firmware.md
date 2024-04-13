@@ -18,10 +18,13 @@ These values are compiled in to the version of the firmware you are running - th
 
 To get insight into what these settings can do for you, consider joining the ESCape32 Discord server, channel called slot-cars, and ask questions.
 
-The Remora1 has circuitry to enable it to energize at a (very low) voltage of about 1.2V. When the voltage from your controller reaches about 1.2V the eCom turns on. Similarly when the voltage declines on braking the Remora turns off at about 1.16. You might happen to receive a Remora1 that can exceed this and start and turn off at an even lower value - if so congratulations :-) 
+The Remora1 has circuitry to enable it to energize at a (very low) voltage of about 1.2V. When the voltage from your controller reaches about 1.2V the eCom turns on. Similarly when the voltage declines on braking the Remora turns off at about 1.16V. You might happen to receive a Remora1 that can exceed this and start and turn off at an even lower value - if so congratulations :-) 
 
 The low voltage setting - or ANALOG_MIN is used by the firmware in 2 ways, namely:
 
 1. It is the voltage below which it's possible to set drag brakes.
 1. It's the voltage from which optional scaling can be applied to the pulse width modulation duty cycle, up to the maximum voltage setting.
 
+Therefore, if the ANALOG_MIN value is set to something above 1.2V say 2V, then when the voltage sensed by the Remora1 drops below 2V it attempts to apply drag brakes in the duty cycle percentage set by the drag_duty parameter. There is a longer discussion about this in the WiKi.
+
+The ANALOG_MIN value is also the value at which the firmware sets the minimum duty cycle specified in duty_min. The firmware scales the duty cycle from duty_min at the ANALOG_MIN voltage to the duty_max at the ANALOG_MAX value. This is profile the throttle response in the eCom, whereas you might prefer to simply set duty_min and duty_max to 100 and let the controller profile the power increase. 
