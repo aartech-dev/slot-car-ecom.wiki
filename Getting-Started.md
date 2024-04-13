@@ -4,7 +4,7 @@ If you've just received a Remora1 and do not know what to do next - read on ...
 
 If you are already familiar with brushless motors and slot cars then the Remora1 is not different from what you already know.
 
-The Remora1 works out-of-the-box. Solder a couple of wires on its input power pads and connect a motor to the output phase pads, and as the voltage rises above about 1.2V the motor will run.
+The Remora1 works out-of-the-box. [Solder a couple of wires](https://github.com/adrianblakey/slot-car-ecom/wiki/Soldering-Tips) on its input power pads and connect a motor to the output phase pads, and as the voltage rises above about 1.2V the motor will run.
 
 If you position the power pads on the underside of the board facing down, the plus, positive pad is on the right hand side where you'll conventionally connect it to the guide. 
 
