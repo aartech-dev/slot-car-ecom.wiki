@@ -10,6 +10,10 @@ If you position the power pads on the underside of the board facing down, the pl
 
 If by accident you connect the negative to positive and vice versa, the board will not run, and you will not cause any damage to it, because it's protected.
 
-There is a fifty/fifty chance that you'll connect the motor so that it spins anti-clockwise, to move the car forward. If it runs the opposite direction simply swap any two of the motor wires. Before soldering wires you might want to use a coule of leads with crocodile clips on them to get it right, alternatively you can switch the direction of the motor by a parameter setting - which we'll explain below. 
+There is a fifty/fifty chance that you'll connect the motor so that it spins anti-clockwise, to move the car forward. If it runs the opposite direction [change its direction](https://github.com/adrianblakey/slot-car-ecom/wiki/Changing-The-Motor-Direction). Before soldering wires you might want to use a couple of leads with crocodile clips on each end to rig the wires to the pads to ensure the motor rotates in the right direction.
 
-Instead of soldering wires to the power pads
+Instead of soldering wires to the power pads you could attach connectors. If you choose to do this, make sure the connectors you choose have appropriate mechanical and electrical properties. Note: the board itself is capable of carrying up to 18V, and current of 18amps - for a short duration. Slot car motors are also capable of drawing a lot of current ...
+
+Soldering is a better solution because it's electrically and mechanically sound. And in an accident there is (if you've doe it right) less chance of a connector coming loose.
+
+If your motor "cogs" it might very easily draw very high current
