@@ -28,3 +28,5 @@ The low voltage setting - or ANALOG_MIN is used by the firmware in 2 ways, namel
 Therefore, if the ANALOG_MIN value is set to something above 1.2V say 2V, then when the voltage sensed by the Remora1 drops below 2V it attempts to apply drag brakes in the duty cycle percentage set by the drag_duty parameter. There is a longer discussion about this in the WiKi.
 
 The ANALOG_MIN value is also the value at which the firmware sets the minimum duty cycle specified in duty_min. The firmware scales the duty cycle from duty_min at the ANALOG_MIN voltage to the duty_max at the ANALOG_MAX value. This is profile the throttle response in the eCom, whereas you might prefer to simply set duty_min and duty_max to 100 and let the controller profile the power increase. 
+
+All other firmware settings are specific to the Remora1. They do not effect tuning and the values are not reflected in the version string. A couple of the settings can detune the Remora1 - but why?
