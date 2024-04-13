@@ -36,6 +36,6 @@ Soldering is a better solution because it's electrically and mechanically sound.
 
 ## Connecting a High Kv Motor
 
-Motors up to about 10,000Kv will work without any changes to the Remora1. However, when you first connect a motor, **DO NOT** immediately apply full power. Work up to doing this until you know the motor will successfully synchronize on start. If a motor "cogs" or stutters when it starts, or this happens after its running - **STOP APPLYING POWER IMMEDIATELY** and (increase the timing)[https://github.com/adrianblakey/slot-car-ecom/wiki/Increasing-the-Timing].
+Motors up to about 10,000Kv will work without any changes to the Remora1. However, when you first connect a motor, **DO NOT** immediately apply full power. Work up to doing this until you know the motor will successfully synchronize on start. If a motor "cogs" or stutters when it starts, or this happens after its running - **STOP APPLYING POWER IMMEDIATELY** and [increase the timing](https://github.com/adrianblakey/slot-car-ecom/wiki/Increasing-the-Timing).
 
 If you continue to power the motor when it's stuttering both the motor and eCom will get hot, because the motor will draw a huge amount of current and you run the risk of burning out not only the motor but also the eCom. 
