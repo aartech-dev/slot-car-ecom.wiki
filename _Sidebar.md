@@ -8,6 +8,8 @@
 
 [Getting Help](https://github.com/adrianblakey/slot-car-ecom/wiki/Getting-Help)
 
+[Github Repo Organization](https://github.com/adrianblakey/slot-car-ecom/wiki/Github-Repo-Organization)
+
 [Home](https://github.com/adrianblakey/slot-car-ecom/wiki)
 
 [Changing the motor direction](https://github.com/adrianblakey/slot-car-ecom/wiki/Changing-The-Motor-Direction)
