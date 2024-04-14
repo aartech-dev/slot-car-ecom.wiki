@@ -348,9 +348,9 @@ Here's the process we used:
   - Power on at say 4v - restraining the motor  
   - This is where it's useful to have a command line or a WiFi dongle attached to enable you to change any compiled-in settings ...
 
-# The WiFi Dongle
+# The WiFi Link (Dongle)
 
-## Flashing an ESP 2 WiFi Dongle
+## Flashing an ESP 2 WiFi Link
 
 Follow the link in the [ESCape32 Wiki](https://github.com/neoxic/ESCape32/wiki/WiFiLink) and install the tooling. Connect the board to a computer using a USB-C cable. Make sure you can see the device in the computer's USB device list. I had issues getting it to appear in Linux and resorted to using a Mac. We have also flashed the device using Windows.
 
