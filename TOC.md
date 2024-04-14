@@ -11,3 +11,5 @@
 
 [The WiFI Link](https://github.com/adrianblakey/slot-car-ecom/wiki/The-WiFi-Link)
 
+[Understanding the firmware](https://github.com/adrianblakey/slot-car-ecom/wiki/Understanding-the-Firmware)
+
