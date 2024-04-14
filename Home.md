@@ -132,14 +132,14 @@ We have provided the bootloader binary and a couple of different builds of the d
 
 In the bin directory you'll find the following binaries: 
 
-    [BOOT3_PA2_XF-rev2.bin](https://github.com/adrianblakey/slot-car-ecom/blob/main/bin/BOOT3_PA2_XF-rev2.bin)      
-    [REMORA_198_2178-rev11.bin](https://github.com/adrianblakey/slot-car-ecom/blob/main/bin/REMORA_198_2178-rev11.bin)    
-    [REMORA_216_1442-rev11.bin](https://github.com/adrianblakey/slot-car-ecom/blob/main/bin/REMORA_216_1442-rev11.bin).   
-    [REMORA_324_1800-rev11.bin](https://github.com/adrianblakey/slot-car-ecom/blob/main/bin/REMORA_324_1800-rev11.bin)      
-    [REMORA_324_1800-rev11.bin](https://github.com/adrianblakey/slot-car-ecom/blob/main/bin/REMORA_324_1800-rev11.bin)       
-    [REMORA_369_2178-rev11.bin](https://github.com/adrianblakey/slot-car-ecom/blob/main/bin/REMORA_369_2178-rev11.bin)       
-    [REMORA_396_1803-rev11.bin](https://github.com/adrianblakey/slot-car-ecom/blob/main/bin/REMORA_396_1803-rev11.bin)      
-    [REMORA_540_1803-rev11.bin](https://github.com/adrianblakey/slot-car-ecom/blob/main/bin/REMORA_540_1803-rev11.bin)      
+    BOOT3_PA2_XF-rev2.bin  
+    REMORA_198_2178-rev11.bin  
+    REMORA_216_1442-rev11.bin  
+    REMORA_324_1800-rev11.bin  
+    REMORA_324_1800-rev11.bin  
+    REMORA_369_2178-rev11.bin  
+    REMORA_396_1803-rev11.bin   
+    REMORA_540_1803-rev11.bin   
  
 They are all built on Linux from the latest ESCape32 sources. 
 
