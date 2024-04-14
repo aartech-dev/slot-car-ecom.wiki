@@ -6,3 +6,5 @@
 [Changing the motor direction](https://github.com/adrianblakey/slot-car-ecom/wiki/Changing-The-Motor-Direction)
 
 [Increasing the timing](https://github.com/adrianblakey/slot-car-ecom/wiki/Increasing-the-Timing)
+
+[Soldering the pads](https://github.com/adrianblakey/slot-car-ecom/wiki/Soldering-The-Pads)
