@@ -1,0 +1,14 @@
+
+[Getting Started ](https://github.com/adrianblakey/slot-car-ecom/wiki/Getting-Started)
+
+[Home](https://github.com/adrianblakey/slot-car-ecom/wiki)
+
+[Changing the motor direction](https://github.com/adrianblakey/slot-car-ecom/wiki/Changing-The-Motor-Direction)
+
+[Increasing the timing](https://github.com/adrianblakey/slot-car-ecom/wiki/Increasing-the-Timing)
+
+[Soldering the pads](https://github.com/adrianblakey/slot-car-ecom/wiki/Soldering-The-Pads)
+
+[The WiFI Link](https://github.com/adrianblakey/slot-car-ecom/wiki/The-WiFi-Link)
+
+[Understanding the firmware](https://github.com/adrianblakey/slot-car-ecom/wiki/Understanding-the-Firmware)
