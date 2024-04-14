@@ -6,6 +6,8 @@
 
 [Naming](https://github.com/adrianblakey/slot-car-ecom/wiki/Naming)
 
+[Getting Help](https://github.com/adrianblakey/slot-car-ecom/wiki/Getting-Help)
+
 [Home](https://github.com/adrianblakey/slot-car-ecom/wiki)
 
 [Changing the motor direction](https://github.com/adrianblakey/slot-car-ecom/wiki/Changing-The-Motor-Direction)
