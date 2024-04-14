@@ -1,5 +1,6 @@
-
 [Getting Started ](https://github.com/adrianblakey/slot-car-ecom/wiki/Getting-Started)
+
+[A Bit of Background](https://github.com/adrianblakey/slot-car-ecom/wiki/A-Bit-of-Background)
 
 [Home](https://github.com/adrianblakey/slot-car-ecom/wiki)
 
