@@ -1,5 +1,7 @@
 # The Remora - Slot Car eCom
 
+Start by reading the [getting started.](https://github.com/adrianblakey/slot-car-ecom/wiki/Getting-Started)
+
 # The Board Design Files
 
 In this repo you'll find the complete set of KiCad files for the design in the directory AART11-2023-12-13_115145. We chose KiCad because it's freely available and there's plenty of information to describe how to use it.
