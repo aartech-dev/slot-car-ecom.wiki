@@ -4,6 +4,8 @@
 
 [Slot Car Racing](https://github.com/adrianblakey/slot-car-ecom/wiki/Slot-Car-Racing)
 
+[Naming](https://github.com/adrianblakey/slot-car-ecom/wiki/Naming)
+
 [Home](https://github.com/adrianblakey/slot-car-ecom/wiki)
 
 [Changing the motor direction](https://github.com/adrianblakey/slot-car-ecom/wiki/Changing-The-Motor-Direction)
