@@ -22,7 +22,13 @@ The Remora1 works out-of-the-box. [Solder a couple of wires](https://github.com/
 
 If you position the power pads on the underside of the board facing down, the plus, positive pad is on the right hand side where you'll conventionally connect it to the guide. 
 
+Since the lead wires end up on the bottom you'd we well advised to connect them to the board before you position it on a chassis.
+
 If by accident you connect the negative to positive and vice versa, the board will not run. You will **NOT** cause any damage to it, because it's protected.
+
+## Attaching the Remora1 to a Chassis
+
+The board is small enough to fit conveniently in a chassis. We have 3D-printed board carriers into which the board snaps in, that can be attached to the chassis. Another good way to attach the board is to use double sided thermal tape. This is thin, light and if you are running a steel chassis, the chassis can act as a heat sink for the Remora1. This is the [UK Amazon link](https://www.amazon.co.uk/dp/B0BTNS4P5P), and the [US Amazon link](https://www.amazon.com/Thermal-Adhesive-Performance-Heatsink-Computer/dp/B085CLXM7J).
 
 ## Connecting a Motor
 
