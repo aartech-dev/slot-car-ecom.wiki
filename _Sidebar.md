@@ -2,6 +2,8 @@
 
 [A Bit of Background](https://github.com/adrianblakey/slot-car-ecom/wiki/A-Bit-of-Background)
 
+[Slot Car Racing](https://github.com/adrianblakey/slot-car-ecom/wiki/Slot-Car-Racing)
+
 [Home](https://github.com/adrianblakey/slot-car-ecom/wiki)
 
 [Changing the motor direction](https://github.com/adrianblakey/slot-car-ecom/wiki/Changing-The-Motor-Direction)
