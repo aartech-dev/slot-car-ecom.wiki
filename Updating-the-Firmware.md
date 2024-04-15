@@ -56,4 +56,4 @@ Unplug the WiFi cable.
 All done.
 ## Trouble shooting 
 
-If the SSID does not display, wait a minute or 2, sometimes it's slow to respond. If it does not respond with ina couple of minutes, power off and check the connector is properly inserted in the socket.
+If the SSID does not display, wait a minute or 2, sometimes it's slow to respond. If it does not respond within a couple of minutes, power off and check the connector is properly inserted in the socket.
