@@ -29,7 +29,7 @@ Open the WiFi settings in your client device and find the WiFi link's SSID: ESCa
 
 Connect to it - note it doesn't require a password.
 
-Usually, the default browser on the client device will open to display the WiFi Link page. If it does not, navigate to: [http://escape32.local/](http://escape32.local/) It might take a second or two to refresh the page. Be patient and refresh the browser. When it's connected you'll notice a blue flashing led on the WiFi Link. The browser page [looks like these screenshots](https://github.com/neoxic/ESCape32/wiki/WiFiLink).
+Usually, the default browser on the client device will open to display the WiFi Link page. If it does not, navigate to: [http://escape32.local/](http://escape32.local/) It might take a second or two to refresh the page. Be patient and refresh the browser. When it's connected you'll notice a blue flashing led on the WiFi Link. The browser page [looks like these screenshots](https://github.com/neoxic/ESCape32/wiki/WiFiLink#screenshots).
 
 Click on the third, "Firmware" tab.
 
