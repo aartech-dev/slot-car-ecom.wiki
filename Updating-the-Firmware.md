@@ -29,6 +29,29 @@ Open the WiFi settings in your client device and find the WiFi link's SSID: ESCa
 
 Connect to it - note it doesn't require a password.
 
-Usually, the default browser on the client device will open to display the WiFi Link page. If it does not, navigate to: [http://escape32.local/](http://escape32.local/) It might take a second or two to refresh the page. Be patient and refresh the browser. When it's connected you'll mnotice a blue flashing led on the WiFi Link.
+Usually, the default browser on the client device will open to display the WiFi Link page. If it does not, navigate to: [http://escape32.local/](http://escape32.local/) It might take a second or two to refresh the page. Be patient and refresh the browser. When it's connected you'll notice a blue flashing led on the WiFi Link. The browser page ![looks like this](https://github.com/neoxic/ESCape32/wiki/WiFiLink).
 
-Trouble shooting: If the SSID does not display, wait a minute or 2, sometimes it's slow to respond. If it does not respond with ina couple of minutes, power off and check the connector is properly inserted in the socket.
+Click on the third, "Firmware" tab.
+
+Click on "Choose file"
+
+This should open a file selection dialog in the browser. Navigate to where you downloaded the binary, and select the binary.
+
+"Type" should (obviously) be "firmware".
+
+You might want to check "force".
+
+Click on "Update"
+
+The process should complete successfully in a few seconds.
+
+Remove and reinstate power to the eCom. The motor should turn. Go through the connection process again and navigate to the firmware tab in the WiFi Link browser page again to ensure that the name of the firmware update now appears.
+
+Remove power.
+
+Unplug the WiFi cable.
+
+All done.
+## Trouble shooting 
+
+If the SSID does not display, wait a minute or 2, sometimes it's slow to respond. If it does not respond with ina couple of minutes, power off and check the connector is properly inserted in the socket.
