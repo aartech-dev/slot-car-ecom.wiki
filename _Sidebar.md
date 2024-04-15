@@ -20,4 +20,6 @@
 
 [The WiFI Link](https://github.com/adrianblakey/slot-car-ecom/wiki/The-WiFi-Link)
 
+[Updating the Firmware](https://github.com/adrianblakey/slot-car-ecom/wiki/Updating-the-Firmware)
+
 [Understanding the firmware](https://github.com/adrianblakey/slot-car-ecom/wiki/Understanding-the-Firmware)
