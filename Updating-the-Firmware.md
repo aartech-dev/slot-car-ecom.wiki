@@ -13,3 +13,4 @@ The overall process is as follows:
 
 In detail:
 
+You'll need a smart phone or computer with WiFi capability. Open a browser window and navigate to the [github repo that contains the latest binary](https://github.com/adrianblakey/slot-car-ecom/tree/main/bin)
