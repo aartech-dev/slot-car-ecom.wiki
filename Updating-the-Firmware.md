@@ -15,7 +15,7 @@ In detail:
 
 You'll need a smart phone or computer with WiFi capability (client device). Open a browser window and navigate to the [github repo that contains the latest binary](https://github.com/adrianblakey/slot-car-ecom/tree/main/bin).
 
-Download the binary file that you want to install. The one you choose depends on the ANALOG_MIN/MAX values. If you do not want to invoke drag brakes [choose this one (1.2V - 8V)](https://github.com/adrianblakey/slot-car-ecom/blob/main/bin/REMORA_216_1442-rev11.bin)
+Download the binary file that you want to install. The one you choose depends on the ANALOG_MIN/MAX values. If you do not want to invoke drag brakes [choose this one (1.2V - 8V)](https://github.com/adrianblakey/slot-car-ecom/blob/main/bin/REMORA_216_1442-rev11.bin) Note: a higher value of the first number in the name of the file corresponds to a higher minimum voltage (divide the number by 180 to get the voltage). This is the voltage below which drag brakes can be employed, and it needs to be slightly above 1.2V - the minimum voltage to energize the board.
 
 Note: it's very rare that you ever need to update the boot loader.
 
