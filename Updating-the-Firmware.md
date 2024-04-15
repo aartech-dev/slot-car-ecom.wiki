@@ -1,2 +1,15 @@
 In order to update the firmware - do the following:
 
+The overall process is as follows:
+
+* Use a computer or phone to download the binary file from github.
+* Connect the WiFi link to the eCom.
+* Apply a small voltage to the eCom (say <5V)
+* Point your device to the eCom WiFi link.
+* Open a browser window and browse the WiFi link.
+* Click on the third tab.
+* Select the file.
+* Click update.
+
+In detail:
+
