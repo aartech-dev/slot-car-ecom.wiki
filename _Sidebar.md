@@ -31,3 +31,5 @@
 [Testing the Throttle](https://github.com/adrianblakey/slot-car-ecom/wiki/Testing-the-Throttle)
 
 [The (Devil is in) Details](https://github.com/adrianblakey/slot-car-ecom/wiki/The-(Devil-is-in)-Details)
+
+[Why Can It Commutate a Very High Kv Motor?](https://github.com/adrianblakey/slot-car-ecom/wiki/Why-Can-It-Commutate-a-22,000Kv-Motor%3F)
