@@ -12,6 +12,6 @@ The "[timing](https://github.com/neoxic/ESCape32/wiki/Settings#timing-16)" param
 
 Increasing the value should allow high Kv motors to synchronize.
 
-Increase the value in small steps and re-test until the motor synchronizes. Alternatively - do try splits of 16, 31, 23 then either side of 23 to refine it - either 26 or 19.
+Increase the value in small steps and re-test until the motor synchronizes. Alternatively - try splits of 16, 31, 23 then either side of 23 to refine it - either 26 or 19.
 
-There is no harm in increasing the value to its maximum setting of 31. The result will be the motor will rev slightly higher, however at the expense of torque. There is an optimal value for all motors where the revs and torque are maximized. Test ...
+There is no harm in increasing the value to its maximum setting of 31. The result will be the motor will rev slightly higher, however at the expense of torque. There is an optimal value for all motors where the revs and torque are maximized. Test, test, test.
