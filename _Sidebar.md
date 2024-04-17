@@ -28,4 +28,6 @@
 
 [Power Delivery](https://github.com/adrianblakey/slot-car-ecom/wiki/Power-Delivery)
 
+[Testing the Throttle](https://github.com/adrianblakey/slot-car-ecom/wiki/Testing-the-Throttle)
+
 [The (Devil is in) Details](https://github.com/adrianblakey/slot-car-ecom/wiki/The-(Devil-is-in)-Details)
