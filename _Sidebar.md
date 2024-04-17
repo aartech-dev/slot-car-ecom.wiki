@@ -25,3 +25,5 @@
 [Understanding the firmware](https://github.com/adrianblakey/slot-car-ecom/wiki/Understanding-the-Firmware)
 
 [Getting off the Line Quicker (maybe)](https://github.com/adrianblakey/slot-car-ecom/wiki/Getting-Off-the-Line-Quicker-(maybe))
+
+[Power Delivery](https://github.com/adrianblakey/slot-car-ecom/wiki/Power-Delivery)
