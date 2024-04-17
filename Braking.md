@@ -1,6 +1,6 @@
 # Braking
 
-# Notes on braking - from a paper published by Richard on Discord
+# Notes on braking - from a paper published by @RL on Discord
 
 ## Fundamentals
 
