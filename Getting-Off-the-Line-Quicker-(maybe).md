@@ -4,13 +4,13 @@ If you are looking for an advantage, then perhaps you might like to try and tune
 
 When a motor spins up, maximum duty cycle is limited to 10% by default before a full synchronized revolution is reached, i.e. 6 sync'ed commutations have commenced. 
 
-This value can be overridden by the DUTY_SPUP build option. The maximum value is 25%. 
+If you want to give the motor more power to get going - increase duty_spup.  
 
-It is possible to have even higher DUTY_SPUP values, but it is dangerous, as a stuck rotor will lead to instant motor overheating. 
+But be careful - as a stuck rotor will lead to instant motor overheating. 
 
-It's important that increased DUTY_SPUP has much less effect under load. 
+It's important that increased duty_spup has much less effect under load. 
 
-When you do this - ask yourself: Why do you want to override DUTY_SPUP? Is it not alright for a motor to sync on moderate power? 
+When you do this - ask yourself: Why do you want to override duty_spup? Is it not alright for a motor to sync on moderate power? 
 
 Higher values also degrade smooth spinup most of the time because the motor tends to desync right away and stutters longer. Another option is FREQ_MIN which is 24kHz by default. Setting FREQ_MIN to 48 can help reduce current ripple.
 
