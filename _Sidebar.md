@@ -16,6 +16,8 @@
 
 [Increasing the timing](https://github.com/adrianblakey/slot-car-ecom/wiki/Increasing-the-Timing)
 
+[Braking](https://github.com/adrianblakey/slot-car-ecom/wiki/Braking)
+
 [Soldering the pads](https://github.com/adrianblakey/slot-car-ecom/wiki/Soldering-The-Pads)
 
 [The WiFI Link](https://github.com/adrianblakey/slot-car-ecom/wiki/The-WiFi-Link)
