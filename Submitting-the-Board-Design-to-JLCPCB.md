@@ -29,5 +29,7 @@ You also should select the option: "Confirm Production file" - as this puts the 
 
 We chose to fabricate a 1mm rather than the standard 1.6mm thick board because the board is tiny and does not need the additional rigidity and it marginally lowers the center of gravity.
 
-You might also want to "panelize" the boards you order so that they are manufactured as a single large matrix of boards, rather than a single board per substrate. Select the ![panel option on the order](https://github.com/adrianblakey/slot-car-ecom/blob/main/docs/panelize_jlcpcb.png).
+You might also want to "panelize" the boards you order so that they are manufactured as a single large matrix of boards, rather than a single board per substrate. Select the panel option on the ordering page: ![panel option on the order](https://github.com/adrianblakey/slot-car-ecom/blob/main/docs/panelize_jlcpcb.png).
+
+In both cases you'll need to separate them along the "V-cut" - they can be broken apart if you're careful and perhaps after running a very sharp (tungsten) knife blade along the cut.
 
