@@ -1,0 +1,25 @@
+# Why Can It Commutate a 22,000Kv Motor?
+
+Basically - because the Remora1 runs a fast chip.
+
+The microcontroller (mcu) in the Remora1 is the [Artery F421](https://www.arterychip.com/en/product/AT32F421.jsp). It runs at 120MHz. That's pretty damn fast for a slot car eCom - for comparison the first iPhone in 2007 was running a single core processor at 412MHz - about 4 times faster.
+
+All other eComs run the [STM32 G071](https://www.st.com/en/microcontrollers-microprocessors/stm32g071rb.html) at 64MHz.
+
+Also, the circuit that drives the field effect transistors is designed so that it does not need any software-inserted dead time for the capacitors to recharge - the SMB/do-slot does not have this circuit.
+
+## Some Numbers
+
+1. Let's say the motor runs at 180k RPM.
+1. With a 12pole motor, it's 180*12/2=1080 kERPM.
+1. 1080000*6/60=108,000 commutations per second, or one commutation every ~9.26us (microsecond).
+
+At 120MHz the mcu is capable of doing approximately 1 instruction every 8 nano seconds - or 10,000 instructions every micro second. So in the time between each commutation (reading the back emf and energizing a different pair of coils) - we can run 92,500 instructions! If the code was hopelessly inefficient and everything had to be done in software (which it doesn't) there would be a lot of time to get things done.
+
+Halve all these numbers for the 64MHz mcu and then consider a 22,000Kv motor running maxed out at 12.5V = 275,000 RPM ...
+
+G071 MCU running at 64Mhz can roughly get around 750*1.33=1M ERPM, which with a 12 pole motor is 1000/6=166kRPM.
+
+## ERPM to RPM
+
+ERPM is the number of pole pairs your motor features. Poles are e.g. the magnets of a BLDC-Outrunner/Inrunner motor. If your motor has 12 magnets installed, your motor has 6 pole pairs. RPM = ERPM/pole pairs.
