@@ -4,6 +4,6 @@ This is where you can find out everything about the Remora1 eCom.
 
 If you are new to this try: [Getting Started](https://github.com/adrianblakey/slot-car-ecom/wiki/Getting-Started)
 
-If you want to know more details ...
+If you want to know [the details ...](https://github.com/adrianblakey/slot-car-ecom/wiki/The-(Devil-is-in)-Details)
 
-The best place to get information is Discord.
+The best place to get information is [Discord](https://discord.gg/7V5UPWzVCH).
