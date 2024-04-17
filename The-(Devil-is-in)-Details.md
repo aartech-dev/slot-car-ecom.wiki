@@ -2,35 +2,7 @@
 
 Start by reading the [getting started.](https://github.com/adrianblakey/slot-car-ecom/wiki/Getting-Started)
 
-# The Board Design Files
-
-In this repo you'll find the complete set of KiCad files for the design in the directory AART11-2023-12-13_115145. We chose KiCad because it's freely available and there's plenty of information to describe how to use it.
-
-It's quite simple to send this automated design to the JLCPCB to get the boards manufactured. The process to generate the files to send to them is: 
-
-  - Download and install KiCad on a computer.   
-  - Open the software and use the plugin installer to install "Fabrication Toolkit".  
-  - Use git to clone the slot-car-ecom git repo.  
-  - Navigate to the KiCad files.  
-  - Click on the project file to open them in KiCad. 
-  - Open the pcb editor.
-  - Use the Fabrication Toolkit icon to generate the Gerber, bill of materials (bom) and placement files.
-
- Note: There are a couple of defects in this plugin that incorrectly swaps the columns around in the placement and bom files. The corrected files are checked in to repo. in the "production" directory.
-
-If you run the design through the design rules checker it'll give warning messages. These are caused by parts overlapping each other because the 
-foot prints for them are badly defined. I was always told "a warning is an error" - and needs to be addressed. Despite this advice you may ignore them. We are in the process of addressing them and will provide an update to the design files.
-
-There are 2 types of vias used in the pcb design. They differ in size to differentiate one type from the other. We asked JLCPCB about this before submitting the design because their order input only allows you to specify one type of via. 
-
-The solution to this is to annotate the order in the PCB remarks field with something like this: "0.3mm via holes are standard through-hole vias, namely: "Via Covering" Tented.
-The 11 vias with 0.35mm holes are the via-in-pad ones, namely: "Via Covering" Epoxy Filled & Capped".
-
-You also should select the option: "Confirm Production file" - as this puts the information in front of a real person for review.
-
-We chose to fabricate a 1mm rather than the standard 1.6mm thick board becuase the board is tiny and does not need the additional rigidity and it marginally lowers the center of gravity.
-
-## Binaries 
+## The Firmware Binaries 
 
 There is a [binary directory called "bin"](https://github.com/adrianblakey/slot-car-ecom/tree/main/bin) in git in which you'll find ESCape32 binaries built specifically for the part. There is a custom bootloader BOOT3_PA2_AUX_FAST_EXIT-rev2.bin and a couple of different firmware builds, named REMORA_*.bin.
 
