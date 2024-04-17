@@ -27,3 +27,5 @@
 [Getting off the Line Quicker (maybe)](https://github.com/adrianblakey/slot-car-ecom/wiki/Getting-Off-the-Line-Quicker-(maybe))
 
 [Power Delivery](https://github.com/adrianblakey/slot-car-ecom/wiki/Power-Delivery)
+
+[The (Devil is in) Details](https://github.com/adrianblakey/slot-car-ecom/wiki/The-(Devil-is-in)-Details)
