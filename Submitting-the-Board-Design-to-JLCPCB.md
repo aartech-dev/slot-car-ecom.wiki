@@ -29,5 +29,5 @@ You also should select the option: "Confirm Production file" - as this puts the 
 
 We chose to fabricate a 1mm rather than the standard 1.6mm thick board because the board is tiny and does not need the additional rigidity and it marginally lowers the center of gravity.
 
-You might also want to "panelize" the boards you order so that they are manufactured as a single large matrix of boards, rather than a single board per substrate. Select the panel option on the order.
+You might also want to "panelize" the boards you order so that they are manufactured as a single large matrix of boards, rather than a single board per substrate. Select the [panel option on the order](https://github.com/adrianblakey/slot-car-ecom/blob/main/docs/panelize_jlcpcb.png).
 
