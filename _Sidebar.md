@@ -2,6 +2,8 @@
 
 [Getting Started ](https://github.com/adrianblakey/slot-car-ecom/wiki/Getting-Started)
 
+[Obtaining One for Yourself](https://github.com/adrianblakey/slot-car-ecom/wiki/Obtaining-One-For-Yourself)
+
 [A Bit of Background](https://github.com/adrianblakey/slot-car-ecom/wiki/A-Bit-of-Background)
 
 [Slot Car Racing](https://github.com/adrianblakey/slot-car-ecom/wiki/Slot-Car-Racing)
