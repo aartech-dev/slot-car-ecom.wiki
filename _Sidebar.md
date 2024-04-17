@@ -23,3 +23,5 @@
 [Updating the Firmware](https://github.com/adrianblakey/slot-car-ecom/wiki/Updating-the-Firmware)
 
 [Understanding the firmware](https://github.com/adrianblakey/slot-car-ecom/wiki/Understanding-the-Firmware)
+
+[Getting off the Line Quicker (maybe)](https://github.com/adrianblakey/slot-car-ecom/wiki/Getting-Off-the-Line-Quicker-(maybe))
