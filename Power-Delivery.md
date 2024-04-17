@@ -13,3 +13,5 @@ Do this using the WiFi link.
 In its default setting the power is scaled up duty_min value to the duty_max value starting at the ANALOG_MIN voltage to the ANALOG_MAX voltage, so as voltage increases - so does the dc. This scaling is quadratic, not linear. So you'll experience. greater increase in power the more power is applied.
 
 Its effect is similar to having a setting in your controller that alters the amount of voltage delivered based on trigger position - less voltage at small trigger settings and proportionally more at higher deflection.
+
+So in a nutshell - if duty_min is set to 100, it's the first non-zero duty cycle. Thus when throttle becomes non-zero (voltage above ANALOG_MIN), it's applied after sync.
