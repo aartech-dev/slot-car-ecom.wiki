@@ -20,7 +20,7 @@ Make sure the wire connector is orientated correctly, with the copper lead wires
 
 Apply a small voltage to the Remora1. The voltage should be above 3.3V and below 8V. It's possible to apply a higher voltage for a short period without causing damage - but ...
 
-If there is a motor attached to the Remora1 it will rotate, so be ready by keeping the car's wheels out of contact with a surface.
+If there is a motor attached to the Remora1 it will rotate, so be ready by keeping the car's wheels out of contact with a surface. Hint: Once you've figured out the interface, use the slider at the bottom to stop the motor.
 
 Wait a minute or so for the WiFi Link to initialize - be patient.
 
@@ -30,11 +30,11 @@ In order to use the WiFi link, you'll need a computing device like a laptop comp
 
 Open the WiFi settings in the device and look for WiFi networks. You need to look for one named: **ESCape32-WiFi-Link**
 
-Connect to it. It does not require a password. A note: your WiFi link and everyone else's have the same identifier, we haven't tested serval WiFi links located close together to see how they behave, the range of the ESP32 S2 WiFi radio might be very small and hence access will be very localized. However, we suggest you make changes away from others who might be doing the same :-)
+Connect to it. It does not require a password. A note: your WiFi link and everyone else's have the same identifier, we haven't tested several WiFi links located close together to see how they behave, the range of the ESP32 S2 WiFi radio might be very small and hence access will be very localized. However, we suggest you make changes away from others who might be doing the same :-)
 
-Depending on you device's software you may or may not be immediately redirected to a browser page at the link: [http://escape32.local](http://escape32.local)
+Depending on you device's software you may or may not be immediately redirected to a browser page at the link: [http://escape32.local](http://escape32.local) It should look like these [screenshots](https://github.com/neoxic/ESCape32/wiki/WiFiLink#screenshots).
 
-If you are not redirected, open at browser at this URL. Hint: it might be a good idea to keep this link in your browser's "favorites."
+If you are not redirected, open at browser at this URL. Hint: it might be a good idea to keep this link in your browser's "bookmarks."
 
 ## The Settings
 
@@ -42,15 +42,15 @@ If the WiFi link is connected properly, the blue led on the device will flash, a
 
 ## Troubleshooting
 
-If the SSID does not appear in you available WiFi access points on you device, then remove the power from the eCom and check the cables are properly inserted. They are very small and sometimes it takes a couple of attempts to make sure they are properly located in the sockets.
+If the SSID does not appear in you available WiFi access points on you device, then remove the power from the eCom and check the cables are properly inserted. They are very small and sometimes it takes a couple of attempts to make sure they are properly located in the socket.
 
-If the browser page displays and advises you to reboot - ignore it, just give it a bit more time to initialize.
+If the browser page displays and advises you to reboot - ignore it, just give it a bit more time to initialize and refresh the page.
 
 If the browser display does not refresh, forcibly refresh the browser.
 
 ## Removing the Connector
 
-The easiest and safest way to remove the connector from the socket on the board is to use a 2mm crocodile clip with one end bent over at 90º.
+The easiest and safest way to remove the connector from the socket on the board is to use a 2mm crocodile clip with one end bent over at 90º. There is a good chance we'll have provided you with one.
 
 Open the clip, and carefully clasp the tiny bit of the protruding plug with the bent down portion of the clip to apply a small amount of pressure to the plug. This pressure will press down on a portion of the connector that locates in the socket and release it. Then carefully pull the plug out.
 
