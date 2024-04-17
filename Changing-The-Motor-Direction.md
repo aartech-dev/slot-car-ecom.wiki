@@ -1,4 +1,4 @@
-# Changing the Direction of Rotation
+# Changing the Motor Direction of Rotation
 
 Either:
 
@@ -6,4 +6,4 @@ Swap 2 of the phase wires.
 
 Or:
 
-Use the WiFi link and select the "REVDIR" setting
+Use the WiFi link and set "[revdir](https://github.com/neoxic/ESCape32/wiki/Settings#revdir-0)" to 1.
