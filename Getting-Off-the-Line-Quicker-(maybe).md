@@ -4,7 +4,7 @@ If you are looking for an advantage, then perhaps you might like to try and tune
 
 When a motor spins up, maximum duty cycle is limited to 10% by default before a full synchronized revolution is reached, i.e. 6 sync'ed commutations have commenced. 
 
-If you want to give the motor more power to get going - increase duty_spup.  
+If you want to give the motor more power to get going - increase duty_spup. Increases up to about 20-25% might have an effect.
 
 But be careful - as a stuck rotor will lead to instant motor overheating. 
 
