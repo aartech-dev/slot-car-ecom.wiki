@@ -10,13 +10,13 @@ The revn - indicates the revision of the ESCape32 firmware its running. You can 
 
 If the current revision is lower than the current revision, you might want to consider updating the firmware on the Remora1 to the lastest revision to pickup any changes or bug fixes. Please note: the firmware is used not only for slot cars but other applications, and runs on different micro controllers hence specific updates might not be relevant to the Remora1.
 
-The number nnn - represents the minimum analog voltage setting. It's a 3 digit number that indicates a voltage. To find the absolute voltage divide the number by 180 - so for example if the number is 198, then the value is: 198 / 180 = 1.1V.
+The number nnn - represents the minimum analog (ANALOG_MIN) voltage setting. It's a 3 digit number that indicates a voltage. To find the absolute voltage divide the number by 180 - so for example if the number is 198, then the value is: 198 / 180 = 1.1V.
 
-The number mmmm - represents the maximum analog voltage setting. It's usually a 4 digit number that yields a true voltage when divided by 180. So - 2178 / 180 = 12.1V
+The number mmmm - represents the maximum analog (ANALOG_MAX) voltage setting. It's usually a 4 digit number that yields a true voltage when divided by 180. So - 2178 / 180 = 12.1V
 
 These values are compiled in to the version of the firmware you are running - they can not be altered without re-flashing the eCom with a different binary build of the code.
 
-To get insight into what these settings can do for you, consider joining the ESCape32 Discord server, channel called slot-cars, and ask questions.
+To get insight into what these settings can do for you, consider joining the [ESCape32 Discord server](https://discord.gg/7V5UPWzVCH), channel called slot-cars, and ask questions.
 
 The Remora1 has circuitry to enable it to energize at a (very low) voltage of about 1.2V. When the voltage from your controller reaches about 1.2V the eCom turns on. Similarly when the voltage declines on braking the Remora turns off at about 1.16V. You might happen to receive a Remora1 that can exceed this and start and turn off at an even lower value - if so congratulations :-) 
 
@@ -29,4 +29,6 @@ Therefore, if the ANALOG_MIN value is set to something above 1.2V say 2V, then w
 
 The ANALOG_MIN value is also the value at which the firmware sets the minimum duty cycle specified in duty_min. The firmware scales the duty cycle from duty_min at the ANALOG_MIN voltage to the duty_max at the ANALOG_MAX value. This is profile the throttle response in the eCom, whereas you might prefer to simply set duty_min and duty_max to 100 and let the controller profile the power increase. 
 
-All other firmware settings are specific to the Remora1. They do not effect tuning and the values are not reflected in the version string. A couple of the settings can detune the Remora1 - but why?
+All other firmware settings are specific to the Remora1. They do not effect tuning and the values are not reflected in the version string. A couple of the settings such as dead time and full duty can detune the Remora1. Dead time introduces some delay into the high/low side switching when complementary pwm (damp=1) is used. We set this to 0 because the Remora1 switching circuit is specifically designed to not need any delay - the hardware deals with it.
+
+Full duty provide access to true 100% duty cycle. Without this set in the firmware the code "makes some room" for hardware switching to occur by not actually going up to 100% duty cycle when you ask for it. 
