@@ -27,10 +27,8 @@ Useful settings:
 |timing| 4 | higher might get slightly more speed, but may be at the expense of brakes|
 |duty_min| 1 |if drag brake not use, most likely set at 100%|
 |duty_max|100|most likely set at 100%, but if for any reason you do not want the car to have its highest top speed this can be reduced, but need to have duty_min at the same or less|
-|freq_min|24|most likely use the default of 24kHz. Remora will use this frequency for PWM during its startup procedure, but if currents peaks
-are very high may want to increase. May be some interaction with duty_spup|
-|freq_max|48|most likely use the default of 48kHz. Remora will use this frequency for PWM during its startup procedure and once running if
-duty_max is less than 100%, but if currents peaks are very high may want to increase.|
+|freq_min|24|most likely use the default of 24kHz. Remora will use this frequency for PWM during its startup procedure, but if current peaks are very high may want to increase. May be some interaction with duty_spup|
+|freq_max|48|most likely use the default of 48kHz. Remora will use this frequency for PWM during its startup procedure and once running if duty_max is less than 100%, but if currents peaks are very high may want to increase.|
 |duty_spup|10|higher values give a higher duty cycle during initial alignment and rotation until the first synchronised revolution, but may
 give excessive current|
 |duty_ramp|0|this might be useful, but for slotcar use? need to clarify its operation.|
