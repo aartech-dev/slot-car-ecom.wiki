@@ -1,3 +1,5 @@
+# The Tradeoffs
+
 In a brushed dc motor the position of the commutator, the armature
 windings and the magnets are set in the correct position mechanically.
 
@@ -19,7 +21,7 @@ To reduce the current peaks it is
 beneficial to have a higher freq_max, but this might cause some loses
 that are affected by frequency to increase.
 
-Useful settings:
+## Useful settings
 
 |Parameter | Default Value |Comment|
 |----------|---------------|-------|
