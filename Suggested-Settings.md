@@ -1,4 +1,4 @@
-# The Tradeoffs
+## The Tradeoffs
 
 In a brushed dc motor the position of the commutator, the armature
 windings and the magnets are set in the correct position mechanically.
