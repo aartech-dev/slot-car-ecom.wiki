@@ -14,6 +14,8 @@
 
 [Github Repo Organization](https://github.com/adrianblakey/slot-car-ecom/wiki/Github-Repo-Organization)
 
+[Suggested Settings](https://github.com/adrianblakey/slot-car-ecom/wiki/Suggested-Settings)
+
 [Changing the motor direction](https://github.com/adrianblakey/slot-car-ecom/wiki/Changing-The-Motor-Direction)
 
 [Increasing the timing](https://github.com/adrianblakey/slot-car-ecom/wiki/Increasing-the-Timing)
