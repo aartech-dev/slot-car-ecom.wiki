@@ -2,11 +2,21 @@
 
 This is an ancillary device that attaches to a Remora1 in order to allow you to change and save a Remora's configuration. You'll only need one of these for all your Remoras.
 
+There are a couple of different sources for this, (all of them called a WiFi Link), namely:
+
+1. Buy one from us.
+2. Make one yourself, by buying a ESP32 S3, flashing it and making the supplied KiCad design of the adapter.
+3. Buy one from [ESCape32](https://www.ebay.ca/itm/126321893290), and obtain and solder on a cable.
+
+## The Enclosure 
+
 We have developed a small 3D-printed case for this - but it's quite usable without.
 
-The WiFi link attaches to a Remora1 by a fine 4 wire cable terminated by very small JSF connectors. The connector socket on the Remora1 is a very small black part located on the top left side of the Remora1. The cable plugs into a socket on a voltage regulator card which is mounted on an "off-the-shelf" ESP32 S2 micro.
+## Attaching it to the Remora1
 
-It's very easy to break the cable and its connector. You can replace the cable by buying one from an electronics parts supplier, or ask us for one - it's a standard part.
+The WiFi link attaches to a Remora1 by a fine 4 wire cable terminated by very small JSF connectors. The connector socket on the Remora1 is a very small black part located on the top left side of the Remora1. The cable plugs into a socket voltage regulator card on our WiFi link which is mounted on an "off-the-shelf" ESP32 S2 micro.
+
+It's very easy to break the cable and its connector - we are working on a better solution. You can replace the cable by buying one from an electronics parts supplier, or ask us for one - it's a standard part.
 
 ## Connecting the Cable
 
@@ -18,11 +28,11 @@ Make sure the wire connector is orientated correctly, with the copper lead wires
 
 ## Power On
 
-Apply a small voltage to the Remora1. The voltage should be above 3.3V and below 8V. It's possible to apply a higher voltage for a short period without causing damage - but ...
+Apply about 3.5 volts, with at least 2amps of current available from the power supply, to the Remora1 . The voltage should be above 3.3V but not much more because the motor will spin. It's possible to apply up to 18V for a short period without causing damage - but ...
 
-If there is a motor attached to the Remora1 it will rotate, so be ready by keeping the car's wheels out of contact with a surface. Hint: Once you've figured out the interface, use the slider at the bottom to stop the motor.
+If there is a motor attached to the Remora1 it will rotate, so be ready by keeping the car's wheels out of contact with a surface, or removing the geart. Hint: Once you've figured out the interface, use the slider at the bottom to stop the motor.
 
-Wait a minute or so for the WiFi Link to initialize - be patient.
+The WiFi link will flash a blue led. Wait a minute or so for the WiFi Link to initialize - be patient.
 
 ## Connecting
 
@@ -47,6 +57,8 @@ If the SSID does not appear in you available WiFi access points on you device, t
 If the browser page displays and advises you to reboot - ignore it, just give it a bit more time to initialize and refresh the page.
 
 If the browser display does not refresh, forcibly refresh the browser.
+
+**Do not have more than one web page open to the WiFi link***, otherwise it'll possible go into a reboot cycle.
 
 ## Removing the Connector
 
