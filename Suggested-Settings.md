@@ -18,22 +18,22 @@ peaks which can cause the hand-controller, the eCom and the motor to run
 hotter than with a smooth waveform. 
 
 To reduce the current peaks it is
-beneficial to have a higher freq_max, but this might cause some loses
+beneficial to have a higher freq_max, but this might cause some losses
 that are affected by frequency to increase.
 
 ## Useful settings
 
 |Parameter | Default Value |Comment|
 |----------|---------------|-------|
-|revdir|0|change it if motor runs backwards, so you do not have to resolder the motor wires|
-|timing|4|higher might get slightly more speed, but may be at the expense of brakes|
-|duty_min|1|if drag brake not use, most likely set at 100%|
-|duty_max|100|most likely set at 100%, but if for any reason you do not want the car to have its highest top speed this can be reduced, but need to have duty_min at the same or less|
-|freq_min|24|most likely use the default of 24kHz. Remora will use this frequency for PWM during its startup procedure, but if current peaks are very high may want to increase. May be some interaction with duty_spup|
-|freq_max|48|most likely use the default of 48kHz. Remora will use this frequency for PWM during its startup procedure and once running if duty_max is less than 100%, but if currents peaks are very high may want to increase.|
-|duty_spup|10|higher values give a higher duty cycle during initial alignment and rotation until the first synchronised revolution, but may give excessive current|
-|duty_ramp|0|this might be useful, but for slotcar use? need to clarify its operation.|
-|duty_rate| 25| rate of increase of PWM during the initial alignment and rotation from a standing start. Should the motor stutter, try decreasing this value, i.e. a longer time, but not too low or else the car will be very sluggish off the line.|
+|revdir|0|change this if motor runs backwards, so you do not have to re-solder the motor wires|
+|timing|4|a higher value might get result in more speed, but may be at the expense of brakes|
+|duty_min|1|if drag brake is not used, most likely set it to 100%|
+|duty_max|100|set it to 100%, but if for any reason you do not want the car to have its highest top speed this can be reduced, but duty_min should be at the same or less|
+|freq_min|24|use the default of 24kHz. Remora will use this frequency for PWM during its startup procedure, but if current peaks are very high increase this value. May be some interaction with duty_spup|
+|freq_max|48|use the default of 48kHz. Remora will use this frequency for PWM during its startup procedure and once running if duty_max is less than 100%, but if current peaks are very high you may want to increase it.|
+|duty_spup|10|higher values give a higher duty cycle during initial alignment and rotation until the first synchronised revolution, but it may result in excessive current|
+|duty_ramp|0|this might be useful, but for slot car use(?) its operation needs clarification ...|
+|duty_rate|25|rate of increase of PWM during the initial alignment and rotation from a standing start. Should the motor stutter, try decreasing this value, i.e. a longer time, but not too low, or else the car will be very sluggish off the line.|
 |duty_drag|0|drag brake % PWM if Remora duty is 0%|
 
 Here's [a plot](https://github.com/adrianblakey/slot-car-ecom/blob/main/docs/SettingsAndDragBrake.pdf) of how this might work.
