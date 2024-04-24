@@ -2,6 +2,15 @@
 
 Start by reading the [getting started.](https://github.com/adrianblakey/slot-car-ecom/wiki/Getting-Started)
 
+# The Firmware
+
+The Remora1 board has to be programmed with software in order for it to be able to operate. If you choose to make one for yourself, you'll need to understand how to obtain the correct software and program or "flash" the board. If you obtain one from us or a vendor, it'll already be flashed ready to use.
+
+The other term for this software is "[firmware](https://www.techtarget.com/whatis/definition/firmware)". The firmware comprises 2 components, namely:
+
+1. A bootloader - responsible for loading and starting the program that runs the eCom.
+1. The motor controller - responsible for starting and running the motor.
+
 ## The Firmware Binaries 
 
 There is a [binary directory called "bin"](https://github.com/adrianblakey/slot-car-ecom/tree/main/bin) in git in which you'll find ESCape32 binaries built specifically for the part. There is a custom bootloader BOOT3_PA2_AUX_FAST_EXIT-rev2.bin and a couple of different firmware builds, named REMORA_*.bin.
