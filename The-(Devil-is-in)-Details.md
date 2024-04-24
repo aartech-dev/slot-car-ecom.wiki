@@ -4,16 +4,26 @@ Start by reading the [getting started.](https://github.com/adrianblakey/slot-car
 
 # The Firmware
 
-The Remora1 board has to be programmed with software in order for it to be able to operate. If you choose to make one for yourself, you'll need to understand how to obtain the correct software and program or "flash" the board. If you obtain one from us or a vendor, it'll already be flashed ready to use.
+The Remora1 board has to be programmed with software in order for it to be able to operate. If you choose to make one for yourself, you'll need to understand how to obtain the correct software and program or "flash" the board. If you either obtain one from us or a vendor, it'll already be flashed ready to use.
 
 The other term for this software is "[firmware](https://www.techtarget.com/whatis/definition/firmware)". The firmware comprises 2 components, namely:
 
-1. A bootloader - responsible for loading and starting the program that runs the eCom.
+1. A [bootloader](https://en.wikipedia.org/wiki/Bootloader) - responsible for loading and starting the program that runs the eCom.
 1. The motor controller - responsible for starting and running the motor.
+
+The firmware is from a [open source](https://en.wikipedia.org/wiki/Open_source) project called [ESCape32](https://github.com/neoxic/ESCape32).
+
+If you want to flash the Remora1 or simply update the motor controller (or rather unlikely - the bootloader), you have a couple of different options. You'll need binary versions of the code that are created by compiling the original source code using a specific process to do that.
+
+You can either obtain the binary files from this git repo, which are maintained in the [bin directory](https://github.com/adrianblakey/slot-car-ecom/tree/main/bin). 
+
+Or, you can [git](https://en.wikipedia.org/wiki/Git) clone the ESCape32 sources, and compile them yourself. You'll need a computer running Linux, MacOs or Windows to do this. There is a bit of complexity to set up the process and it's helpful to already have some software and programming skills to do this. But don't fear, we've explained all that.
+
+Alternatively - if you wanted something that's not supplied, you could hop on Discord and ask if someone would oblige and provide what you need.
 
 ## The Firmware Binaries 
 
-There is a [binary directory called "bin"](https://github.com/adrianblakey/slot-car-ecom/tree/main/bin) in git in which you'll find ESCape32 binaries built specifically for the part. There is a custom bootloader BOOT3_PA2_AUX_FAST_EXIT-rev2.bin and a couple of different firmware builds, named REMORA_*.bin.
+There is a [binary directory called "bin"] in git in which you'll find ESCape32 binaries built specifically for the part. There is a custom bootloader BOOT3_PA2_AUX_FAST_EXIT-rev2.bin and a couple of different firmware builds, named REMORA_*.bin.
 
 You can download the sources of ESCape32 and build them yourself assuming you have a suitable machine on which to do so. We build ours on an Arch Linux laptop - it only takes a few seconds to do. There are other Linux distros. that'll work fine. We have also built them on Windows using [Linux Subsystem for Windows (wsl)](https://learn.microsoft.com/en-us/windows/wsl/install) - the process for which is described below.
 
