@@ -10,13 +10,13 @@ There are a couple of different sources for this, (all of them called a WiFi Lin
 
 ## The Enclosure 
 
-We have developed a small 3D-printed case for this - but it's quite usable without.
+We have developed a small 3D-printed case for this - but it's quite usable without. If you'd like one, you can buy one from us, or make some yourself. The STL files are in [the git repo](https://github.com/adrianblakey/slot-car-ecom/tree/main/WiFi-Link-Encl)
 
 ## Attaching it to the Remora1
 
 The WiFi link attaches to a Remora1 by a fine 4 wire cable terminated by very small JSF connectors. The connector socket on the Remora1 is a very small black part located on the top left side of the Remora1. The cable plugs into a socket voltage regulator card on our WiFi link which is mounted on an "off-the-shelf" ESP32 S2 micro.
 
-It's very easy to break the cable and its connector - we are working on a better solution. You can replace the cable by buying one from an electronics parts supplier, or ask us for one - it's a standard part.
+It's very easy to break the cable and its connector - we are working on a better solution. You can replace the cable by buying one from an electronics parts supplier, or ask us for one - it's a standard part. To make it easier to insert and remove the connector into the board, we have found hat a very small crocodile clip with one end bent over, make the task simpler and less error prone.
 
 ## Connecting the Cable
 
