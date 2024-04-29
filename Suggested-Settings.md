@@ -7,13 +7,13 @@ But in a brushless system at initial start the eCom has to go through a
 procedure to discover the position of the rotor.
 
 To avoid excessive current while this initial alignment and rotation is
-carried out PWM is in action to control the voltage applied to the motor.
+carried out pulse width modulation (PWM) is in action to control the power applied to the motor.
 
 We would normally set duty_min and duty_max to 100% so once the initial
-alignment & rotation is complete PWM is no longer present.
+alignment and rotation is complete PWM is no longer present.
 
-The motors we are using have a very low inductance meaning that when PWM
-is applied the current is not a nice smooth waveform it has high current
+The motors we are using have a very low inductance, meaning that when PWM
+is applied the current is not a nice smooth waveform and it has high current
 peaks which can cause the hand-controller, the eCom and the motor to run
 hotter than with a smooth waveform. 
 
