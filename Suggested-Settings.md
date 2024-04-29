@@ -36,4 +36,4 @@ that are affected by frequency to increase.
 |duty_rate|25|rate of increase of PWM during the initial alignment and rotation from a standing start. Should the motor stutter, try decreasing this value, i.e. a longer time, but not too low, or else the car will be very sluggish off the line.|
 |duty_drag|0|drag brake % PWM if Remora duty is 0%|
 
-Here's [a plot](https://github.com/adrianblakey/slot-car-ecom/blob/main/docs/SettingsAndDragBrake.pdf) of how this might work.
+Here's [a plot](https://github.com/adrianblakey/slot-car-ecom/blob/main/docs/SettingsAndDragBrake.odt) of how this might work.
