@@ -11,15 +11,15 @@ Also, the circuit that drives the field effect transistors is designed so that i
 ## Some Numbers
 
 1. Let's say the motor runs at 180k RPM.
-1. With a 12pole motor, it's 180*12/2=1080 kERPM.
+1. With a 12 pole motor, it's 180*12/2=1080 kERPM.
 1. 1080000*6/60=108,000 commutations per second, or one commutation every ~9.26us (microsecond).
 
 At 120MHz the mcu is capable of doing approximately 1 instruction every 8 nano seconds - or 10,000 instructions every micro second. So in the time between each commutation (reading the back emf and energizing a different pair of coils) - we can run 92,500 instructions! If the code was hopelessly inefficient and everything had to be done in software (which it doesn't) there would be a lot of time to get things done.
 
 Halve all these numbers for the 64MHz mcu and then consider a 22,000Kv motor running maxed out at 12.5V = 275,000 RPM ...
 
-G071 MCU running at 64Mhz can roughly get around 750*1.33=1M ERPM, which with a 12 pole motor is 1000/6=166kRPM.
+The STM G071 MCU running at 64Mhz can roughly get around 750*1.33=1M ERPM, which with a 12 pole motor is 1000/6=166kRPM. This would mean it can commutate motors below ~13,500Kv.
 
 ## ERPM to RPM
 
-ERPM is the number of pole pairs your motor features. Poles are e.g. the magnets of a BLDC-Outrunner/Inrunner motor. If your motor has 12 magnets installed, your motor has 6 pole pairs. RPM = ERPM/pole pairs.
+ERPM is the number of pole pairs your motor features times the RPM. Poles are the number magnets of a BLDC-Outrunner or Inrunner motor. If your motor has 12 magnets (which most have), your motor has 6 pole pairs. If it has 6 (some of which have) - then the pole pairs are 3. RPM = ERPM / pole pairs; or RPM x pole pairs = ERPM.
