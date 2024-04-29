@@ -9,6 +9,6 @@
 * Get the iron hot - to about 430ºC. Some irons have a temperature indicator on them.
 * Clean the tip on a sponge. 
 * Tin the tip with a small amount of solder. 
-* Hold the solder wire above the pad, touch the iron on the pad and quickly feed in a tiny blob of solder. 
+* Hold the solder wire above the pad, touch the iron on the pad and quickly and feed in a tiny blob of solder. 
 * If the iron is hot and you do it right, the solder will melt on the pad in <½ second.
-* Take the iron away quickly as soon as the solder melts on the pad to leave a small shiny lump. DO NOT KEEP THE IRON ON THE PAD.
+* Take the iron away quickly as soon as the solder melts on the pad to leave a small shiny lump. ***DO NOT KEEP THE IRON ON THE PAD.***
