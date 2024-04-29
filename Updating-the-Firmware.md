@@ -2,13 +2,14 @@ In order to update the firmware - do the following:
 
 The overall process is as follows:
 
-* Use a computer or phone to download the binary file from github.
+* Make sure your computer or smartphone device is connected to the Internet.
+* Use it to download the binary file from [github](https://github.com/adrianblakey/slot-car-ecom/tree/main/bin).
 * Connect the WiFi link to the eCom.
-* Apply a small voltage to the eCom (say <5V)
+* Apply a small voltage to the eCom (say <5V).
 * Point your device to the eCom WiFi link.
 * Open a browser window and browse the WiFi link.
 * Click on the third tab.
-* Select the file.
+* Select the file that you downloaded onto your device.
 * Click update.
 
 In detail:
@@ -23,11 +24,11 @@ Once you've downloaded the binary, you need to switch your client device to poin
 
 Attach the WiFi Link to the eCom using the skinny little JST connector cable. This cable provides power and signal. **DO NOT** connect the USB-C to the WiFi Link.
 
-Apply some power to the eCom. If it's in a car, then connect the braids or lead wires to a power supply - keep the wheels raised because the motor will spin. Apply more than 3.3V but not more than 8V - enough to energize the WiFi link.
+Apply some power to the eCom. If it's in a car, then connect the braids or lead wires to a power supply - keep the wheels raised because the motor will spin. Apply more than 3.3V but not more than say 8V - enough to energize the WiFi link. You'll need to ensure your power supply is providing up to about 3 amps, the motor will need some current to start and the WiFi radio consumes some current too.
 
-Open the WiFi settings in your client device and find the WiFi link's SSID: ESCape32-WiFi-Link
+Open the WiFi settings in your client device and find the WiFi link's SSID: ***ESCape32-WiFi-Link***
 
-Connect to it - note it doesn't require a password.
+Connect to it - note: it doesn't require a password.
 
 Usually, the default browser on the client device will open to display the WiFi Link page. If it does not, navigate to: [http://escape32.local/](http://escape32.local/) It might take a second or two to refresh the page. Be patient and refresh the browser. When it's connected you'll notice a blue flashing led on the WiFi Link. The browser page [looks like these screenshots](https://github.com/neoxic/ESCape32/wiki/WiFiLink#screenshots).
 
@@ -41,19 +42,22 @@ This should open a file selection dialog in the browser. Navigate to where you d
 
 "Type" should (obviously) be "firmware".
 
-You might want to check "force".
+You might want to check "force" - if you get an "incompatible" message.
 
 Click on "Update"
 
-The process should complete successfully in a few seconds.
+The process should complete successfully in a few seconds and the name of the updated binary shall now appear at the bottom of the screen.
 
-Remove and reinstate power to the eCom. The motor should turn. Go through the connection process again and navigate to the firmware tab in the WiFi Link browser page again to ensure that the name of the firmware update now appears.
+The Remora will reboot, but you might also want to remove and reinstate power to the eCom. The motor should turn and all the parameter values are reset to the defaults - so you might want to set them again. Go through the connection process again and navigate to the firmware tab in the WiFi Link browser page again to ensure that the name of the firmware update now appears.
 
 Remove power.
 
 Unplug the WiFi cable.
 
 All done.
+
 ## Trouble shooting 
 
 If the SSID does not display, wait a minute or 2, sometimes it's slow to respond. If it does not respond within a couple of minutes, power off and check the connector is properly inserted in the socket.
+
+Do not have more than one browser window open to the URL.
