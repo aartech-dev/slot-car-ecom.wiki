@@ -6,21 +6,21 @@
 
 The motor is always rotating in the same direction, whether speeding-up or slowing-down. So both the back emf (when measured at the Remora supply lines) and the voltage at the hand-controller output are always positive.
 
-When accelerating or running at constant speed, electrical power has to be supplied to the motor to provide positive torque to overcome the mechanical load, meaning current flows out of the hand-controller.
+When accelerating or running at constant speed, electrical power has to be supplied to the motor to provide positive torque to overcome the mechanical load, therefore current flows out of the hand-controller.
 
-But, when braking (ignoring drag brake for the moment) the direction of torque has to be reversed to slow the motor (mechanical load). As torque is a function of current, this means that the direction of current flow now has to be into the hand-controller. Commonly this current is dumped into a brake resistor to absorb the kinetic energy of the car.
+But, when braking (ignoring drag brake for the moment) the direction of torque has to be reversed to slow the motor (mechanical load). As torque is a function of current, this means that the direction of current flow now has to be into the hand-controller. Commonly, this current is dumped into a brake resistor to absorb the kinetic energy of the car.
 
-Drag braking works in a different way, it shorts all three motor phase together (there is some control over this) and the kinetic energy is now dissipated in the motor not in an external brake resistor.
+Drag braking works in a different way, it shorts all three motor phase together (there is some control over this) and the kinetic energy is now dissipated in the motor, not in an external brake resistor.
 
-## Resistor braking
+## Resistor Braking
 
 When the car’s speed reduces, back emf reduces so current in the resistor also reduces. As the current has reduced the braking torque, which primarily depends on current, the current therefore reduces.
 
-This leads to heavy braking initially which tapers off, allowing the car to roll into the corner with reduced braking.
+This leads to heavy braking initially which tapers off, allowing the car to roll into a corner with reducing braking.
 
-## Anti-brake voltage
+## Anti-brake Voltage
 
-For braking to be effective there has to be somewhere for the current to go or else the car will just coast. Anti-brake is usually designed to provide current to the motor and not to receive current from it. Therefore, if the anti-brake circuit cannot sink current no braking will occur. (Suggested controller hack to test this: try adding one or two diodes in series with your brake resistor. The resistor will sink the current and the diodes will provide an offset voltage to keep Remora alive. A more sophisticated circuit could relatively easily be designed but the diode idea would prove if it works or not.)
+For braking to be effective there has to be somewhere for the current to go or else the car will just coast. Anti-brake is usually designed to provide current to the motor and not to receive current from it. Therefore, if the anti-brake circuit cannot sink current no braking will occur. (Suggested controller hack to test this: try adding one or two diodes in series with your brake resistor. The resistor will sink the current and the diodes will provide an offset voltage to keep Remora alive. A more sophisticated circuit could relatively easily be designed, but the diode idea would prove if it works or not.)
 
 The voltage at the Remora should be higher than the hand-controller voltage, as current flow is from Remora to the controller so voltage drops in the track wiring and braid add to the controller voltage.
 
