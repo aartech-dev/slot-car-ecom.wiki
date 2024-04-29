@@ -44,7 +44,7 @@ Connect to it. It does not require a password. A note: your WiFi link and everyo
 
 The WiFi link only allows one client to connect at a time, and it does reboot the Remora periodically, which causes it to lose power from the Remora and have to restart, which kills the WiFi connection. Most WiFi clients have a "auto join" option which will cause the client to immediately reconnect. However this can result in some strange and unexpected behavior that seems like a connected motor is pulsing.
 
-Depending on you device's software you may or may not be immediately redirected to a browser page at the link: [http://escape32.local](http://escape32.local) It should look like these ![screenshots](https://github.com/neoxic/ESCape32/wiki/WiFiLink#screenshots).
+Depending on you device's software you may or may not be immediately redirected to a browser page at the link: [http://escape32.local](http://escape32.local) It should look like these [screenshots](https://github.com/neoxic/ESCape32/wiki/WiFiLink#screenshots).
 
 If you are not redirected, open at browser at [this URL](http://escape32.local). Hint: it might be a good idea to keep this link in your browser's "bookmarks." Also note, modern browsers prefer to make secure connections using the https protocol rather than the http protocol and will a give a warning that can be ignored.
 
