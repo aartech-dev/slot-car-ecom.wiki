@@ -17,17 +17,17 @@ If you want to flash the Remora1 or simply update the motor controller (or rathe
 
 You can either obtain the binary files from this git repo, which are maintained in the [bin directory](https://github.com/adrianblakey/slot-car-ecom/tree/main/bin). 
 
-Or, you can [git](https://en.wikipedia.org/wiki/Git) clone the ESCape32 sources, and compile them yourself. You'll need a computer running Linux, MacOs or Windows to do this. There is a bit of complexity to set up the process and it's helpful to already have some software and programming skills to do this. But don't fear, we've explained all that.
+Or, you can [git](https://en.wikipedia.org/wiki/Git) clone the ESCape32 sources, and compile them yourself. You'll need a computer running Linux, macOS or Windows to do this. There is a bit of complexity to set up the process and it's helpful to already have some software and programming skills to do this. But don't fear, we've explained all that below.
 
 Alternatively - if you wanted something that's not supplied, you could hop on Discord and ask if someone would oblige and provide what you need.
 
 ## The Firmware Binaries 
 
-There is a [binary directory called "bin"] in git in which you'll find ESCape32 binaries built specifically for the part. There is a custom bootloader BOOT3_PA2_AUX_FAST_EXIT-rev2.bin and a couple of different firmware builds, named REMORA_*.bin.
+There is a [binary directory called "bin"] in github in which you'll find ESCape32 binaries built specifically for the Remora1. There is a custom bootloader BOOT3_PA2_AUX_FAST_EXIT-rev2.bin and a couple of different firmware builds, named REMORA_*.bin.
 
 You can download the sources of ESCape32 and build them yourself assuming you have a suitable machine on which to do so. We build ours on an Arch Linux laptop - it only takes a few seconds to do. There are other Linux distros. that'll work fine. We have also built them on Windows using [Linux Subsystem for Windows (wsl)](https://learn.microsoft.com/en-us/windows/wsl/install) - the process for which is described below.
 
-Note: the CMake is configured to use the gnu arm cross compiler and it assumes it's running on an Intel machine despite the binary targets being for an arm binary. I made a half hearted effort to try to get it to run on a Apple Silcon Mac without the cross compiler - but failed. I am told it can run be run in a [UTM](https://mac.getutm.app/) virtual machine on MacOS - but I haven't tried yet. If you have success doing this we'd like instructions - please file a defect and tell us how, or submit a pull request in git.
+Note: the CMake is configured to use the gnu arm cross compiler and it assumes it's running on an Intel machine despite the binary targets being for an arm binary. I made a half hearted effort to try to get it to run on a Apple Silicon Mac without the cross compiler - but failed. I am told it can be run in a [UTM](https://mac.getutm.app/) virtual machine on macOS - but I haven't tried yet. If you have success doing this we'd like instructions - please file a defect and tell us how, or submit a pull request in git.
 
 
 # The ESCape32 Firmware
@@ -45,16 +45,16 @@ The Remora1 is programmed using the ESCape32 firmware. There are a number of goo
 
 There are no code changes or patches to the ESCape32 firmware to run the Remora1. Although the ESCape32 build for it has a specific configuration as it does for other drone ESC's.
 
-In comparison to a commercial drone ESC, the board has some additional features that are not normally found on other ESC's - like the reverse polarity protection, and low voltage operation - that are overkill for a drone ESC. Interestingly, it also supports a digital interface that could theorectically allow it to be used in combination with a controller.
+In comparison to a commercial drone ESC, the board has some additional features that are not normally found on other ESC's - like the reverse polarity protection, and low voltage operation - that are overkill for a drone ESC. Interestingly, it also supports a digital interface that could theoretically allow it to be used in combination with a controller.
 
 ## Provided Binaries
 
-In order to flash the board you need 2 binary files. Namely:
+In order to flash the board from scratch you need 2 binary files. Namely:
 
-  - the bootloader
-  - the driver
+  - The bootloader.  
+  - The driver.  
 
-We have provided the bootloader binary and a couple of different builds of the driver. You only need to flash the Remora1 with an ESCape32 binary - once. Becuase the installed firmware can be updated with new firmware using the command line or better still the WiFi Link dongle. This is also the means by which you can change its operating parameters. Therefore it's a simple process if you want to try another binary with different compiled-in settings, or in future we advise updating to a newer release of the binary - just use the WiFi Link dongle and a browser.
+We have provided the bootloader binary and a couple of different builds of the driver. You only need to flash the Remora1 with an ESCape32 binary - once. Because the installed firmware can be updated with new firmware using the command line or the WiFi Link dongle. This is also the means by which you can change its operating parameters. Therefore it's a simple process if you want to try another binary with different compiled-in settings, or in future we advise updating to a newer release of the binary - just use the WiFi Link dongle and a browser.
 
 In the bin directory you'll find the following binaries: 
 
@@ -89,7 +89,7 @@ The firmware build is more complex, there's an explanation below which describes
 
 All the binaries are built from sources for ESCape32 and have no software added DEAD_TIME, which introduces a slight delay in switching. Dead time is delegated to the hardware. If you wish to test with dead time (which we know is unnecessary) please build your own or ask us for a build with a specific setting.
 
-The names of the binaries indicate the ANALOG_MIN and ANALOG_MAX values with which they were built. Refer to the [braking discussion below]( https://github.com/adrianblakey/slot-car-ecom/blob/main/README.md#notes-on-braking) in making your choice. The Ramora shall be supplied fully flashed and ready to go with the best choice based on our testing. Should you want to try something else, pick one of the above, download it and use the WiFi Link to upload a new binary. All of them have 100% duty cycle and no ramping. Use the WiFi Link to set specific parameter values to suit your precise needs.
+The names of the binaries indicate the ANALOG_MIN and ANALOG_MAX values with which they were built. Refer to the [braking discussion below]( https://github.com/adrianblakey/slot-car-ecom/blob/main/README.md#notes-on-braking) in making your choice. The Remora1 shall be supplied fully flashed and ready to go with the best choice based on our testing. Should you want to try something else, pick one of the above, download it and use the WiFi Link to upload a new binary. All of them have 100% duty cycle and no ramping. Use the WiFi Link to set specific parameter values to suit your precise needs.
 
 Note: The firmware has NOT been compiled with the "ANALOG" option so that the board and ESCape32 can be configured either by connecting a computer serial interface, or a WiFi "dongle" to the signal pins.
 
@@ -99,16 +99,14 @@ You can also obtain a "WiFi Link" board from Arseny and solder a connection to i
 
 # Building the Firmware
 
-If you want to build and flash your own version of the firmware the best place to study the settings is here:
-
-https://github.com/neoxic/ESCape32/wiki/Configuration#settings
+If you want to build and flash your own version of the firmware the best place to study the settings is here: https://github.com/neoxic/ESCape32/wiki/Configuration#settings
 
 Include the ANALOG option if you ***DON'T*** want CLI access for configuration, however better just to enable it by leaving the option out.
 
 You need to build 2 custom binaries, namely:
 
-  - the boot loader  
-  - the driver  
+  - A boot loader.    
+  - A driver.  
 
 Setting these targets in the CMakeLists.txt will enable both CLI and Analog throttle:
 
@@ -134,11 +132,11 @@ The drag brake determines the duty cycle of the energized phases when the analog
 
 The duty drag is set by default in the firmware to 0 and is an alterable parameter that can be set by means of the WiFi dongle or command line. It determines the percentage duty cycle of the drag brake that is applied when the voltage drops below ANALOG_MIN.
 
-The calculated and measured voltage to which the circuit will operate down to is 1.1VDC. The calculated and measured starting voltage is 1.3VDC. These voltages are a result of adding the buck booster circuit to the board.
+The calculated and measured voltage to which the circuit will operate down to is 1.16V. The calculated and measured starting voltage is 1.2VDC. These voltages are a result of adding the buck booster circuit to the board.
 
 The ANALOG_MIN value that's compiled in to the distributed firmware is 200, corresponding to about 1.1VDC, hence there is no room for the drag brake to turn on and have an effect.
 
-Therefore if it's important to be able to set the drag brake to something other than 0, it's necessary to compile the firmware with an ANALOG_MIN value of something higher than the current setting of 200.
+Therefore if it's important to be able to set the drag brake to something other than 0, it's necessary to compile the firmware with an ANALOG_MIN value of something higher than 200.
 
 Calculating the ANALOG_MIN/MAX values: 
 
