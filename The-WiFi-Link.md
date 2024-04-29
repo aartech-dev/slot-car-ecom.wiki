@@ -5,18 +5,18 @@ This is an ancillary device that attaches to a Remora1 in order to allow you to 
 There are a couple of different sources for this, (all of them called a WiFi Link), namely:
 
 1. Buy one from us.
-2. Make one yourself, by buying a ESP32 S3, flashing it and making the supplied KiCad design of the adapter.
+2. Make one yourself, by buying a ESP32 S2 mini, flashing it and making the supplied KiCad design of the adapter.
 3. Buy one from [ESCape32](https://www.ebay.ca/itm/126321893290), and obtain and solder on a cable.
 
 ## The Enclosure 
 
-We have developed a small 3D-printed case for this - but it's quite usable without. If you'd like one, you can buy one from us, or make some yourself. The STL files are in [the git repo](https://github.com/adrianblakey/slot-car-ecom/tree/main/WiFi-Link-Encl)
+We have developed a small 3D-printed case for this - but it's quite usable without one. If you'd like one, you can buy one from us at [https://aart.dev](https://aart.dev), or make some yourself. The STL files are in [the git repo](https://github.com/adrianblakey/slot-car-ecom/tree/main/WiFi-Link-Encl) - JLCPCB can help.
 
 ## Attaching it to the Remora1
 
-The WiFi link attaches to a Remora1 by a fine 4 wire cable terminated by very small JSF connectors. The connector socket on the Remora1 is a very small black part located on the top left side of the Remora1. The cable plugs into a socket voltage regulator card on our WiFi link which is mounted on an "off-the-shelf" ESP32 S2 micro.
+The WiFi link attaches to a Remora1 by a very fine four wire cable terminated by very small (.6mm) JST connectors. The connector socket on the Remora1 is a small black part located on the top left side of the Remora1. The other end of the cable plugs into a similar socket on a voltage regulator card on our WiFi link which is mounted on an "off-the-shelf" ESP32 S2 mini board.
 
-It's very easy to break the cable and its connector - we are working on a better solution. You can replace the cable by buying one from an electronics parts supplier, or ask us for one - it's a standard part. To make it easier to insert and remove the connector into the board, we have found hat a very small crocodile clip with one end bent over, make the task simpler and less error prone.
+It's very easy to break the cable and its connector - we are working on a better solution. You can replace the cable by buying one from an electronics parts supplier, or ask us for one - it's a standard part. To make it easier to insert and remove the connector into the board, we have found hat a very small crocodile clip with one end bent over, makes the task simpler and less error prone.
 
 ## Connecting the Cable
 
