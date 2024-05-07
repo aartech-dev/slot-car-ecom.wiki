@@ -26,7 +26,7 @@ that are affected by frequency to increase.
 |Parameter | Default Value |Comment|
 |----------|---------------|-------|
 |revdir|0|change this if motor runs backwards, so you do not have to re-solder the motor wires|
-|timing|4|a higher value might get result in more speed, but may be at the expense of brakes|
+|timing|16|a higher value might get result in more speed, but may be at the expense of brakes. Higher advance might be needed to sync Kv motors >10,000Kv|
 |duty_min|1|if drag brake is not used, most likely set it to 100%|
 |duty_max|100|set it to 100%, but if for any reason you do not want the car to have its highest top speed this can be reduced, but duty_min should be at the same or less|
 |freq_min|24|use the default of 24kHz. Remora will use this frequency for PWM during its startup procedure, but if current peaks are very high increase this value. May be some interaction with duty_spup|
