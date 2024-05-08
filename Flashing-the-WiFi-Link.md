@@ -2,8 +2,8 @@
 
 There are two different WiFi Link options:
 
-   The one sold by ESCape32 - which is a custom part.
-   One we've made based on a ESP32 S2, with and adapter board.
+   1. The one sold by ESCape32 - which is a custom part.    
+   1. One we've made based on a ESP32 S2, with and adapter board.    
 
 This page describes how to flash the latter with the ESCape32 released binary.
 
