@@ -26,6 +26,8 @@
 
 [The WiFI Link](https://github.com/adrianblakey/slot-car-ecom/wiki/The-WiFi-Link)
 
+[Flashing the WiFi Link](https://github.com/adrianblakey/slot-car-ecom/wiki/Flashing-the-WiFi-Link)
+
 [The Crocodile Clip](https://github.com/adrianblakey/slot-car-ecom/wiki/The-Crocodile-Clip)
 
 [Updating the Firmware](https://github.com/adrianblakey/slot-car-ecom/wiki/Updating-the-Firmware)
