@@ -1,5 +1,12 @@
 # Flashing the WiFi Link
 
+There are two different WiFi Link options:
+
+   The one sold by ESCape32 - which is a custom part.
+   One we've made based on a ESP32 S2, with and adapter board.
+
+This page describes how to flash the latter with the ESCape32 released binary.
+
 ## Flashing an ESP 2 WiFi Link
 
 Follow the link in the [ESCape32 Wiki](https://github.com/neoxic/ESCape32/wiki/WiFiLink) and install the tooling. Connect the board to a computer using a USB-C cable. Make sure you can see the device in the computer's USB device list. I had issues getting it to appear in Linux and resorted to using a Mac. We have also flashed the device using Windows.
