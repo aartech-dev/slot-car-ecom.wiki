@@ -322,21 +322,6 @@ Here's the process we used:
   - Power on at say 4v - restraining the motor  
   - This is where it's useful to have a command line or a WiFi dongle attached to enable you to change any compiled-in settings ...
 
-
-## The Simulation
-
-We have provided five SIMetrix simulations in the repo: [https://github.com/adrianblakey/slot-car-ecom/tree/main/Simetrix_simulation](https://github.com/adrianblakey/slot-car-ecom/tree/main/Simetrix_simulation)
-
-All run using the demo version of SIMetrix which is available from: https://www.simetrix.co.uk/
-
-These are for anyone who wants to understand more about Remora1 hardware operation and might perhaps want to test and compare working hardware.
-
-They provide voltages and currents at any point you want to probe.
-
-They all run and give some key waveforms by just pressing F9 on the computer keyboard.
-
-BLDCmotor_PowerStage_BackEMFsense.wxsch gives some brief instructions about using SIMetrix.
-
 # Building the sources on Windows
 
 Install wsl - follow this: https://learn.microsoft.com/en-us/windows/wsl/install
