@@ -10,7 +10,7 @@ There are a couple of different sources for this, (all of them called a WiFi Lin
 
 ## The Enclosure 
 
-We have developed a small 3D-printed case for this - but it's quite usable without one. If you'd like one, you can buy one from us at [https://aart.dev](https://aart.dev), or make some yourself. The STL files are in [the git repo](https://github.com/adrianblakey/slot-car-ecom/tree/main/WiFi-Link-Encl) - JLCPCB can help.
+We have developed a small 3D-printed case for ours - but it's quite usable without one. If you'd like one, you can buy one from us at [https://aart.dev](https://aart.dev), or make some yourself. The STL files are in [the git repo](https://github.com/adrianblakey/slot-car-ecom/tree/main/WiFi-Link-Encl) - JLCPCB can help.
 
 ## Connecting a WiFi dongle to the Remora
 
@@ -39,7 +39,6 @@ The ESP32 S2 needs two 5 pin headers soldering to the component side, the shield
 
 A double ended 0.6mm cable assembly (as you buy them) then plugs into the shield, (approximately inline with the USB-C).
 
-
 Size of the board is 29.4mm wide so female headers match ESP32 S2 hole positions × 14.36mm. If you wish to use an off-the-shelf ESP S2 board flashed with the equivalent ESCape32-provided firmware without the adapter you need to exercise some care because these boards are powered from their 3.3v power connector from power output from the Remora1.
 
 If you choose to connect the ESP32 S2 and the Remora1 together directly just using a cable then you **MUST** ensure you do not apply more than 3.3v to the Remora1 - hence the need for the adapter.
@@ -50,7 +49,7 @@ Send these off to JLCPCB to get parts made - we made 20 for about $75.
 
 ## The Connector Cable
 
-The final part is connected to the Remora1 by means of a connector cable.
+The WiFi Link is connected to the Remora1 by means of a connector cable.
 
 The connector system is by JST and is the XSR series. Obtain the cable assembly from these suppliers:
 
@@ -69,11 +68,18 @@ Digikey: (£12 delivery for orders < £33)
 [https://www.digikey.co.uk/en/products/detail/jst-sales-america-inc/A04XSR04XSR36R152A/6194782](https://www.digikey.co.uk/en/products/detail/jst-sales-america-inc/A04XSR04XSR36R152A/6194782)  
 [https://www.digikey.co.uk/en/help-support/delivery-information/delivery-time-and-cost](https://www.digikey.co.uk/en/help-support/delivery-information/delivery-time-and-cost)  
 
-## The ESP32 WiFi Link
+## The ESP32 WiFi Link Dongle
 
-These boards are an amalgam of the ESP32 and the adapter circuit. They can be ordered from Arseny directly for about $15.
+These boards are an amalgam of the ESP32 and the adapter circuit. Arseny produces these and they can be ordered from him directly for about $15.
 
-He advertises them on EBay: [https://www.ebay.ca/itm/126321893290](https://www.ebay.ca/itm/126321893290) or perhaps send him a DM to @senyx on Discord.
+He advertises them on EBay: [https://www.ebay.ca/itm/126321893290](https://www.ebay.ca/itm/126321893290) or try sending him a DM to @senyx on Discord.
+
+If you choose to use on of these you'll need to make up a cable to attach it to the Remora1. Connect it as follows:
+
+  Pin 1 -   
+  Pin 2 -  
+  Pin 3 -  
+  Pin 4 -  
 
 ## Attaching it to the Remora1
 
