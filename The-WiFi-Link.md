@@ -81,6 +81,7 @@ If you choose to use on of these you'll need to make up a cable to attach it to 
   Pin 3 -  
   Pin 4 -  
 
+[[images/dongle_and_cable.jpg]]
 ## Attaching it to the Remora1
 
 The WiFi link attaches to a Remora1 by a very fine four wire cable terminated by very small (.6mm) JST connectors. The connector socket on the Remora1 is a small black part located on the top left side of the Remora1. The other end of the cable plugs into a similar socket on a voltage regulator card on our WiFi link which is mounted on an "off-the-shelf" ESP32 S2 mini board.
