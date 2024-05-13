@@ -1,8 +1,6 @@
-# Changing the Motor Direction of Rotation
+There are two ways to do this, either:
 
-Either:
-
-Swap 2 of the phase wires.
+Swap two of the motor phase wires.
 
 Or:
 
