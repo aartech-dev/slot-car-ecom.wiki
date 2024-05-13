@@ -1,5 +1,3 @@
-# The WiFi Link
-
 This is an ancillary device that attaches to a Remora1 in order to allow you to change and save a Remora's configuration. You'll only need one of these for all your Remoras.
 
 There are a couple of different sources for this, (all of them called a WiFi Link), namely:
