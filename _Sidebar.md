@@ -42,6 +42,8 @@
 
 [The (Devil is in) Details](https://github.com/adrianblakey/slot-car-ecom/wiki/The-(Devil-is-in)-Details)
 
+[The ESCape32 Firmware](https://github.com/adrianblakey/slot-car-ecom/wiki/The-ESCape32-Firmware)
+
 [Simetrix Circuit Simulation](https://github.com/adrianblakey/slot-car-ecom/wiki/Simetrix-Circuit-Simulation)
 
 [Why Can It Commutate a Very High Kv Motor?](https://github.com/adrianblakey/slot-car-ecom/wiki/Why-Can-It-Commutate-a-22,000Kv-Motor%3F)
