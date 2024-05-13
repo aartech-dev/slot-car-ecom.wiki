@@ -32,11 +32,11 @@ The board is small enough to fit conveniently in a chassis. We have 3D-printed b
 
 ## Connecting a Motor
 
-Before attaching the three motor phase wires you might want to use a couple of leads with crocodile clips on each end to rig the wires to the pads to ensure the motor rotates in the correct direction. You'll notice the board has the characters "U", "V" and "W" printed next to a pad. These indicate the corresponding motor phase that the pad drives.
+Before attaching the three motor phase wires you might want to use a couple of leads with crocodile clips on each end to rig the wires to the pads to ensure the motor rotates in the correct direction. You'll notice the board has the characters "U", "V" and "W" printed next to a pad. These indicate the corresponding motor phase that the pad drives. For a lot of motors you'll find the wires are lined up in this order.
 
-There is a fifty/fifty chance that you'll connect the motor so that it spins in the desired anti-clockwise direction, to move the car forward. If it runs the opposite direction [change its direction](https://github.com/adrianblakey/slot-car-ecom/wiki/Changing-The-Motor-Direction).
+There is a fifty/fifty chance that you'll connect the motor so that it spins in the desired anti-clockwise direction, to move the car forward. If the motor runs in the opposite direction reverse two motor wires. Alternatively [change the motor's direction](https://github.com/adrianblakey/slot-car-ecom/wiki/Changing-The-Motor-Direction) in the settings.
 
-You'll notice that the motor phase soldering pads are drilled to accept connectors to help you if you'd like to use them. So, instead of soldering wires to the power pads you could solder on connectors. If you choose to do this, make sure the connectors you choose have appropriate mechanical and electrical properties. Note: the board itself is capable of carrying up to 18V, and current of 18amps - for a short duration. Slot car motors are capable of drawing a lot of current especially when they start and if they do not synchronize. 
+You'll notice that the motor phase soldering pads are drilled to accept connectors to help you if you'd like to use them. So, instead of soldering wires to the power pads you could solder on connectors. If you choose to do this, make sure the connectors you choose have appropriate mechanical and electrical properties. Note: the board itself is capable of carrying up to 18V, and current of 18amps - for a short duration. Slot car motors are capable of drawing a lot of current especially when they start especially if they do not synchronize. 
 
 Soldering is a better solution because it's electrically and mechanically sound. And in an accident there is, if you've done it right less chance of a connector coming loose.
 
