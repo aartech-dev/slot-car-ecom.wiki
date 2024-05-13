@@ -1,5 +1,3 @@
-# Obtaining One For Yourself
-
 If you want one of these - you have a few choices, namely:
 
   1. [Buy one from us.](https://aart.dev)
