@@ -1,5 +1,3 @@
-# Getting Started
-
 If you've just received a Remora1 and do not know what to do next - read on ...
 
 ## What's in the Box?
