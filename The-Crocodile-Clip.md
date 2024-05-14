@@ -1,5 +1,3 @@
-# The Little Croc Clip
-
 If you have received a crocodile clip with the board and are wondering what it's for - read on.
 
 It's included to help you remove the WiFi Link cable from the eCom.
