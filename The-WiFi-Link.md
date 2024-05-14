@@ -12,12 +12,12 @@ We have developed a small 3D-printed enclosure for ours - but it's quite usable 
 
 ## Connecting a WiFi dongle to the Remora
 
-If you look very closely at the Remora you'll see a very small .6mm, 4 pin connector on the top of the board. This exports 4 connections, namely:
+If you look very closely at the Remora you'll see a very small .6mm, 4 pin JST connector socket on the top of the board. This exports 4 connections, looking down from the top as it is inserted into the socket on the Remora1:
 
-   - +3.3V: pin 3.
-   - PA2 (mcu signal): pin 2, second from the left, on the input to the Remora1.   
-   - PA15 (mcu signal):  pin1 
-   - GND pin 4, far right, on the input to the Remora1.   
+   - PA15 (mcu signal):  pin1 (far left).   
+   - PA2 (mcu signal): pin 2 (second from the left).    
+   - VIN (+ve power from the eCom): pin 3 (third from the left).  
+   - GND (-ve ground from the eComp): pin 4 (far right).     
 
 The connector cable we supply is correctly wired for this socket.
 
