@@ -75,6 +75,8 @@ If the browser display does not refresh, try forcibly refresh the browser.
 
 If the device and the Remora seem like they are "pulsing" or continually rebooting ***make sure you do not have more than one web page open to the WiFi link***. This could be because you have the link open in more than one tab or browser.
 
+If things behave badly - suspect the socket on either the adapter or eCom have bad connections to the board. They are fragile, and it's possible that they were not properly soldered to the boards in the manufacturing process. Ask us for a replacement ...
+
 ## Removing the Connector
 
 The easiest and safest way to remove the connector from the socket on the board is to use a [2mm crocodile clip](https://github.com/adrianblakey/slot-car-ecom/wiki/The-Crocodile-Clip) with one end bent over at 90º. We should have provided you with one if you bought a WiFi Link from us. It's also helpful to have a slightly long thumbnail if you don't have one.
