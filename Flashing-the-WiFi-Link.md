@@ -1,5 +1,3 @@
-# Flashing the WiFi Link
-
 There are two different WiFi Link options:
 
    1. The one sold by ESCape32 - which is a custom part.    
