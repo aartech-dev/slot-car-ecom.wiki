@@ -3,7 +3,7 @@ This is an ancillary device that attaches to a Remora1 in order to allow you to 
 There are a couple of different sources for this, (all of them called a WiFi Link), namely:
 
 1. Buy one from us.  
-2. Make one yourself, by buying a ESP32 S2 mini, flashing it, and (optionally) making the supplied [KiCad design of the adapter](https://github.com/adrianblakey/slot-car-ecom/tree/main/KiCad_ESP32Mini_interface).  
+2. Make one yourself, by buying a ESP32 S2 mini, flashing it, and optionally, either buying or [making](https://github.com/adrianblakey/slot-car-ecom/tree/main/KiCad_ESP32Mini_interface) the [adapter shield](https://github.com/adrianblakey/slot-car-ecom/wiki/The-ESP32-S2-WiFi-Link-Adapter-(Shield)).  
 3. Buy one from [ESCape32](https://www.ebay.ca/itm/126321893290), and obtain and solder on a cable to attach it to the Remora1.  
 
 ## The Enclosure 
