@@ -14,20 +14,20 @@ We have developed a small 3D-printed enclosure for ours - but it's quite usable 
 
 If you look very closely at the Remora you'll see a very small .6mm, 4 pin JST connector socket on the top of the board. This exports 4 connections, looking down from the top as it is inserted into the socket on the Remora1:
 
-   - PA15 (mcu signal):  pin1 (far left).   
+   - PA15 (mcu signal):  pin 1 (far left).   
    - PA2 (mcu signal): pin 2 (second from the left).    
    - VIN (+ve power from the eCom): pin 3 (third from the left).  
    - GND (-ve ground from the eComp): pin 4 (far right).     
 
-The connector cable we supply is correctly wired for this socket.
+Hint: Look at page 3 of the KiCad schematic - top right J1.
+
+The connector cable we supply is correctly wired to connect this socket on the Remora1 to the WiFi link and you'll notice one of the signal wires is deliberately crossed over.
 
 If you choose to use the ESCape32 WiFi Link Dongle, you'll need to cut off one end of the connector cable, carefully strip a couple of millimeters of insulation off the wires and then solder them on to the corresponding pins on the dongle.
 
-These need to be connected to the equivalent pins of an ESP S2 or ESCape32 WiFi link. 
+### The ESP32 S2 WiFi Link Adapter
 
-### The ESP S2 Adapter
-
-To prevent damaging the ESP32 S2 by applying too many volts there is an adapter that uses a Low Drop Out (LDO) regulator to limit the ESP32 S2 voltage to 3.3V.
+To prevent damaging the ESP32 S2 by applying too many volts to it there is an adapter that uses a Low Drop Out (LDO) regulator to limit the voltage supplied by the eCom to the ESP32 S2 to 3.3V.
 
 The modern terminology for this type of small board to go with a mcu board, would be called a shield.
 
