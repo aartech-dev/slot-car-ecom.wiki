@@ -2,13 +2,13 @@ This is an ancillary device that attaches to a Remora1 in order to allow you to 
 
 There are a couple of different sources for this, (all of them called a WiFi Link), namely:
 
-1. Buy one from us.
-2. Make one yourself, by buying a ESP32 S2 mini, flashing it and making the supplied KiCad design of the adapter.
-3. Buy one from [ESCape32](https://www.ebay.ca/itm/126321893290), and obtain and solder on a cable.
+1. Buy one from us.  
+2. Make one yourself, by buying a ESP32 S2 mini, flashing it, and (optionally) making the supplied KiCad design of the adapter.  
+3. Buy one from [ESCape32](https://www.ebay.ca/itm/126321893290), and obtain and solder on a cable to attach it to the Remora1.  
 
 ## The Enclosure 
 
-We have developed a small 3D-printed case for ours - but it's quite usable without one. If you'd like one, you can buy one from us at [https://aart.dev](https://aart.dev), or make some yourself. The STL files are in [the git repo](https://github.com/adrianblakey/slot-car-ecom/tree/main/WiFi-Link-Encl) - JLCPCB can help.
+We have developed a small 3D-printed enclosure for ours - but it's quite usable without one. If you'd like one, you can buy one from us at [https://aart.dev](https://aart.dev), or make some yourself. The STL files are in [the git repo](https://github.com/adrianblakey/slot-car-ecom/tree/main/WiFi-Link-Encl) if you'd like to make one yourself, JLCPCB can help.
 
 ## Connecting a WiFi dongle to the Remora
 
@@ -75,9 +75,9 @@ He advertises them on EBay: [https://www.ebay.ca/itm/126321893290](https://www.e
 If you choose to use on of these you'll need to make up a cable to attach it to the Remora1. Connect it as follows:
 
   Pin 1 -   
-  Pin 2 -  
+  Pin 2 -  PA1
   Pin 3 -  
-  Pin 4 -  
+  Pin 4 -  Ground
 
 [[images/dongle_and_cable.jpg]]
 ## Attaching it to the Remora1
