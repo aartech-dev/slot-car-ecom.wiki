@@ -21,7 +21,7 @@ If you look very closely at the Remora you'll see a very small .6mm, 4 pin JST c
 
 Hint: Look at page 3 of the KiCad schematic - top right J1.
 
-The connector cable we supply is correctly wired to connect this socket on the Remora1 to the WiFi link and you'll notice one of the signal wires is deliberately crossed over.
+The [connector cable](https://github.com/adrianblakey/slot-car-ecom/wiki/The-Connector-Cable) we supply is correctly wired to connect this socket on the Remora1 to the WiFi link and you'll notice one of the signal wires is deliberately crossed over.
 
 If you choose to use the ESCape32 WiFi Link Dongle, you'll need to cut off one end of the connector cable, carefully strip a couple of millimeters of insulation off the wires and then solder them on to the corresponding pins on the dongle.
 
@@ -44,27 +44,6 @@ If you choose to connect the ESP32 S2 and the Remora1 together directly just usi
 If you want to make your own adapter the KiCad design for these boards is located here [https://github.com/adrianblakey/slot-car-ecom/tree/main/KiCad_ESP32Mini_interface](https://github.com/adrianblakey/slot-car-ecom/tree/main/KiCad_ESP32Mini_interface)
 
 Send these off to JLCPCB to get parts made - we made 20 for about $75.
-
-## The Connector Cable
-
-The WiFi Link is connected to the Remora1 by means of a connector cable.
-
-The connector system is by JST and is the XSR series. Obtain the cable assembly from these suppliers in the UK:
-
-Farnell: (£10 delivery for orders < £40)
-
-[https://uk.farnell.com/jst-japan-solderless-terminals/04xsrxsr36l100/lead-100mm-xsr-rcpt-36awg-4way/dp/2347802](https://uk.farnell.com/jst-japan-solderless-terminals/04xsrxsr36l100/lead-100mm-xsr-rcpt-36awg-4way/dp/2347802)  
-[https://uk.farnell.com/help-delivery-information](https://uk.farnell.com/help-delivery-information)  
-
-RS: (£7 for orders < £50, but no stock, & the headline says 1.5m long but the text description says 150mm)
-
-[https://uk.rs-online.com/web/p/wire-to-board-cables/8201686](https://uk.rs-online.com/web/p/wire-to-board-cables/8201686)  
-[https://uk.rs-online.com/web/content/support/all-articles/delivery](https://uk.rs-online.com/web/content/support/all-articles/delivery)  
-
-Digikey: (£12 delivery for orders < £33)
-
-[https://www.digikey.co.uk/en/products/detail/jst-sales-america-inc/A04XSR04XSR36R152A/6194782](https://www.digikey.co.uk/en/products/detail/jst-sales-america-inc/A04XSR04XSR36R152A/6194782)  
-[https://www.digikey.co.uk/en/help-support/delivery-information/delivery-time-and-cost](https://www.digikey.co.uk/en/help-support/delivery-information/delivery-time-and-cost)  
 
 ## The ESP32 WiFi Link Dongle
 
