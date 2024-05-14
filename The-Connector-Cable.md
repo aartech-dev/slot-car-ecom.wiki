@@ -7,7 +7,7 @@ Farnell: (£10 delivery for orders < £40)
 [https://uk.farnell.com/jst-japan-solderless-terminals/04xsrxsr36l100/lead-100mm-xsr-rcpt-36awg-4way/dp/2347802](https://uk.farnell.com/jst-japan-solderless-terminals/04xsrxsr36l100/lead-100mm-xsr-rcpt-36awg-4way/dp/2347802)  
 [https://uk.farnell.com/help-delivery-information](https://uk.farnell.com/help-delivery-information)  
 
-RS: (£7 for orders < £50, but no stock, & the headline says 1.5m long but the text description says 150mm)
+RS: (£7 for orders < £50, the headline says 1.5m long but the text description says 150mm)
 
 [https://uk.rs-online.com/web/p/wire-to-board-cables/8201686](https://uk.rs-online.com/web/p/wire-to-board-cables/8201686)  
 [https://uk.rs-online.com/web/content/support/all-articles/delivery](https://uk.rs-online.com/web/content/support/all-articles/delivery)  
