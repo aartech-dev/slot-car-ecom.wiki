@@ -69,9 +69,7 @@ In the bin directory you'll find the following binaries:
  
 They are all built on Linux from the latest ESCape32 sources. 
 
-The following build options are used:
-
-For the bootloader:
+The following [bootloader build options](https://github.com/neoxic/ESCape32/wiki/BuildOptions) are used:
 
     add_target(BOOT3_PA2_XF STM32F0 AT32F4 IO_PA2 IO_AUX FAST_EXIT) 
 
