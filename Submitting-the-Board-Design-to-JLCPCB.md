@@ -1,6 +1,6 @@
 # The Board Design Files
 
-In this github repo you'll find the complete set of KiCad files for the design in the [directory AART11](https://github.com/adrianblakey/slot-car-ecom/tree/main/AART11). We chose KiCad because it's freely available and there's plenty of information to describe how to use it.
+In this github repo you'll find the complete set of KiCad 7 files for the design in the [directory AART11](https://github.com/adrianblakey/slot-car-ecom/tree/main/AART11). We chose KiCad because it's freely available and there's plenty of information to describe how to use it.
 
 If you so wish you can modify the design and create your own variation. If you choose to do that we'd like to know about it. Alternatively, if you have issues with the design please file an issue on github and we'll try to address it for you.
 
@@ -16,9 +16,9 @@ The process to generate the files in production was as follows:
   - Open the pcb editor.
   - Use the Fabrication Toolkit icon to generate the Gerber, bill of materials (bom) and placement files.
 
-Note: There are a couple of defects in this plugin that incorrectly swaps the columns around in the placement and bom files. The corrected files are checked in to repo. in the "production" directory. Note: this defect might be a result on not setting up the plugin correctly - if you know how to fix it - submit a defect and tell us how.
+Note: There are a couple of defects in this plugin that incorrectly swaps the columns around in the placement and bom files. The corrected files are checked in to repo. in the "production" directory. Note: this defect might be a result of not setting up the plugin correctly - if you know how to fix it - submit a defect and tell us how.
 
-If you run the design through the pcb design rules checker it'll give warning messages. These are generally caused by parts overlapping each other. I was always told "a warning is an error" - and needs to be addressed. Despite this advice you may ignore them. We are in the process of addressing them and will provide an update to the design files.
+If you run the design through the pcb design rules checker it might give warning messages. These are generally caused by parts overlapping each other. I was always told "a warning is an error" - and needs to be addressed. Despite this advice you may ignore them. We are in the process of addressing them and will provide an update to the design files.
 
 There are 2 types of vias used in the pcb design. They differ in size to differentiate one type from the other. We asked JLCPCB about this before submitting the design because their order input only allows you to specify one type of via. 
 
