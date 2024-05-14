@@ -3,8 +3,8 @@ If you have manufactured a board you'll need to install firmware on it by flashi
 You'll need:
 
    - a computer running Windows or Linux.
-   - a USB serial interface or "dongle" (different from the WiFi dongle to change the operating parameters) - we use the [PWLINK2.](https://www.powerwriter.com/index/index/products.html?p=5&c=description). Do a search to find them. You can pck one up from EBay for about $12.
-   - connectors to connect the dongle to the board - we use spring loaded pin connectors (pictures and links to come). These probably come from [Farnell](https://uk.farnell.com/) in the UK.
+   - a USB serial interface or "dongle" (different from the WiFi dongle to change the operating parameters) - we use the [PWLINK2.](https://www.powerwriter.com/index/index/products.html?p=5&c=description). Do a search to find them on AliExpress or you can pick one up from EBay for about $12.
+   - connectors to connect the dongle to the board - we use spring loaded pin connectors. These probably come from [Farnell](https://uk.farnell.com/) in the UK.
    - computer software to flash the board using the dongle - for Windows use [Power Writer](https://www.powerwriter.com/index/index/products.html?p=5&c=description) or [the OpenOCD fork for Artery MCU's](https://github.com/ArteryTek/openocd)
 
 To use the PWLINK2 you'll either need a Windows computer on which to run the PowerWriter software, or a Linux/macOS machine to run the OpenOCD software.
