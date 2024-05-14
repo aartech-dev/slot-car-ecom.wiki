@@ -42,7 +42,7 @@ There are no code changes or patches to the ESCape32 firmware to run the Remora1
 
 In comparison to a commercial drone ESC, the board has some additional features that are not normally found on other ESC's - like the reverse polarity protection, and low voltage operation - that are overkill for a drone ESC. Interestingly, it also supports a digital interface that could theoretically allow it to be used in combination with a controller.
 
-## Provided Binaries
+# Provided Binaries
 
 In order to flash the board from scratch you need 2 binary files. Namely:
 
@@ -63,17 +63,17 @@ The complete set of [bootloader build options](https://github.com/neoxic/ESCape3
 
 For the firmware targets are all very similar and only differ in their "ANALOG_MIN" and "ANALOG_MAX" values. The other build options set hardware-specific features that must not be changes and parameter default values, that can be changed by attaching a WiFi Link.
 
-Hardwaare specific settings are:
+Hardware-specific settings are:
 
-    AT32F421    
-    DEAD_TIME=0  
-    COMP_MAP=123  
-    ANALOG_PIN=6   
-    ARM=0   
-    VOLUME=0 
-    INPUT_MODE=1 
-    IO_AUX 
-    FULL_DUTY 
+   AT32F421    
+   DEAD_TIME=0  
+   COMP_MAP=123  
+   ANALOG_PIN=6   
+   ARM=0   
+   VOLUME=0 
+   INPUT_MODE=1 
+   IO_AUX 
+   FULL_DUTY 
    
 The firmware build is more complex, there's an explanation below which describes the parameters, there is a complete description of all the build options on the [ESCape32 WiKi](https://github.com/neoxic/ESCape32/wiki/BuildOptions).
 
