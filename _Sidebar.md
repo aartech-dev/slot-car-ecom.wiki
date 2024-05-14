@@ -30,6 +30,8 @@
 
 [The Crocodile Clip](https://github.com/adrianblakey/slot-car-ecom/wiki/The-Crocodile-Clip)
 
+[The Connector Cable](https://github.com/adrianblakey/slot-car-ecom/wiki/The-Connector-Cable)
+
 [Updating the Firmware](https://github.com/adrianblakey/slot-car-ecom/wiki/Updating-the-Firmware)
 
 [Understanding the firmware](https://github.com/adrianblakey/slot-car-ecom/wiki/Understanding-the-Firmware)
