@@ -23,7 +23,7 @@ Hint: Look at page 3 of the KiCad schematic - top right J1.
 
 The [connector cable](https://github.com/adrianblakey/slot-car-ecom/wiki/The-Connector-Cable) we supply is correctly wired to connect this socket on the Remora1 to the WiFi link and you'll notice one of the signal wires is deliberately crossed over.
 
-If you choose to use the ESCape32 WiFi Link Dongle, you'll need to cut off one end of the connector cable, carefully strip a couple of millimeters of insulation off the wires and then solder them on to the corresponding pins on the dongle.
+If you choose to use the [ESCape32 WiFi Link Dongle](https://github.com/adrianblakey/slot-car-ecom/wiki/The-ESCape32-WiFi-Link-Dongle), you'll need to cut off one end of the connector cable, carefully strip a couple of millimeters of insulation off the wires and then solder them on to the corresponding pins on the dongle.
 
 ## Attaching it to the Remora1
 
