@@ -49,7 +49,7 @@ Send these off to JLCPCB to get parts made - we made 20 for about $75.
 
 The WiFi Link is connected to the Remora1 by means of a connector cable.
 
-The connector system is by JST and is the XSR series. Obtain the cable assembly from these suppliers:
+The connector system is by JST and is the XSR series. Obtain the cable assembly from these suppliers in the UK:
 
 Farnell: (£10 delivery for orders < £40)
 
