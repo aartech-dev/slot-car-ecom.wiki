@@ -1,6 +1,6 @@
 These boards are an amalgam of the ESP32 S2 WiFi Link and an integrated adapter circuit. They are a custom design that Arseny produces and they can be ordered from him directly for about $15. They come flashed and ready to use.
 
-They are available commercially from EBay: [https://www.ebay.ca/itm/126321893290](https://www.ebay.ca/itm/126321893290) or try sending him a DM to @senyx on Discord.
+They were available commercially on EBay: [https://www.ebay.ca/itm/126321893290](https://www.ebay.ca/itm/126321893290) or try sending him a DM to @senyx on Discord.
 
 These are considered a reference design and an alternative to the part we built by adding an adapter to a generic ESP32 S2.
 
@@ -23,3 +23,5 @@ We haven't tried connecting the other pins - however, pin 3 on the connector cab
   4.8 - 8.4V (second from the right on the dongle) labelled "+" on the dongle - the indication is you need to be supply power to the eCom between greater than 4.8V and less than 8.4V. If you have a motor attached consider supplying the lower voltage.  
 
 [[images/dongle_and_cable.jpg]]
+
+To use it, power the dongle using a USB-C cable connected to a power supply or smart device, and attach power to the Remora1. It works exactly like the WiFi Link - the same SSID and URL.
