@@ -14,10 +14,10 @@ We have developed a small 3D-printed case for ours - but it's quite usable witho
 
 If you look very closely at the Remora you'll see a very small .6mm, 4 pin connector on the top of the board. This exports 4 connections, namely:
 
-   - +3.3 vdc
-   - GND
-   - PA1
-   - PA15
+   - +3.3 vdc.   
+   - PA1 (mcu signal): pin 2, second from the left, on the input to the Remora1.   
+   - PA15 (mcu signal):   
+   - GND pin 4, far right, on the input to the Remora1.   
 
 The connector cable we supply is correctly wired for this socket.
 
