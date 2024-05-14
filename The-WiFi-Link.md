@@ -3,20 +3,20 @@ This is an ancillary device that attaches to a Remora1 in order to allow you to 
 There are a couple of different sources for this, (all of them called a WiFi Link), namely:
 
 1. Buy one from us.  
-2. Make one yourself, by buying a ESP32 S2 mini, flashing it, and (optionally) making the supplied KiCad design of the adapter.  
+2. Make one yourself, by buying a ESP32 S2 mini, flashing it, and (optionally) making the supplied [KiCad design of the adapter](https://github.com/adrianblakey/slot-car-ecom/tree/main/KiCad_ESP32Mini_interface).  
 3. Buy one from [ESCape32](https://www.ebay.ca/itm/126321893290), and obtain and solder on a cable to attach it to the Remora1.  
 
 ## The Enclosure 
 
-We have developed a small 3D-printed enclosure for ours - but it's quite usable without one. If you'd like one, you can buy one from us at [https://aart.dev](https://aart.dev), or make some yourself. The STL files are in [the git repo](https://github.com/adrianblakey/slot-car-ecom/tree/main/WiFi-Link-Encl) if you'd like to make one yourself, JLCPCB can help.
+We have developed a small 3D-printed enclosure for ours - but it's quite usable without one. If you'd like one, you can buy one from us at [https://aart.dev](https://aart.dev), or make some yourself. The STL files to print them are in [the git repo](https://github.com/adrianblakey/slot-car-ecom/tree/main/WiFi-Link-Encl) - [JLCPCB's 3D printing service can help](https://jlc3dp.com/).
 
 ## Connecting a WiFi dongle to the Remora
 
 If you look very closely at the Remora you'll see a very small .6mm, 4 pin connector on the top of the board. This exports 4 connections, namely:
 
-   - +3.3 vdc.   
-   - PA1 (mcu signal): pin 2, second from the left, on the input to the Remora1.   
-   - PA15 (mcu signal):   
+   - +3.3V: pin 3.
+   - PA2 (mcu signal): pin 2, second from the left, on the input to the Remora1.   
+   - PA15 (mcu signal):  pin1 
    - GND pin 4, far right, on the input to the Remora1.   
 
 The connector cable we supply is correctly wired for this socket.
