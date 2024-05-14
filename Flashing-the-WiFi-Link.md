@@ -13,11 +13,11 @@ Download the [binary](https://github.com/neoxic/ESCape32-WiFi-Link/releases/tag/
 
 Before you flash the device connect the device to your computer using a suitable USB-C cable. Then, reset the device by following this process:  
 
-  Hold the board between thumb and index finger in left hand.  
-  Plug the USB-C cable at right.  
-  With right index finger hold the "0" button in.  
-  With thumb, press RST button and release it.  
-  Release the "0" button.  
+  1. Hold the board between thumb and index finger in left hand.  
+  1. Plug the USB-C cable at right.  
+  1. With right index finger hold the "0" button in.  
+  1. With thumb, press RST button and release it.  
+  1. Release the "0" button.  
 
 On a Mac, use the esptool python program to flash it. Detect the correct USB port by listing the devices before and after plugging it in, using this command from a terminal window:
 
