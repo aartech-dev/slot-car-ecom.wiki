@@ -1,4 +1,4 @@
-These boards are an amalgam of the ESP32 S2 WiFi Link and an integrated adapter circuit. They are a custom design that Arseny produces and they can be ordered from him directly for about $15.
+These boards are an amalgam of the ESP32 S2 WiFi Link and an integrated adapter circuit. They are a custom design that Arseny produces and they can be ordered from him directly for about $15. They come flashed and ready to use.
 
 They are available commercially from EBay: [https://www.ebay.ca/itm/126321893290](https://www.ebay.ca/itm/126321893290) or try sending him a DM to @senyx on Discord.
 
