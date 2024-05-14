@@ -4,7 +4,7 @@ There are a couple of different sources for this, (all of them called a WiFi Lin
 
 1. Buy one from us.  
 2. Make one yourself, by buying a ESP32 S2 mini, flashing it, and optionally, either buying or [making](https://github.com/adrianblakey/slot-car-ecom/tree/main/KiCad_ESP32Mini_interface) the [adapter shield](https://github.com/adrianblakey/slot-car-ecom/wiki/The-ESP32-S2-WiFi-Link-Adapter-(Shield)).  
-3. Buy one from [ESCape32](https://www.ebay.ca/itm/126321893290), and obtain and solder on a [connector cable](https://github.com/adrianblakey/slot-car-ecom/wiki/The-Connector-Cable) to attach it to the Remora1.  
+3. Buy an [ESCape32 WiFi Dongle](https://github.com/adrianblakey/slot-car-ecom/wiki/The-ESCape32-WiFi-Link-Dongle) and obtain and solder on a [connector cable](https://github.com/adrianblakey/slot-car-ecom/wiki/The-Connector-Cable) to attach it to the Remora1.  
 
 ## The Enclosure 
 
@@ -25,20 +25,6 @@ The [connector cable](https://github.com/adrianblakey/slot-car-ecom/wiki/The-Con
 
 If you choose to use the ESCape32 WiFi Link Dongle, you'll need to cut off one end of the connector cable, carefully strip a couple of millimeters of insulation off the wires and then solder them on to the corresponding pins on the dongle.
 
-## The ESP32 WiFi Link Dongle
-
-These boards are an amalgam of the ESP32 and the adapter circuit. Arseny produces these and they can be ordered from him directly for about $15.
-
-He advertises them on EBay: [https://www.ebay.ca/itm/126321893290](https://www.ebay.ca/itm/126321893290) or try sending him a DM to @senyx on Discord.
-
-If you choose to use on of these you'll need to make up a cable to attach it to the Remora1. Connect it as follows:
-
-  Pin 1 -   
-  Pin 2 -  PA1
-  Pin 3 -  
-  Pin 4 -  Ground
-
-[[images/dongle_and_cable.jpg]]
 ## Attaching it to the Remora1
 
 The WiFi link attaches to a Remora1 by a very fine four wire cable terminated by very small (.6mm) JST connectors. The connector socket on the Remora1 is a small black part located on the top left side of the Remora1. The other end of the cable plugs into a similar socket on a voltage regulator card on our WiFi link which is mounted on an "off-the-shelf" ESP32 S2 mini board.
