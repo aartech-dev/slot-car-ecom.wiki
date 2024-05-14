@@ -77,7 +77,7 @@ If the device and the Remora seem like they are "pulsing" or continually rebooti
 
 ## Removing the Connector
 
-The easiest and safest way to remove the connector from the socket on the board is to use a 2mm crocodile clip with one end bent over at 90º. There is a good chance we'll have provided you with one. It's also helpful to have a slightly long thumbnail.
+The easiest and safest way to remove the connector from the socket on the board is to use a [2mm crocodile clip](https://github.com/adrianblakey/slot-car-ecom/wiki/The-Crocodile-Clip) with one end bent over at 90º. We should have provided you with one if you bought a WiFi Link from us. It's also helpful to have a slightly long thumbnail if you don't have one.
 
 Open the clip, and carefully clasp the tiny bit of the protruding plug with the bent down portion of the clip to apply a small amount of pressure to the plug. This pressure will press down on a portion of the connector that locates in the socket and release it. Then carefully pull the plug out.
 
