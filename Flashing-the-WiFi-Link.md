@@ -1,13 +1,13 @@
 There are two different WiFi Link options:
 
    1. The one sold by ESCape32 - which is a custom part.    
-   1. One we've made based on a ESP32 S2, with and adapter board.    
+   1. One we've made based on a ESP32 S2, with an accompanying adapter board.    
 
 This page describes how to flash the latter with the ESCape32 released binary.
 
-## Flashing an ESP 2 WiFi Link
+## Flashing an ESP32 S2 WiFi Link
 
-Follow the link in the [ESCape32 Wiki](https://github.com/neoxic/ESCape32/wiki/WiFiLink) and install the tooling. Connect the board to a computer using a USB-C cable. Make sure you can see the device in the computer's USB device list. I had issues getting it to appear in Linux and resorted to using a Mac. We have also flashed the device using Windows.
+Follow the link in the [ESCape32 Wiki](https://github.com/neoxic/ESCape32/wiki/WiFiLink) and install the tooling. Connect the board to a computer using a USB-C cable. Make sure you can see the device in the computer's USB device list. (I had issues getting it to appear in Linux and resorted to using a Mac.) We have also flashed the device using Windows.
 
 Download the [binary](https://github.com/neoxic/ESCape32-WiFi-Link/releases/tag/1.2) from git. 
 
@@ -15,9 +15,11 @@ Before you flash the device connect the device to your computer using a suitable
 
   1. Hold the board between thumb and index finger in left hand.  
   1. Plug the USB-C cable at right.  
-  1. With right index finger hold the "0" button in.  
+  1. With your index finger hold the "0" button in.  
   1. With thumb, press RST button and release it.  
   1. Release the "0" button.  
+
+## MacOS
 
 On a Mac, use the esptool python program to flash it. Detect the correct USB port by listing the devices before and after plugging it in, using this command from a terminal window:
 
@@ -26,6 +28,8 @@ On a Mac, use the esptool python program to flash it. Detect the correct USB por
 Plug it in and reset it using the process above. Then from a terminal window run something like this (substitute your device).
  
   esptool.py -p /dev/cu.usbmodem01 write_flash 0x00000 ESCape32-WiFi-Link-1.2-ESP32-S2.bin  
+
+## Windows
 
 To flash it on Windows download the flash tools from here: https://www.espressif.com/en/support/download/other-tools. Install it by extracting the contents from the zip file. Read the instructions in the associated pdf file entitled "Regular Download Example". It's intuitive to use but it does have a couple of "gotchas".
 
@@ -54,10 +58,12 @@ To flash it on Windows download the flash tools from here: https://www.espressif
 
 Reboot it by plugging/unplugging the USB cable.
 
-Check it's flashed by attaching to its WiFI AP - named: ESCape32-WiFi-Link
+## Finishing Up
+
+Check it's flashed by attaching to its WiFI AP - named: ***ESCape32-WiFi-Link***
 
 Browse: [http://escape32.local](http://escape32.local)
 
-Power it off and follow the ESCape32 Wiki to connect its signal, ground and power to the Remora, you'll optionally need a diode for full duplex.  
+Power it off, and connect it to the Remora1.
 
-Apply power (at least 4v) to the eCom. Browse the link again - you should see the current setting values.
+Apply power (at least 4v) to the Remora1. Browse the link again - you should see the current setting values.
