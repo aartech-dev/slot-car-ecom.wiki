@@ -1,10 +1,6 @@
-# The Remora - Slot Car eCom
-
-Start by reading the [getting started.](https://github.com/adrianblakey/slot-car-ecom/wiki/Getting-Started)
-
 # The Firmware
 
-The Remora1 board has to be programmed with software in order for it to be able to operate. If you choose to make one for yourself, you'll need to understand how to obtain the correct software and program or "flash" the board. If you either obtain one from us or a vendor, it'll already be flashed ready to use.
+The Remora1 board has to be programmed with software in order for it to be able to operate. If you choose to make one for yourself, you'll need to understand how to obtain the correct software and program or "flash" for the board. If you either obtain a board from us or a vendor, it'll already be flashed ready to use.
 
 The other term for this software is "[firmware](https://www.techtarget.com/whatis/definition/firmware)". The firmware comprises 2 components, namely:
 
@@ -15,20 +11,19 @@ The firmware is from a [open source](https://en.wikipedia.org/wiki/Open_source) 
 
 If you want to flash the Remora1 or simply update the motor controller (or rather unlikely - the bootloader), you have a couple of different options. You'll need binary versions of the code that are created by compiling the original source code using a specific process to do that.
 
-You can either obtain the binary files from this git repo, which are maintained in the [bin directory](https://github.com/adrianblakey/slot-car-ecom/tree/main/bin). 
+You can either: obtain the binary files from this git repo, which are maintained in the [bin directory](https://github.com/adrianblakey/slot-car-ecom/tree/main/bin). 
 
-Or, you can [git](https://en.wikipedia.org/wiki/Git) clone the ESCape32 sources, and compile them yourself. You'll need a computer running Linux, macOS or Windows to do this. There is a bit of complexity to set up the process and it's helpful to already have some software and programming skills to do this. But don't fear, we've explained all that below.
+Or, you can [git](https://en.wikipedia.org/wiki/Git) clone the ESCape32 sources, and compile them yourself. To do that you'll need a computer running Linux, macOS or Windows to do this. There is a bit of complexity to set up the process and it's helpful to already have some software and programming skills to do this. But don't fear, we've explained all that below.
 
 Alternatively - if you wanted something that's not supplied, you could hop on Discord and ask if someone would oblige and provide what you need.
 
 ## The Firmware Binaries 
 
-There is a [binary directory called "bin"] in github in which you'll find ESCape32 binaries built specifically for the Remora1. There is a custom bootloader BOOT3_PA2_AUX_FAST_EXIT-rev2.bin and a couple of different firmware builds, named REMORA_*.bin.
+There is a [binary directory called "bin"](https://github.com/adrianblakey/slot-car-ecom/tree/main/bin) in github in which you'll find ESCape32 binaries built specifically for the Remora1. There is a custom bootloader BOOT3_PA2_AUX_FAST_EXIT-rev2.bin and several different firmware builds, named REMORA_*.bin.
 
 You can download the sources of ESCape32 and build them yourself assuming you have a suitable machine on which to do so. We build ours on an Arch Linux laptop - it only takes a few seconds to do. There are other Linux distros. that'll work fine. We have also built them on Windows using [Linux Subsystem for Windows (wsl)](https://learn.microsoft.com/en-us/windows/wsl/install) - the process for which is described below.
 
 Note: the CMake is configured to use the gnu arm cross compiler and it assumes it's running on an Intel machine despite the binary targets being for an arm binary. I made a half hearted effort to try to get it to run on a Apple Silicon Mac without the cross compiler - but failed. I am told it can be run in a [UTM](https://mac.getutm.app/) virtual machine on macOS - but I haven't tried yet. If you have success doing this we'd like instructions - please file a defect and tell us how, or submit a pull request in git.
-
 
 # The ESCape32 Firmware
 
@@ -56,33 +51,30 @@ In order to flash the board from scratch you need 2 binary files. Namely:
 
 We have provided the bootloader binary and a couple of different builds of the driver. You only need to flash the Remora1 with an ESCape32 binary - once. Because the installed firmware can be updated with new firmware using the command line or the WiFi Link dongle. This is also the means by which you can change its operating parameters. Therefore it's a simple process if you want to try another binary with different compiled-in settings, or in future we advise updating to a newer release of the binary - just use the WiFi Link dongle and a browser.
 
-In the bin directory you'll find the following binaries: 
+In the bin directory you'll find a number of file endings in "bin" and "hex" - you can probably ignore the hex files which are there for completeness.
 
-    BOOT3_PA2_XF-rev2.bin  
-    REMORA_198_2178-rev11.bin  
-    REMORA_216_1442-rev11.bin  
-    REMORA_324_1800-rev11.bin  
-    REMORA_324_1800-rev11.bin  
-    REMORA_369_2178-rev11.bin  
-    REMORA_396_1803-rev11.bin   
-    REMORA_540_1803-rev11.bin   
- 
-They are all built on Linux from the latest ESCape32 sources. 
+There is one boot loader binary and several similar drivers that are built with slightly different parameters. They are all built on Linux from the latest ESCape32 sources. 
 
-The following [bootloader build options](https://github.com/neoxic/ESCape32/wiki/BuildOptions) are used:
+The [CMake build file for the bootloader](https://github.com/adrianblakey/slot-car-ecom/blob/main/build/boot/CMakeLists.txt) is provided in the repo. as is the [CMake build file](https://github.com/adrianblakey/slot-car-ecom/blob/main/build/CMakeLists.txt) to make all the drivers.
+
+The complete set of [bootloader build options](https://github.com/neoxic/ESCape32/wiki/BuildOptions) are described in the ESCape32 WiKi pages. The target looks like this:
 
     add_target(BOOT3_PA2_XF STM32F0 AT32F4 IO_PA2 IO_AUX FAST_EXIT) 
 
-For the firmware:
+For the firmware targets are all very similar and only differ in their "ANALOG_MIN" and "ANALOG_MAX" values. The other build options set hardware-specific features that must not be changes and parameter default values, that can be changed by attaching a WiFi Link.
 
-    add_target(REMORA_198_2178 AT32F421 DEAD_TIME=0 COMP_MAP=123 ANALOG_PIN=6 ARM=0 VOLUME=0 INPUT_MODE=1 IO_AUX ANALOG_MIN=198 ANALOG_MAX=2178 FULL_DUTY) # 1.1 - 12.1V.   
-    add_target(REMORA_216_1442 AT32F421 DEAD_TIME=0 COMP_MAP=123 ANALOG_PIN=6 ARM=0 VOLUME=0 INPUT_MODE=1 IO_AUX ANALOG_MIN=216 ANALOG_MAX=1442 FULL_DUTY) # 1.2 - 8V.   
-    add_target(REMORA_369_2178 AT32F421 DEAD_TIME=0 COMP_MAP=123 ANALOG_PIN=6 ARM=0 VOLUME=0 INPUT_MODE=1 IO_AUX ANALOG_MIN=369 ANALOG_MAX=2178 FULL_DUTY) # 2.05 - 12.1V.   
-    add_target(REMORA_540_1803 AT32F421 DEAD_TIME=0 COMP_MAP=123 ANALOG_PIN=6 ARM=0 VOLUME=0 INPUT_MODE=1 IO_AUX FULL_DUTY ANALOG_MIN=540 ANALOG_MAX=1803) # 3 - 10V.   
-    add_target(REMORA_396_1803 AT32F421 DEAD_TIME=0 COMP_MAP=123 ANALOG_PIN=6 ARM=0 VOLUME=0 INPUT_MODE=1 IO_AUX FULL_DUTY ANALOG_MIN=396 ANALOG_MAX=1803) # 2.2 - 10V.    
-    add_target(REMORA_342_1800 AT32F421 DEAD_TIME=0 COMP_MAP=123 ANALOG_PIN=6 ARM=0 VOLUME=0 INPUT_MODE=1 IO_AUX FULL_DUTY ANALOG_MIN=360 ANALOG_MAX=1803) # 2 - 10V.     
+Hardwaare specific settings are:
 
-
+    AT32F421    
+    DEAD_TIME=0  
+    COMP_MAP=123  
+    ANALOG_PIN=6   
+    ARM=0   
+    VOLUME=0 
+    INPUT_MODE=1 
+    IO_AUX 
+    FULL_DUTY 
+   
 The firmware build is more complex, there's an explanation below which describes the parameters, there is a complete description of all the build options on the [ESCape32 WiKi](https://github.com/neoxic/ESCape32/wiki/BuildOptions).
 
 All the binaries are built from sources for ESCape32 and have no software added DEAD_TIME, which introduces a slight delay in switching. Dead time is delegated to the hardware. If you wish to test with dead time (which we know is unnecessary) please build your own or ask us for a build with a specific setting.
