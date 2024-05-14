@@ -26,6 +26,8 @@
 
 [The WiFI Link](https://github.com/adrianblakey/slot-car-ecom/wiki/The-WiFi-Link)
 
+[The ESP32 S2 WiFi Link Adapter (Shield)](https://github.com/adrianblakey/slot-car-ecom/wiki/The-ESP32-S2-WiFi-Link-Adapter-(Shield))
+
 [Flashing the WiFi Link](https://github.com/adrianblakey/slot-car-ecom/wiki/Flashing-the-WiFi-Link)
 
 [The Crocodile Clip](https://github.com/adrianblakey/slot-car-ecom/wiki/The-Crocodile-Clip)
