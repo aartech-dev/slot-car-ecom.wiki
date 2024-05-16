@@ -2,7 +2,7 @@ If you've just received a Remora1 and do not know what to do next - read on ...
 
 **IMPORTANT**
 
-Please ensure the latest version of the firmware is installed on your Remora1 to get the best performance. Read on to find out how ...
+We strongly advise you ensure [this version](https://github.com/adrianblakey/slot-car-ecom/blob/main/bin/REMORA_180_1440-rev11.bin) of the firmware is installed on your device. It will maximize its performance.
  
 ## What's in the Box?
 
