@@ -1,5 +1,9 @@
 If you've just received a Remora1 and do not know what to do next - read on ...
 
+**IMPORTANT**
+
+Please ensure the latest version of the firmware is installed on your Remora1 to get the best performance. Read on to find out how ...
+ 
 ## What's in the Box?
 
 There are a couple of different parts to the Remora1. They are:
