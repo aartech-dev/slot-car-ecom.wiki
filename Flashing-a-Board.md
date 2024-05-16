@@ -1,5 +1,7 @@
 If you have manufactured a board you'll need to install firmware on it by flashing it. This page describes how to do that.
 
+The simplest way to understand this is to [watch the video](https://drive.google.com/file/d/1bu797Or6FMViphN9rv0BAsPjWLBlNEQW/view?usp=drive_link).
+
 You'll need:
 
    - a computer running Windows or Linux.
