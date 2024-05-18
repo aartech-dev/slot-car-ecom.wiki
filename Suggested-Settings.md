@@ -34,6 +34,6 @@ that are affected by frequency to increase.
 |duty_spup|10|higher values give a higher duty cycle during initial alignment and rotation until the first synchronised revolution, but it may result in excessive current|
 |duty_ramp|0|this might be useful, but for slot car use(?) its operation needs clarification ...|
 |duty_rate|25|rate of increase of PWM during the initial alignment and rotation from a standing start. Should the motor stutter, try decreasing this value, i.e. a longer time, but not too low, or else the car will be very sluggish off the line.|
-|duty_drag|0|best to turn this off. Drag brakes come into effect below the ANALOG_MIN - if this is set at or below the eCom energization voltage (1.2V starting,  1.16V decreasing) it has not effect. This sets the duty cycle percentage.|
+|duty_drag|0|best to turn this off. Drag brakes come into effect below the ANALOG_MIN - if this is set at or below the eCom energization voltage (1.2V starting,  1.16V decreasing) it has no effect. This sets the duty cycle percentage.|
 
 Here's a plot of how this might work. ![a plot](https://github.com/adrianblakey/slot-car-ecom/blob/main/images/settings-and-drag-brake.png) 
