@@ -55,3 +55,5 @@ Is there a brushless hand-controller that needs to be made to enable this behavi
 The process would need to start with a clear definition of what’s needed, and maybe some trial add-ons to an existing controller to test out concepts.
 
 It might be worth trying different timing advance settings to find out if it makes any difference to braking, current is flowing in the opposite direction during braking, therefore should the advance go to the minimum value or even negative for the best braking performance?
+
+Here's a plot of how this might work. ![a plot](https://github.com/adrianblakey/slot-car-ecom/blob/main/images/settings-and-drag-brake.png) 
