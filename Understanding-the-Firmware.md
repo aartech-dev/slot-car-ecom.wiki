@@ -1,5 +1,3 @@
-# Understanding the Firmware
-
 Attach the WiFi link. Open the third tab, this displays the identification string for the firmware.
 
 It looks like this:
@@ -8,10 +6,10 @@ REMORA-revn-nnn-mmmm
 
 The revn - indicates the revision of the ESCape32 firmware its running. You can tell what revision is the currently released revision by looking at [ESCape32 github repo](https://github.com/neoxic/ESCape32).
 
-There are two reasons why you might want to update the firmware on the Remora1, namely:
+There are a couple of reasons why you might want to update the firmware on the Remora1, namely:
 
 1. It's out of date with respect to the ESCape32 release.
-1. You want to to try different ANALOG_MIN/MAX settings to say test braking, acceleration etc.
+1. You want to try different ANALOG_MIN/MAX settings to say test braking, acceleration etc.
 
 If the current ESCape32 revision is lower than the Remora1 firmware revision, you might want to consider updating the firmware on the Remora1 to the latest revision, to pickup any changes or bug fixes. Please note: the ESCape32 firmware is used not only for slot cars but other applications, and runs on different micro controllers, hence specific updates might not be relevant to the Remora1.
 
