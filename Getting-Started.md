@@ -42,9 +42,9 @@ You'll notice that the motor phase soldering pads are drilled to accept connecto
 
 Soldering is a better solution because it's electrically and mechanically sound. And in an accident there is, if you've done it right less chance of a connector coming loose.
 
-## Connecting a High Kv Motor
+## Connecting a High K<sub>v</sub> Motor
 
-Motors up to about 10,000Kv will work without any changes to the Remora1. However, when you first connect a motor, **DO NOT** immediately apply full power. Work up to doing this until you know the motor will successfully synchronize on start. If a motor "cogs" or stutters when it starts, or this happens after its running - **STOP APPLYING POWER IMMEDIATELY** and try [increasing the timing](https://github.com/adrianblakey/slot-car-ecom/wiki/Increasing-the-Timing). Very high Kv (say 18,000Kv and above) motors are hard to start because they generate a very low back emf (BEMF). The BEMF is used to synchronize and start a motor, and if this value is low it's hard to measure and difficult to start a motor.
+Motors up to about 10,000K<sub>v</sub> will work without any changes to the Remora1. However, when you first connect a motor, **DO NOT** immediately apply full power. Work up to doing this until you know the motor will successfully synchronize on start. If a motor "cogs" or stutters when it starts, or this happens after its running - **STOP APPLYING POWER IMMEDIATELY** and try [increasing the timing](https://github.com/adrianblakey/slot-car-ecom/wiki/Increasing-the-Timing). Very high K<sub>v</sub> (say 18,000K<sub>v</sub> and above) motors are hard to start because they generate a very low back emf (BEMF). The BEMF is used to synchronize and start a motor, and if this value is low it's hard to measure and difficult to start a motor. The greater a motor's K<sub>v</sub> the greater the number of revolutions needed to generate a volt of electricity.
 
 If you continue to power the motor when it's stuttering both the motor and eCom will get hot, because the motor will draw a huge amount of current and you run the risk of burning out not only the motor but also the eCom. 
 
