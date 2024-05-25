@@ -1,4 +1,4 @@
-# Why Can It Commutate a 22,000Kv Motor?
+# Why Can It Commutate a 22,000K<sub>v</sub> Motor?
 
 Basically - because the Remora1 runs a fast chip.
 
