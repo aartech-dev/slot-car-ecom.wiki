@@ -1,5 +1,3 @@
-# Power Delivery
-
 To get maximum power to the motor, the pulse width modulation (pwm) duty cycle (dc) needs to be 100% - always at the maximum.
 
 The duty_min and duty_max settings govern this.
