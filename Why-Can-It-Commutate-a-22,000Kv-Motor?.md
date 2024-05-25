@@ -10,7 +10,7 @@ Also, the circuit that drives the field effect transistors is designed so that i
 
 ## Some Numbers
 
-1. Let's say the motor runs at 180k RPM.
+1. Let's say the motor gets up to 180k RPM on the straight. (say it's about a 15,000Kv motor)
 1. With a 12 pole motor, it's 180*12/2=1080 kERPM.
 1. 1080000*6/60=108,000 commutations per second, or one commutation every ~9.26us (microsecond).
 
