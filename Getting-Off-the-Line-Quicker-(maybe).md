@@ -1,8 +1,6 @@
-# Getting Off the Line Quicker (maybe)
-
 If you are looking for an advantage, then perhaps you might like to try and tune some values to give yourself a faster launch - but **be careful**.
 
-When a motor spins up, maximum duty cycle is limited to 10% by default before a full synchronized revolution is reached, i.e. 6 sync'ed commutations have commenced. 
+When a motor spins up, maximum duty cycle is limited to 10% by default before a full synchronized revolution is reached, i.e. 6 sync'ed commutations have commenced. The currently recommended version of the firmware sets this at 25%.
 
 If you want to give the motor more power to get going - increase duty_spup. Increases up to about 20-25% might have an effect.
 
