@@ -1,5 +1,3 @@
-# Braking
-
 # Notes on braking - from a paper published by @RL on Discord
 
 ## Fundamentals
@@ -37,6 +35,7 @@ Picture: The Remora internal supply voltage: 2V/division, 200ms/division ***NO m
 Picture: The Remora internal supply voltage: 2V/division, 200ms/division ***WITH unloaded motor connected***. Note: The supply now takes nearly 1 second to drop from 12V to just over 1V. The discontinuity at about 1V is at the point where the Remora stops working. If a braking resistor had been connected, the back emf would still try to keep Remora alive but the supply rail voltage would drop much more quickly.
 
 ## Drag Brake
+
 Drag brake, or any other firmware feature needs power to Remora. Once the Remora is running it will continue to operate down to about 1.2V (one was tested to run down to 1.16V).
 
 To experience drag brake on the bench, just try connecting all three motor phases together and spinning the motor by hand, then try with the three phases separated.
