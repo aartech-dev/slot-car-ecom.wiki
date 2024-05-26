@@ -12,7 +12,7 @@ Drag braking works in a different way, it shorts all three motor phases together
 
 ## Resistor Braking
 
-When the car’s speed reduces, back emf reduces so current in the resistor also reduces. As the current has reduced the braking torque, which primarily depends on current, the current therefore also reduces.
+When the car’s speed reduces, back emf reduces so current in the resistor also reduces. As the current has reduced the braking torque, which primarily depends on current, also reduces.
 
 This leads to heavy braking initially which tapers off, allowing the car to roll into a corner with reducing braking.
 
