@@ -1,6 +1,6 @@
 Attach the WiFi link. Open the third tab, this displays the identification string for the firmware.
 
-It looks like this:
+We use a naming convention for the firmware that looks like this:
 
 REMORA-revn-nnn-mmmm
 
