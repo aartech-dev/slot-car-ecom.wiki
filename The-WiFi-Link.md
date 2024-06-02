@@ -61,7 +61,7 @@ Depending on you device's software you may or may not be immediately redirected 
 
 If you are not redirected, open at browser at [this URL](http://escape32.local). Hint: it might be a good idea to keep this link in your browser's "bookmarks." Also note, modern browsers prefer to make secure connections using the https protocol rather than the http protocol and will a give a warning that can be ignored.
 
-Modern browsers do not like connecting to insecure, http sites, and it's possible your browser will at first object to connecting to the WiFi Link. If you are using Chrome try changing the permissions by either clicking on the icon to the left of the URL in the browser or using this link to change permissions: <a href="chrome://settings/content/siteDetails?site=https%3A%2F%2Fescape32.local">chrome URL</a>
+Modern browsers do not like connecting to insecure, http sites, and it's possible your browser will at first object to connecting to the WiFi Link. If you are using Chrome try changing the permissions by either clicking on the icon to the left of the URL in the browser or using this link to change permissions: <chrome://settings/content/siteDetails?site=https%3A%2F%2Fescape32.local>
 
 ## The Settings
 
