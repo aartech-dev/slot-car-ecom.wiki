@@ -27,7 +27,7 @@ On a Mac, use the esptool python program to flash it. Detect the correct USB por
   
 Plug it in and reset it using the process above. Then from a terminal window run something like this (substitute your device).
  
-  esptool.py -p /dev/cu.usbmodem01 write_flash 0x00000 ESCape32-WiFi-Link-1.2-ESP32-S2.bin  
+   esptool.py -p /dev/cu.usbmodem01 write_flash 0x00000 ESCape32-WiFi-Link-1.2-ESP32-S2.bin   
 
 ## Windows
 
