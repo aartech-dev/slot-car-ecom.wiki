@@ -185,7 +185,7 @@ The FULL_DUTY build option allows you to set DUTY_MIN to 100% so that you can ru
 
 ## The F421 Startup Delay
 
-If there is one downside to our design, it might be the choice of MCU. When prototyping the design we realized that it has a small start up delay which we think might be caused by memory copying. [This article in HackaDay](https://hackaday.com/2020/10/22/stm32-clones-the-good-the-bad-and-the-ugly/) explains something about this issue for other chips. Search for "boot-up delay" to get to the piece. Artery chips are not the same, although it might be something similar.
+If there is one downside to our design, it might be the choice of MCU. When prototyping the design we realized that it has a small start up delay which we think might be caused by memory copying. [This article in HackaDay](https://hackaday.com/2020/10/22/stm32-clones-the-good-the-bad-and-the-ugly/) explains something about this issue for other chips. Search for "boot-up delay" to get to the piece. Artery chips are not STM clones like the ones described in the article, although the memory copying might be something similar.
 
 The AT32F421 startup delay is measured at ~4.2ms.
 
@@ -197,11 +197,11 @@ We chose the Artery F421 MCU because of its (low) cost and (high) speed so that 
 
 There are several parameters to the ESCape32 firmware that can be adjusted to alter motor function.
 
-When a motor spins up, maximum duty cycle is limited at 10% by default before a full synchronized revolution is reached, i.e. 6 sync'ed commutations have commenced. This value can be overridden by the DUTY_SPUP build option. The maximum value is 25%. Please note that allowing even higher DUTY_SPUP values is possible, but generally it is dangerous as a stuck rotor will lead to instant motor overheating. Higher values also degrade smooth spinup most of the time because the motor tends to desync right away and stutters longer. Another option is FREQ_MIN which is 24kHz by default. Setting FREQ_MIN to 48 can help reduce current ripple.
+When a motor spins up, maximum duty cycle is limited to 10% by default before a full synchronized revolution is reached, i.e. 6 sync'ed commutations have commenced. This value can be overridden by the DUTY_SPUP build option. The maximum value is 100%. Please note that setting DUTY_SPUP to a hig value say > 25%, is dangerous as a stuck rotor will lead to instant motor overheating. Higher values also degrade smooth spinup because the motor tends to desync right away and stutters longer. Another option setting that could help is FREQ_MIN which is 24kHz by default. Setting FREQ_MIN to 48 can help reduce current ripple.
 
 The default acceleration ramp, DUTY_RATE value is 25 (conservative 2.5%/ms) which leads to 100/2.5=40ms from 0% to 100% throttle. This can be easily increased. The maximum value is 100, i.e. 10%/ms.
 
-It's important that increased DUTY_SPUP has much less effect under load. In a real life situation, a motor with a relatively significant load simply can't reach maximum RPM in just 40ms. Increased acceleration ramping might speed it up a bit, but with a progressively diminishing effect, so care must be taken. On the other hand, too rapid a power increase often leads to desyncs in some bigger motors (not our case). That is why the default value of 2.5%/ms is somewhat conservative as a one size fits all value.
+It's important that increased DUTY_RATE has much less effect under load. In a real life situation, a motor with a relatively significant load simply can't reach maximum RPM in just 40ms. Increased acceleration ramping might speed it up a bit, but with a progressively diminishing effect, so care must be taken. On the other hand, too rapid a power increase often leads to desyncs in some bigger motors (not our case). That is why the default value of 2.5%/ms is somewhat conservative as a one size fits all value.
 
 Why would you want to override DUTY_SPUP? Is it not alright for a motor to sync on moderate power? Why and how would you want to override DUTY_RATE? Is it not alright for a motor to reach its maximum RPM in 40ms (with no load)? If it's not, then what time is okay? 30ms, 20ms? Do the calculation and go from there.
 
@@ -215,13 +215,13 @@ An ideal commutation should happen when the rotor is at 90 degrees to the field,
 
 But in reality, this is barely feasible because a slight deviation, and you get a desync. Therefore timing is advanced so commutation delay is reduced. With more timing advance you get further and further away from the ideal 90 degrees between the rotor and the field.
 
-The timing setting of n equates to: 3.75 x n degrees
+The timing setting of n equates to: 3.75/4 x n degrees
 
-The default is 4, or 15 degrees. The value can be set to between 1 and 7.
+The default is 16, or 15 degrees. The value can be set to between 0 and 31.
 
-In testing, a 1105 10000K<sub>v</sub> motor desyncs on 3S (S means the number of LiPo RC batteries in series. 2S is about 7.4VDC, 3S is about 11.1VDC, obviously this varies as a battery discharges) with the default settings. Increased timing helps get rid of desyncs, nothing else. The same 10000K<sub>v</sub> motor with 22.5 degree timing (timing=6) instead of the default 15 degrees (timing=4).
+In testing, a 1105 10000K<sub>v</sub> motor desyncs on 3S (S means the number of LiPo RC batteries in series. 2S is about 7.4VDC, 3S is about 11.1VDC, obviously this varies as a battery discharges) with the default settings. Increased timing helps get rid of desyncs, nothing else. The same 10000K<sub>v</sub> motor with 22.5 degree timing (timing=20) instead of the default 15 degrees (timing=16).
 
-  set timing 6  
+  set timing 20  
   set freq_min 48  
   set freq_max 96  
   set duty_rate 15  
