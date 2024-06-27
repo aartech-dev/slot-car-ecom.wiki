@@ -56,8 +56,10 @@ Unplug the WiFi cable.
 
 All done.
 
-## Trouble shooting 
+## Troubleshooting the WiFi Link
 
 If the SSID does not display, wait a minute or 2, sometimes it's slow to respond. If it does not respond within a couple of minutes, power off and check the connector is properly inserted in the socket.
 
-Do not have more than one browser window open to the URL.
+Do ***not*** have more than one browser window open to the URL. It's very easy if you use multiple tabs to inadvertently have more than one tab pointing to [http://escape32.local/](http://escape32.local/).
+
+If the blue led does not light on the WiFi link then make sure you are providing at least 3.5V and 2Amps to the Remora. Also, it's possible that you either have a broken cable or a broken socket on either the WiFi Link Adapter of the eCom itself - these connectors sometimes break.
