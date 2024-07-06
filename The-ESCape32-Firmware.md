@@ -53,13 +53,7 @@ We have provided the bootloader binary and a couple of different builds of the d
 In the bin directory you'll find the following binaries: 
 
     BOOT3_PA2_XF-rev2.bin  
-    REMORA_198_2178-rev11.bin  
-    REMORA_216_1442-rev11.bin  
-    REMORA_324_1800-rev11.bin  
-    REMORA_324_1800-rev11.bin  
-    REMORA_369_2178-rev11.bin  
-    REMORA_396_1803-rev11.bin   
-    REMORA_540_1803-rev11.bin   
+    REMORA-rev11.bin  
  
 They are all built on Linux from the latest ESCape32 sources. 
 
@@ -71,13 +65,8 @@ For the bootloader:
 
 For the firmware:
 
-    add_target(REMORA_198_2178 AT32F421 DEAD_TIME=0 COMP_MAP=123 ANALOG_PIN=6 ARM=0 VOLUME=0 INPUT_MODE=1 IO_AUX ANALOG_MIN=198 ANALOG_MAX=2178 FULL_DUTY) # 1.1 - 12.1V.   
-    add_target(REMORA_216_1442 AT32F421 DEAD_TIME=0 COMP_MAP=123 ANALOG_PIN=6 ARM=0 VOLUME=0 INPUT_MODE=1 IO_AUX ANALOG_MIN=216 ANALOG_MAX=1442 FULL_DUTY) # 1.2 - 8V.   
-    add_target(REMORA_369_2178 AT32F421 DEAD_TIME=0 COMP_MAP=123 ANALOG_PIN=6 ARM=0 VOLUME=0 INPUT_MODE=1 IO_AUX ANALOG_MIN=369 ANALOG_MAX=2178 FULL_DUTY) # 2.05 - 12.1V.   
-    add_target(REMORA_540_1803 AT32F421 DEAD_TIME=0 COMP_MAP=123 ANALOG_PIN=6 ARM=0 VOLUME=0 INPUT_MODE=1 IO_AUX FULL_DUTY ANALOG_MIN=540 ANALOG_MAX=1803) # 3 - 10V.   
-    add_target(REMORA_396_1803 AT32F421 DEAD_TIME=0 COMP_MAP=123 ANALOG_PIN=6 ARM=0 VOLUME=0 INPUT_MODE=1 IO_AUX FULL_DUTY ANALOG_MIN=396 ANALOG_MAX=1803) # 2.2 - 10V.    
-    add_target(REMORA_342_1800 AT32F421 DEAD_TIME=0 COMP_MAP=123 ANALOG_PIN=6 ARM=0 VOLUME=0 INPUT_MODE=1 IO_AUX FULL_DUTY ANALOG_MIN=360 ANALOG_MAX=1803) # 2 - 10V.     
-
+    add_target(REMORA AT32F421 DEAD_TIME=0 COMP_MAP=123 ANALOG_PIN=6 ARM=0 VOLUME=0 INPUT_MODE=1 IO_AUX ANALOG_MIN=270 ANALOG_MAX=1440 FULL_DUTY DUTY_MIN=100 DUTY_MAX=100 DUTY_SPUP=25 DUTY_RAMP=0 DUTY_RATE=25) # 1.5 - 8V
+    
 
 The firmware build is more complex, there's an explanation below which describes the parameters, there is a complete description of all the build options on the [ESCape32 WiKi](https://github.com/neoxic/ESCape32/wiki/BuildOptions).
 
