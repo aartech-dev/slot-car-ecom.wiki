@@ -4,16 +4,38 @@ The simplest way to understand this is to [watch the video](https://drive.google
 
 You'll need:
 
-   - a computer running Windows or Linux.
-   - a USB serial interface or "dongle" (different from the WiFi dongle to change the operating parameters) - we use the [PWLINK2.](https://www.powerwriter.com/index/index/products.html?p=5&c=description). Do a search to find them on AliExpress or you can pick one up from EBay for about $12.
-   - connectors to connect the dongle to the board - we use spring loaded pin connectors. These probably come from [Farnell](https://uk.farnell.com/) in the UK.
-   - computer software to flash the board using the dongle - for Windows use [Power Writer](https://www.powerwriter.com/index/index/products.html?p=5&c=description) or [the OpenOCD fork for Artery MCU's](https://github.com/ArteryTek/openocd)
+   - A computer running Windows or Linux.
+   - A USB serial interface or "dongle" (different from the WiFi dongle) - we use the [PWLINK2.](https://www.powerwriter.com/index/index/products.html?p=5&c=description). Do a search to find them on AliExpress or you can pick one up from EBay for about $12. You could also try the Artery device.
+   - Pogo pin connectors to connect the dongle to the board.
+   - Computer software to flash the board using the dongle - for Windows we use [Power Writer](https://www.powerwriter.com/index/index/products.html?p=5&c=description) or [the OpenOCD fork for Artery MCU's](https://github.com/ArteryTek/openocd)
 
 To use the PWLINK2 you'll either need a Windows computer on which to run the PowerWriter software, or a Linux/macOS machine to run the OpenOCD software.
 
-PowerWriter PWLINK2 that has the capability to flash the Artery F421 MCU as well as several other types of MCU. The ESCape32 WiKi mentions the STLINK device however it's only useful for flashing STM MCU's and we are using the Artery. There is more information on the [ESCape32 WiKi about flashing](https://github.com/neoxic/ESCape32/wiki/Installation)
+PowerWriter PWLINK2 has the capability to flash the Artery F421 MCU as well as several other types of MCU. The ESCape32 WiKi mentions the using the STLINK device, however it's only useful for flashing STM MCU's and we are using the Artery. There is more information on the [ESCape32 WiKi about flashing](https://github.com/neoxic/ESCape32/wiki/Installation)
 
-To connect the PWLINK2 to the board we use some connectors that have very fine spring loaded "pogo" pins which touch down on the single wire debug pads on the board (look at the picture in the [test document](https://github.com/adrianblakey/slot-car-ecom/blob/main/docs/Remora1ProductionTests.odt) in the docs directory to find these on the board). They are fiddly to use and I don't yet have a link to where to obtain them. If you find a link to buy them - please file a defect and tell us :-). Obviously a better flashing solution is needed.
+We have tried some different solutions to connect the PWLINK2 to the board. All of them employ very fine spring loaded "pogo" pins which touch down on the single wire debug pads on the board. These are the pads marked 'I' and 'C' on the top side of the board. To locate them look at the picture in the [test document](https://github.com/adrianblakey/slot-car-ecom/blob/main/docs/Remora1ProductionTests.odt) in the docs directory, or open up KiCad and use the PCB editor to find them.
+
+Pogo pins are expensive (over priced?) especially the good quality ones. The following are good quality ones. They are available in packs of five and you'll need about 11 pins and springs in total if you want to connect to all the pads and the power pads.
+
+    [https://uk.rs-online.com/web/p/test-pins/2615250](https://uk.rs-online.com/web/p/test-pins/2615250?searchId=8d6a018a-920d-4670-9edf-c3fc3913bc35&gb=s).   
+    [https://uk.rs-online.com/web/p/test-pins/2615193](https://uk.rs-online.com/web/p/test-pins/2615193?searchId=65eaa4c7-bd3a-4835-be49-b4e54abaab4e&gb=s)
+
+There are some [much cheaper ones](https://www.ebay.co.uk/itm/305438854763) on EBay but you might end up getting what you pay for.
+
+The simple approach to attaching the pins is to solder some connector wire to a couple of the pins and use connector leads with crocodile clips to wire them to the pins on the PWLINK2. 
+
+To mount the pogo pins for the SWD pads we have had success holding the pogo pins in a binder clip with some insulation on its jaws and then just teasing out the distance between the pins to correspond to the distance between the pads on the board.
+
+A good way to apply power is to use a couple of small crocodile clips with one side insulated and the other bent over slightly so the board can be pincered by each clip, but with only one side of the clip connecting to the power pad on the bottom side of the board.
+
+We improved the flashing solution using a 3D-printed jig to support the pogo pins in locations corresponding to their locations on the board. These weren't very robust but looked a bit like these [clamps you can buy on AliExpress](https://www.aliexpress.com/item/1005004383076344.html).
+
+Our latest solution is a couple of pcb's - one for the top another for the bottom, that have pin locations corresponding to the pin locations on the board. These are now checked in to git. Our plan is to put these in a clamp. These can be sent to JLCPCB and made at very low cost. The gerbers for them are here:
+
+    https://github.com/adrianblakey/slot-car-ecom/blob/main/PogoPower_KiCad8/production/PogoPower_KiCad8.zip   
+    https://github.com/adrianblakey/slot-car-ecom/blob/main/PogoSignal_KiCad8/production/PogoSignal_KiCad8.zip  
+
+We are planning on improving the board layout to make flashing simpler. :-)
 
 PowerWriter has options to flash a board that has existing software on it. If you are flashing for the first time and do not need to reset the option bytes OpenOCD is a good solution. The official [OpenOCD fork for Artery MCU's is in github.](https://github.com/ArteryTek/openocd) I haven't tried using it yet therefore if you do please file a defect and provide some explicit instructions.
 
