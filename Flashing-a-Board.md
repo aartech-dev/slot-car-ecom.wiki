@@ -5,7 +5,7 @@ The simplest way to understand this is to [watch the video](https://drive.google
 You'll need:
 
    - A computer running Windows or Linux.
-   - A USB serial interface or "dongle" (different from the WiFi dongle) - we use the [PWLINK2.](https://www.powerwriter.com/index/index/products.html?p=5&c=description). Do a search to find them on AliExpress or you can pick one up from EBay for about $12. You could also try the Artery device.
+   - A USB serial interface or "dongle" (different from the WiFi dongle) - we use the [PWLINK2.](https://www.powerwriter.com/index/index/products.html?p=5&c=description). Do a search to find them on AliExpress or you can pick one up from EBay for about $12. You could also try the [Artery AT-LINK device](https://www.arterychip.com/en/news/220808_eng.jsp) and their UM_ICP_Programmer.
    - Pogo pin connectors to connect the dongle to the board.
    - Computer software to flash the board using the dongle - for Windows we use [Power Writer](https://www.powerwriter.com/index/index/products.html?p=5&c=description) or [the OpenOCD fork for Artery MCU's](https://github.com/ArteryTek/openocd)
 
@@ -24,13 +24,13 @@ There are some [much cheaper ones](https://www.ebay.co.uk/itm/305438854763) on E
 
 The simple approach to attaching the pins is to solder some connector wire to a couple of the pins and use connector leads with crocodile clips to wire them to the pins on the PWLINK2. 
 
-To mount the pogo pins for the SWD pads we have had success holding the pogo pins in a binder clip with some insulation on its jaws and then just teasing out the distance between the pins to correspond to the distance between the pads on the board.
+To mount the pogo pins for the SWD pads we have had success holding the pogo pins in a binder clip with some insulation on its jaws and then just teasing out the distance between the pins to correspond to the distance between the pads on the board. Then you can hold the clip carefully between two fingers and press it down onto the pads to make a connection while you operate PowerWriter from the computer keyboard.
 
 A good way to apply power is to use a couple of small crocodile clips with one side insulated and the other bent over slightly so the board can be pincered by each clip, but with only one side of the clip connecting to the power pad on the bottom side of the board.
 
-We improved the flashing solution using a 3D-printed jig to support the pogo pins in locations corresponding to their locations on the board. These weren't very robust but looked a bit like these [clamps you can buy on AliExpress](https://www.aliexpress.com/item/1005004383076344.html).
+We improved the above flashing solution using a 3D-printed jig to support the pogo pins in locations corresponding to their locations on the board. These weren't very robust but looked a bit like these [clamps you can buy on AliExpress](https://www.aliexpress.com/item/1005004383076344.html). The design files are not (yet) checked in.
 
-Our latest solution is a couple of pcb's - one for the top another for the bottom, that have pin locations corresponding to the pin locations on the board. These are now checked in to git. Our plan is to put these in a clamp. These can be sent to JLCPCB and made at very low cost. The gerbers for them are here:
+Our latest solution is a couple of pcb's - one for the top another for the bottom, that have pin locations corresponding to the pin locations on the board. These are checked in to git. Our plan is to put these in a clamp. These designs can be sent to JLCPCB and made at very low cost. The gerbers for them are here:
 
     https://github.com/adrianblakey/slot-car-ecom/blob/main/PogoPower_KiCad8/production/PogoPower_KiCad8.zip   
     https://github.com/adrianblakey/slot-car-ecom/blob/main/PogoSignal_KiCad8/production/PogoSignal_KiCad8.zip  
@@ -93,3 +93,14 @@ Here's the process we used:
   - Attach a motor  
   - Power on at say 4v - restraining the motor  
   - This is where it's useful to have a command line or a WiFi dongle attached to enable you to change any compiled-in settings ...
+
+# Troubleshooting
+
+** BE PATIENT **, use magnifying glasses so you can see the pads and pins are touching. Flashing the boards is fiddly and you won't get it right first time.
+
+If the board does not consume a very small amount of power (about .1A) on startup, assume the power connections are not made. It might be a good idea to solder on the power leads.
+
+The most common mistake is not attaching the GND connections on the PWLINK2 to the -ve power supply.
+
+The pads are very small and the pogo pins delicate and imprecise. It's sometimes hard to get a good electrical connection. Try delicately "scratching" the tip of the pogo pin on the pad.
+
