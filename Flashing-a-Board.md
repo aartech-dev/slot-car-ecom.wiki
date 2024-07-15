@@ -9,6 +9,7 @@ To flash a board you need:
    - Pogo pin connectors to connect the dongle to the board, and some connector leads with crocodile clips on the ends.
    - Computer software to flash the board using the dongle - for Windows we use [Power Writer](https://www.powerwriter.com/index/index/products.html?p=5&c=description) or [the OpenOCD fork for Artery MCU's](https://github.com/ArteryTek/openocd)
    - Locally saved copies of the bootloader and Remora firmware bin files that are in the [github repo](https://github.com/adrianblakey/slot-car-ecom/tree/main/bin).
+   - A locally saved copy of the [PowerWriter pkg file that's in git](https://github.com/adrianblakey/slot-car-ecom/blob/main/powerwriter/at32f421x8.pkg).
    - A bench power supply capable of delivering say 4V DC and about 2amps.
 
 To use the PWLINK2 USB dongle you'll either need a Windows computer on which to run the PowerWriter software, or a Linux/macOS machine to run the OpenOCD software.
