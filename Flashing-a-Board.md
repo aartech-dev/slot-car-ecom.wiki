@@ -5,13 +5,15 @@ The simplest way to understand this is to [watch the video](https://drive.google
 To flash a board you need:
 
    - A computer running Windows or Linux.
-   - A USB serial interface or "dongle" (different from the WiFi dongle) - we use the [PWLINK2.](https://www.powerwriter.com/index/index/products.html?p=5&c=description). Do a search to find them on AliExpress or you can pick one up from EBay for about $12. You could also try the [Artery AT-LINK device](https://www.arterychip.com/en/news/220808_eng.jsp) and their UM_ICP_Programmer.
-   - Pogo pin connectors to connect the dongle to the board.
+   - A USB serial interface or "dongle" (different from the WiFi dongle) - we use the [PWLINK2.](https://www.powerwriter.com/index/index/products.html?p=5&c=description). Do a search to find them on AliExpress or you can pick one up from EBay for about $12. 
+   - Pogo pin connectors to connect the dongle to the board, and some connector leads with crocodile clips on the ends.
    - Computer software to flash the board using the dongle - for Windows we use [Power Writer](https://www.powerwriter.com/index/index/products.html?p=5&c=description) or [the OpenOCD fork for Artery MCU's](https://github.com/ArteryTek/openocd)
+   - Locally saved copies of the bootloader and Remora firmware bin files that are in the [github repo](https://github.com/adrianblakey/slot-car-ecom/tree/main/bin).
+   - A bench power supply capable of delivering say 4V DC and about 2amps.
 
-To use the PWLINK2 you'll either need a Windows computer on which to run the PowerWriter software, or a Linux/macOS machine to run the OpenOCD software.
+To use the PWLINK2 USB dongle you'll either need a Windows computer on which to run the PowerWriter software, or a Linux/macOS machine to run the OpenOCD software.
 
-PowerWriter PWLINK2 has the capability to flash the Artery F421 MCU as well as several other types of MCU. The ESCape32 WiKi mentions the using the STLINK device, however it's only useful for flashing STM MCU's and we are using the Artery. There is more information on the [ESCape32 WiKi about flashing](https://github.com/neoxic/ESCape32/wiki/Installation)
+The PowerWriter software and the PWLINK2 dongle have the capability to flash the Artery F421 MCU as well as several other types of MCU. The ESCape32 WiKi also mentions using the STLINK device, however it's only useful for flashing STM MCU's and we are using the Artery. There is more information on the [ESCape32 WiKi about flashing](https://github.com/neoxic/ESCape32/wiki/Installation). You could also try the [Artery AT-LINK device](https://www.arterychip.com/en/news/220808_eng.jsp) and their UM_ICP_Programmer - if you use this, please tell us how it went.
 
 We have tried some different solutions to connect the PWLINK2 to the board. All of them employ very fine spring loaded "pogo" pins which touch down on the single wire debug pads on the board. These are the pads marked 'I' and 'C' on the top side of the board. To locate them look at the picture in the [test document](https://github.com/adrianblakey/slot-car-ecom/blob/main/docs/Remora1ProductionTests.odt) in the docs directory, or open up KiCad and use the PCB editor to find them.
 
@@ -26,7 +28,7 @@ The simple approach to attaching the pins is to solder some connector wire to a 
 
 To mount the pogo pins for the SWD pads we have had success holding the pogo pins in a binder clip with some insulation on its jaws and then just teasing out the distance between the pins to correspond to the distance between the pads on the board. Then you can hold the clip carefully between two fingers and press it down onto the pads to make a connection while you operate PowerWriter from the computer keyboard.
 
-A good way to apply power is to use a couple of small crocodile clips with one side insulated and the other bent over slightly so the board can be pincered by each clip, but with only one side of the clip connecting to the power pad on the bottom side of the board.
+A good way to apply power to the board is to use a couple of small crocodile clips with one side insulated and the other bent over slightly so the board can be pincered by each clip, but with only one side of the clip connecting to the power pad on the bottom side of the board.
 
 We improved the above flashing solution using a 3D-printed jig to support the pogo pins in locations corresponding to their locations on the board. These weren't very robust but looked a bit like these [clamps you can buy on AliExpress](https://www.aliexpress.com/item/1005004383076344.html). The design files are not (yet) checked in.
 
@@ -108,3 +110,4 @@ The most common mistake is not attaching the GND connections on the PWLINK2 to t
 
 The pads are very small and the pogo pins delicate and imprecise. It's sometimes hard to get a good electrical connection. Try delicately "scratching" the tip of the pogo pin on the pad.
 
+If you suspect bad hardware (which we have found to be extremely rare if you've used JLCPCB) run the hardware tests that are specified in the [testing document](https://github.com/adrianblakey/slot-car-ecom/blob/main/docs/Remora1ProductionTests.odt).
