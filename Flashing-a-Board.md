@@ -73,7 +73,7 @@ Here's the process we used:
   - Load up the binaries into Powerwriter.  
   - Select the Program Memory tab  
   - Click on + Add firmware  
-  - Locate the bootstrap binary - _BOOT3_FAST-rev2.bin - this is a custom build target and not a default binary - it's in the bin directory of this repo  
+  - Locate the bootstrap binary BOOT3_PA2_XF-rev2.bin on your computer that you should have [previously downloaded from github](https://github.com/adrianblakey/slot-car-ecom/blob/main/bin/BOOT3_PA2_XF-rev2.bin)  
   - Accept the default memory location 08000000  
   - Click OK  
   - Again - click on + Add firmware  
@@ -96,7 +96,11 @@ Here's the process we used:
 
 # Troubleshooting
 
-** BE PATIENT **, use magnifying glasses so you can see the pads and pins are touching. Flashing the boards is fiddly and you won't get it right first time.
+***BE PATIENT***
+
+Use magnifying glasses so you can see the pads and ensure the pins are touching the pads. Flashing the boards is fiddly and you won't get it right first time.
+
+Make sure the SWDIO and SWDCOM connections from the PWLINK2 and made to the correct pads on the baord.
 
 If the board does not consume a very small amount of power (about .1A) on startup, assume the power connections are not made. It might be a good idea to solder on the power leads.
 
