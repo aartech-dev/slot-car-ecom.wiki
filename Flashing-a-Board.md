@@ -5,12 +5,12 @@ The simplest way to understand this is to [watch the video](https://drive.google
 To flash a board you need:
 
    - A computer running Windows or Linux.
-   - A USB serial interface or "dongle" (different from the WiFi dongle) - we use the [PWLINK2.](https://www.powerwriter.com/index/index/products.html?p=5&c=description). Do a search to find them on AliExpress or you can pick one up from EBay for about $12. 
+   - A USB serial interface or "dongle" (different from the WiFi dongle) - we use the [PWLINK2.](https://www.powerwriter.com/index/index/products.html?p=5&c=description). Do a search to find them on AliExpress or you can [pick one up from EBay](https://www.ebay.com/sch/i.html?_from=R40&_trksid=p2332490.m570.l1313&_nkw=pwlink2&_sacat=0) for less than $12. 
    - Pogo pin connectors to connect the dongle to the board, and some connector leads with crocodile clips on the ends.
    - Computer software to flash the board using the dongle - for Windows we use [Power Writer](https://www.powerwriter.com/index/index/products.html?p=5&c=description) or [the OpenOCD fork for Artery MCU's](https://github.com/ArteryTek/openocd)
    - Locally saved copies of the bootloader and Remora firmware bin files that are in the [github repo](https://github.com/adrianblakey/slot-car-ecom/tree/main/bin).
    - A locally saved copy of the [PowerWriter pkg file that's in git](https://github.com/adrianblakey/slot-car-ecom/blob/main/powerwriter/at32f421x8.pkg).
-   - A bench power supply capable of delivering say 4V DC and about 2amps.
+   - A bench power supply capable of delivering ~4VDC and about 2amps.
 
 To use the PWLINK2 USB dongle you'll either need a Windows computer on which to run the PowerWriter software, or a Linux/macOS machine to run the OpenOCD software.
 
@@ -29,7 +29,7 @@ The simple approach to attaching the pins is to solder some connector wire to a 
 
 To mount the pogo pins for the SWD pads we have had success holding the pogo pins in a binder clip with some insulation on its jaws and then just teasing out the distance between the pins to correspond to the distance between the pads on the board. Then you can hold the clip carefully between two fingers and press it down onto the pads to make a connection while you operate PowerWriter from the computer keyboard.
 
-A good way to apply power to the board is to use a couple of small crocodile clips with one side insulated and the other bent over slightly so the board can be pincered by each clip, but with only one side of the clip connecting to the power pad on the bottom side of the board.
+A good way to apply power to the board is to use a couple of small crocodile clips with one side insulated and the other bent over slightly so the board can be pincered by each clip, but with only one side of the clip connecting to the power pad on the bottom side of the board. These are soldered to leads with banana plugs for the power supply on the other ends.
 
 We improved the above flashing solution using a 3D-printed jig to support the pogo pins in locations corresponding to their locations on the board. These weren't very robust but looked a bit like these [clamps you can buy on AliExpress](https://www.aliexpress.com/item/1005004383076344.html). The design files are not (yet) checked in.
 
@@ -46,10 +46,12 @@ Since we built our prototype from an existing drone ESC we used PowerWriter. You
 
 Here's the process we used:
   - Run the software, accept the "Yes" to run in admin mode to access the devices.   
-  - Plug in the PWLINK2 dongle, and run driver installs and updates.  
+  - Plug in the PWLINK2 dongle, and run any driver installs and updates.  
   - If PowerWriter offers an update - accept the offer, and wait a bit until it provides the update.  
-  - Click on the Writer Setting tab.  
-  - In Chip Select:  
+  - Click on the Writer Setting tab. 
+  - You can either load the settings from the pkg file or enter them manually. 
+  - To load them select open, and navigate to the file at32f421x8.pkg that you downloaded from git. Open it by using the password: remora1
+  - To enter the settings manually - in Chip Select:  
   - Click on MCU model:  
   - For the Artery - use the menus to select AT32F421x8  
   - Set the following:  
@@ -58,7 +60,7 @@ Here's the process we used:
      Speed: 10M hz  
      OptionByte: Factory=>Custom  
      Note: Don't change the Write function configuration  
-  - Hit the Save button at the top and save the configuration as a pkg file - it'll save you time later to reload this configuration instead of setting everything again next time you run the program. It asks for a password - (why?) ...  
+  - Optionally - click the Save button at the top and save the configuration as a pkg file - it'll save you time later to reload this configuration instead of setting everything again next time you run the program. It asks for a password - (why?) ...  
   - In Communication configuration:  
   - Click on Refresh  
   - It'll update the Device dropdown - on my machine I see COM6 and COM7 - with the dongle on COM7  
@@ -68,20 +70,20 @@ Here's the process we used:
   - Click on the RDP line and ensure it says read protection off  
   - Wire up the dongle to the "stab pins" (or connectors you are using to connect the dongle to the board - you could solder some wires on but ...) to connect the dongle to the swdio/clk pins.  
   - Connect a ground wire from the 2 dongle gnd pins to -ve on your power supply (psu).  
-  - Connect the psu to the red/black of the eCom  
+  - Connect the psu to the +ve and -ve pads on the bottom of the eCom.  
   - If the eCom has already been flashed with firmware, you might want to disconnect the motor from the eCom otherwise the motor might run when you turn power on. (not the case if you use the default firmware)  
   - Power on - give it about 8VDC (It will beep if it's a drone esc with a buzzer running Beliheli32)  
   - If it's running the ESCape32 default binaries - no beep.
-  - Note: If you are flashing the prototype (HAKRC) drone eCom and the shunt is in place on the HAKRC and it's running the default ESCape32 binary, you can connect a serial terminal to the white and black control cable of the esc - see the ESCap32 wiki. https://github.com/neoxic/ESCape32/wiki  
-  - Load up the binaries into Powerwriter.  
+  - Old Note: If you are flashing the prototype (HAKRC) drone eCom and the shunt is in place on the HAKRC and it's running the default ESCape32 binary, you can connect a serial terminal to the white and black control cable of the esc - see the ESCap32 wiki. https://github.com/neoxic/ESCape32/wiki  
+  - Load up the binaries into PowerWriter.  
   - Select the Program Memory tab  
   - Click on + Add firmware  
   - Locate the bootstrap binary BOOT3_PA2_XF-rev2.bin on your computer that you should have [previously downloaded from github](https://github.com/adrianblakey/slot-car-ecom/blob/main/bin/BOOT3_PA2_XF-rev2.bin)  
   - Accept the default memory location 08000000  
   - Click OK  
   - Again - click on + Add firmware  
-  - Locate the motor commutator binary - _SLOTCAR_rev8.bin  
-  - Give it the location 08001000 - there is a bug in Powerwriter that truncates a zero from the end of the address, just add it.  
+  - Locate the motor commutator binary - REMORA_rev11.bin - that you have previously [downloaded from github](https://github.com/adrianblakey/slot-car-ecom/blob/main/bin/REMORA-rev11.bin).
+  - Give it the location 08001000 - there is a bug in PowerWriter that truncates a zero from the end of the address, just add it.  
   - Hit the checkmark Apply button  
   - You are now ready to flash  
   - Touch the SWD pins from the dongle on to the pads on the eCom.  
@@ -94,7 +96,7 @@ Here's the process we used:
   - Hit "Write" - again takes about 2 sec  
   - Power off the eCom  
   - Attach a motor  
-  - Power on at say 4v - restraining the motor  
+  - Power on at say 4V - which restraining the motor - it will run. 
   - This is where it's useful to have a command line or a WiFi dongle attached to enable you to change any compiled-in settings ...
 
 # Troubleshooting
