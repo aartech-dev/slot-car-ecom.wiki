@@ -2,7 +2,7 @@ If you have manufactured a board you'll need to install firmware on it by flashi
 
 The simplest way to understand this is to [watch the video](https://drive.google.com/file/d/1bu797Or6FMViphN9rv0BAsPjWLBlNEQW/view?usp=drive_link) which describes how to flash a Remora1 using Windows and PowerWriter.
 
-You'll need:
+To flash a board you need:
 
    - A computer running Windows or Linux.
    - A USB serial interface or "dongle" (different from the WiFi dongle) - we use the [PWLINK2.](https://www.powerwriter.com/index/index/products.html?p=5&c=description). Do a search to find them on AliExpress or you can pick one up from EBay for about $12. You could also try the [Artery AT-LINK device](https://www.arterychip.com/en/news/220808_eng.jsp) and their UM_ICP_Programmer.
