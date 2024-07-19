@@ -19,4 +19,4 @@ These days the bar has been raised, as has the skill set. To be a competitive DI
 
 We hope by providing an open solution for the latter we've moved things along a bit and opened the door for more people to learn and innovate, and hopefully bring the hobby back to its roots a bit.
 
-Now, all we need (lol) are some open designs for motors and chassis ;-)
+Now, all we need (lol) are some open designs for motors, chassis, controllers etc. ;-)
