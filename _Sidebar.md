@@ -52,7 +52,7 @@
 
 [Simetrix Circuit Simulation](https://github.com/adrianblakey/slot-car-ecom/wiki/Simetrix-Circuit-Simulation)
 
-[Why Can It Commutate a Very High Kv Motor?](https://github.com/adrianblakey/slot-car-ecom/wiki/Why-Can-It-Commutate-a-22,000Kv-Motor%3F)
+[Why Can It Commutate a Very High K<sub>v</sub> Motor?](https://github.com/adrianblakey/slot-car-ecom/wiki/Why-Can-It-Commutate-a-22,000Kv-Motor%3F)
 
 [Submitting the Design to JLCPCB](https://github.com/adrianblakey/slot-car-ecom/wiki/Submitting-the-Board-Design-to-JLCPCB)
 
