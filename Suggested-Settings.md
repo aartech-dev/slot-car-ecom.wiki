@@ -35,8 +35,8 @@ that are affected by frequency to increase.
 |duty_ramp|0|this might be useful, but for slot car use(?) its operation needs clarification ...|
 |duty_rate|25|rate of increase of PWM during the initial alignment and rotation from a standing start. 25 is 40mSec (10&divide;25). Should the motor stutter, try decreasing this value, i.e. a longer time, but not too low, or else the car will be very sluggish off the line.|
 |duty_drag|0|best to turn this off. Drag brakes come into effect below the ANALOG_MIN - if this is set at or below the eCom energization voltage (1.2V starting,  1.16V decreasing) it has no effect. This sets the duty cycle percentage. Try a very small setting :-)|
-|analog_min|252|sets the lowest operating voltage to 1.4V (180&times;1.4 = 252)<sup>[1](#fn1)</sup>. It needs to be above the starting/energization voltage of the Remora which is 1.2VDC and the voltage it operates down to which is 1.16VDC|
-|analog_max|1440|the voltage at which duty_max takes effect. Probably meaningless if duty_max and duty_min is 100. It's usually set to 8VDC which is probably lower than any track voltage even for some club nights when we run the track at 10VDC (180&times;8 = 1440)<sup>[1](#fn1)</sup>. Make sure it's higher than analog_min.|
+|analog_min|252|sets the lowest operating voltage to 1.4V (180<sup>[1](#fn1)</sup>&times;1.4 = 252). It needs to be above the starting/energization voltage of the Remora which is 1.2VDC and the voltage it operates down to which is 1.16VDC|
+|analog_max|1440|the voltage at which duty_max takes effect. Probably meaningless if duty_max and duty_min is 100. It's usually set to 8VDC which is probably lower than any track voltage even for some club nights when we run the track at 10VDC (180<sup>[1](#fn1)</sup>&times;8 = 1440). Make sure it's higher than analog_min.|
 
 
 <a name="fn1">1</a>: For the technically mined - the 180 value is a fixed ratio of the resistances in the BEMF voltage divider circuit on the board.
