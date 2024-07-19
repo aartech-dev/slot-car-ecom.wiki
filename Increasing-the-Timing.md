@@ -4,6 +4,7 @@ You'll want to do this for a couple of different reasons, namely:
 
 1. If the motor "cogs" or stutters and fails to synchronize on start.
 1. You want to optimize the rotational speed (rpm) of the motor.
+1. You want to improve braking.
 1. You are running a high Kv motor (>10,000Kv)
 
 Use the [WiFi link](https://github.com/adrianblakey/slot-car-ecom/wiki/The-WiFi-Link) to accomplish this task.
