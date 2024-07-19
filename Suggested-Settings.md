@@ -26,7 +26,7 @@ that are affected by frequency to increase.
 |Parameter | Default Value |Comment|
 |----------|---------------|-------|
 |revdir|0|change this if motor runs backwards, so you do not have to re-solder the motor wires.|
-|timing|16|a higher value might result in more speed, but at the expense of brakes. Higher advance might be needed to sync Kv motors >10,000Kv, but the default value works well for a wide variety of motors.|
+|timing|16|a higher value might result in more speed, but at the expense of brakes. Higher advance might be needed to sync Kv motors >10,000K<sub>v</sub>, but the default value works well for a wide variety of motors.|
 |duty_min|100|setting it to 100% seems to result in a fast start especially if you set ANALOG_MIN to a value slightly above 1.2VDC|
 |duty_max|100|set it to 100%, but if for any reason you do not want the car to have its highest top speed this can be reduced, but duty_min should be the same or less.|
 |freq_min|24|use the default of 24kHz. Remora will use this frequency for PWM during its startup procedure, but if current peaks are very high or you are having issues starting the motor increase this value. Note: There may be some interaction with duty_spup.|
