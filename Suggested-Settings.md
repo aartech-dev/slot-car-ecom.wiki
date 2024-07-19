@@ -38,5 +38,6 @@ that are affected by frequency to increase.
 |analog_min|252|sets the lowest operating voltage to 1.4V (180<sup>[1](#fn1)</sup>&times;1.4 = 252). It needs to be above the starting/energization voltage of the Remora which is 1.2VDC and the voltage it operates down to which is 1.16VDC|
 |analog_max|1440|the voltage at which duty_max takes effect. Probably meaningless if duty_max and duty_min is 100. It's usually set to 8VDC which is probably lower than any track voltage even for some club nights when we run the track at 10VDC (180<sup>[1](#fn1)</sup>&times;8 = 1440). Make sure it's higher than analog_min.|
 
+## Footnotes
 
 <a name="fn1">1</a>: For the technically mined - the 180 value is a fixed ratio of the resistances in the BEMF voltage divider circuit on the board.
