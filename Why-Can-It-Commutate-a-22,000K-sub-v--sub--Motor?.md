@@ -4,13 +4,13 @@ The microcontroller (mcu) in the Remora1 is the [Artery F421](https://www.artery
 
 All other eComs run the [STM32 G071](https://www.st.com/en/microcontrollers-microprocessors/stm32g071rb.html) at 64MHz.
 
-Also, the circuit that drives the field effect transistors is designed so that it does not need any software-inserted dead time for the capacitors to recharge - the SMB/do-slot does not have this circuit.
+Also, the circuit that drives the field effect transistors is designed so that it does not need any software-inserted dead time for the capacitors to recharge - the SMB/do-slot does not have this circuit and needs software-inserted dead time.
 
 ## Some Numbers
 
 1. Let's say the motor gets up to 180k RPM on the straight. (say it's about a 15,000K<sub>v</sub> motor)
-1. With a 12 pole motor, it's 180*12/2=1080 kERPM.
-1. 1080000*6/60=108,000 commutations per second, or one commutation every ~9.26us (microsecond).
+1. With a 12 pole (pairs) motor, that's 180&times;12&divide;2=1080 kERPM.
+1. 1080000&times;6&divide;60=108,000 commutations per second, or one commutation every ~9.26&micro;s (microsecond).
 
 At 120MHz the mcu is capable of doing approximately 1 instruction every 8 nano seconds - or 10,000 instructions every micro second. So in the time between each commutation (reading the back emf and energizing a different pair of coils) - we can run 92,500 instructions! If the code was hopelessly inefficient and everything had to be done in software (which it doesn't) there would be a lot of time to get things done.
 
