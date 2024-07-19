@@ -21,7 +21,7 @@ To reduce the current peaks it is
 beneficial to have a higher freq_max, but this might cause some losses
 that are affected by frequency to increase.
 
-## Useful settings
+## Recommended Settings
 
 |Parameter | Default Value |Comment|
 |----------|---------------|-------|
