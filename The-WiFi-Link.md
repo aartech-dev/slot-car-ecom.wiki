@@ -43,7 +43,7 @@ Make sure the wire connector is orientated correctly, with the copper lead wires
 
 Apply about 3.5 - 5 volts, with at least 2 - 3 amps of current available from the power supply, to the Remora1. The voltage should be above 3.3V but not much more because the motor will spin if it's attached. It's possible to apply up to 18V for a short period without causing damage - but that's just silly.
 
-If there is a motor attached to the Remora1 it will rotate, so be ready by keeping the car's wheels out of contact with a surface, or removing the gear. Hint: Once you've figured out the WiFi link user interface, use the slider at the bottom to stop the motor.
+If there is a motor attached to the Remora1 it will rotate, so be ready by keeping the car's wheels out of contact with a surface, or removing the gear. Hint: Once you've figured out the WiFi link user interface, use the slider at the bottom to stop the motor by sliding it right then left to stop the motor.
 
 The WiFi link will flash a blue led to show it has power. Wait a minute or so for the WiFi Link to initialize - be patient.
 
@@ -55,33 +55,33 @@ Open the WiFi settings in the device and look for WiFi networks. You need to loo
 
 Connect to it. It does not require a password. A note: your WiFi link and everyone else's have the same identifier, we haven't tested several WiFi links located close together to see how they behave, the range of the ESP32 S2 WiFi radio is small and hence access will be very localized. However, we suggest you make changes away from others who might be doing the same :-)
 
-The WiFi link only allows one client to connect at a time, and it does reboot the Remora periodically, which causes it to lose power from the Remora and have to restart, which kills the WiFi connection. Most WiFi clients have a "auto join" option which will cause the client to immediately reconnect. However this can result in some strange and unexpected behavior that seems like a connected motor is pulsing.
+The WiFi link only allows one client to connect at a time, (first come first served) and it does reboot the Remora periodically, which causes it to lose power from the Remora and have to restart, which kills the WiFi connection. Most WiFi clients have a "auto join" option which will cause the client to immediately reconnect. However this can result in some strange and unexpected behavior that seems like a connected motor is pulsing.
 
 Depending on you device's software you may or may not be immediately redirected to a browser page at the link: [http://escape32.local](http://escape32.local) It should look like these [screenshots](https://github.com/neoxic/ESCape32/wiki/WiFiLink#screenshots).
 
-If you are not redirected, open at browser at [this URL](http://escape32.local). Hint: it might be a good idea to keep this link in your browser's "bookmarks." Also note, modern browsers prefer to make secure connections using the https protocol rather than the http protocol and will a give a warning that can be ignored.
+If you are not redirected, open at browser at [this URL](http://escape32.local). Hint: it might be a good idea to keep this link in your browser's "bookmarks." Also note, modern browsers prefer to make secure connections using the https protocol rather than the http protocol and will a give a security warning that can be ignored.
 
 Modern browsers do not like connecting to insecure, http sites, and it's possible your browser will at first object to connecting to the WiFi Link. If you are using Chrome try changing the permissions by either clicking on the icon to the left of the URL in the browser or using this link to change permissions: **<chrome://settings/content/siteDetails?site=https%3A%2F%2Fescape32.local>**
 
 ## The Settings
 
-If the WiFi link is connected properly, the blue led on the device will flash, and after a few seconds you'll get a tabbed display in the browser, which will allow you to change parameters and update the firmware.
+If the WiFi link is connected properly, the blue led on the device will flash, and after a few seconds you'll get a tabbed display in the browser, which will allow you to change parameters and update the firmware. Be patient, it can take several seconds.
 
 ## Troubleshooting
 
-If the SSID does not appear in your available WiFi access points on you device, then remove the power from the eCom and check the JST cables are properly inserted. They are very small and sometimes it takes a couple of attempts to make sure they are properly located in the socket.
+If the SSID does not appear in your available WiFi access points on you device, then remove the power from the eCom and check the JST cables are properly inserted. They are very small and sometimes it takes a couple of attempts to make sure they are properly located in the socket and make sure the blue led on the WiFi Link is illuminated.
 
 If the browser page displays and advises you to reboot - ignore it, just give it a bit more time to initialize and refresh the page.
 
-If the browser display does not refresh, try forcibly refresh the browser.
+If the browser display does not refresh, try forcibly refreshing the browser.
 
-If the device and the Remora seem like they are "pulsing" or continually rebooting ***make sure you do not have more than one web page open to the WiFi link***. This could be because you have the link open in more than one tab or browser.
+If the device and the Remora seem like they are "pulsing" or continually rebooting ***make sure you do not have more than one web page open to the WiFi link's URL, namely [http://escape32.local](http://escape32.local)***. If you have the link open in more than one tab or browser it'll cause it to repetitively reboot.
 
-If things behave badly - suspect the socket on either the adapter or eCom have bad connections to the board. They are fragile, and it's possible that they were not properly soldered to the boards in the manufacturing process. Ask us for a replacement ...
+If things behave badly - suspect the socket on either the adapter or eCom have bad connections to the board. If a power connection fails - there's no blue led on the board; if a signal connection fails - there'll be no browser output. They are fragile, and it's possible that they were not properly soldered to the boards in the manufacturing process, or the cable has broken or the cable connector has failed. Ask us for a replacement ...
 
 ## Removing the Connector
 
-The easiest and safest way to remove the connector from the socket on the board is to use a [2mm crocodile clip](https://github.com/adrianblakey/slot-car-ecom/wiki/The-Crocodile-Clip) with one end bent over at 90º. We should have provided you with one if you bought a WiFi Link from us. It's also helpful to have a slightly long thumbnail if you don't have one.
+The easiest and safest way to remove the connector from the socket on the board is to use a [2mm crocodile clip](https://github.com/adrianblakey/slot-car-ecom/wiki/The-Crocodile-Clip) with one end bent over at 90º. We should have provided you with one if you bought a WiFi Link from us. It's also helpful to have a slightly long thumbnail if you don't have a crocodile clip.
 
-Open the clip, and carefully clasp the tiny bit of the protruding plug with the bent down portion of the clip to apply a small amount of pressure to the plug. This pressure will press down on a portion of the connector that locates in the socket and release it. Then carefully pull the plug out.
+Open the clip, and carefully clasp the top of the tiny bit of the protruding plug with the bent down portion of the clip and apply a small amount of pressure to the plug. This pressure will press down on a portion of the connector that locates in the socket and will release it. Then carefully pull the plug out.
 
