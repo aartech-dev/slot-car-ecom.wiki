@@ -8,7 +8,7 @@ In this github repo. you'll find:
   [build](https://github.com/adrianblakey/slot-car-ecom/tree/main/build) - cmake, build files to build the firmware.    
   [docs](https://github.com/adrianblakey/slot-car-ecom/tree/main/docs) - Documentation.   
   [images](https://github.com/adrianblakey/slot-car-ecom/tree/main/images) - Stuff you can see in the WiKi.   
-  [powerwriter](https://github.com/adrianblakey/slot-car-ecom/tree/main/powerwriter) - A single file to help you flash a board with PowerWriter.
+  [powerwriter](https://github.com/adrianblakey/slot-car-ecom/tree/main/powerwriter) - A single file to help you flash a board with PowerWriter.   
   [PogoPower_KiCad8](https://github.com/adrianblakey/slot-car-ecom/tree/main/PogoPower_KiCad8) - A KiCad 8 design for a simple board that'll locate pogo pins for the top side of the board to facilitate flashing.   
   [PogoPower_KiCad8](https://github.com/adrianblakey/slot-car-ecom/tree/main/PogoSignal_KiCad8) - A KiCad 8 design for a simple board that'll locate pogo pins for the bottom, signal side of the board to facilitate flashing.   
    
