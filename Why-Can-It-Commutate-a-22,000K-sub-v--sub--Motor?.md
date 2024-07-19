@@ -16,7 +16,7 @@ At 120MHz the mcu is capable of doing approximately 1 instruction every 8&#x33B1
 
 Halve all these numbers for the 64MHz mcu and then consider a 22,000K<sub>v</sub> motor running maxed out at 12.5V = 275,000 RPM ...
 
-The STM G071 MCU running at 64Mhz can roughly get around 750*1.33=1M ERPM, which with a 12 pole motor is 1000/6=166kRPM. This would mean it can safely commutate motors rated below ~13,500K<sub>v</sub> at 12.3V or ~12,800K<sub>v</sub> at 13V. So if your car mysteriously shuts down at top speed in the middle of the straight - suspect you've hit the stops.
+The STM G071 MCU running at 64Mhz can roughly get around 750&times;1.33=1M ERPM, which with a 12 pole motor is 1000&divide;6=166kRPM. This would mean it can safely commutate motors rated below ~13,500K<sub>v</sub> at 12.3V or ~12,800K<sub>v</sub> at 13V. So if your car mysteriously shuts down at top speed in the middle of the straight - suspect you've hit the stops.
 
 ##### ERPM to RPM
 
