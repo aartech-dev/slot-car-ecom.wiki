@@ -18,6 +18,8 @@ Halve all these numbers for the 64MHz mcu and then consider a 22,000K<sub>v</sub
 
 The STM G071 MCU running at 64Mhz can roughly get around 750&times;1.33=1M ERPM, which with a 12 pole motor is 1000&divide;6=166kRPM. This would mean it can safely commutate motors rated below ~13,500K<sub>v</sub> at 12.3V or ~12,800K<sub>v</sub> at 13V. So if your car mysteriously shuts down at top speed in the middle of the straight - suspect you've hit the stops.
 
+So assume the chip's performance is roughly related to mcu clock speed (not really true because peripherals make a difference), therefore at double the clock speed of the G071 we should be able to commutate a 12 pole 26,000K<sub>v</sub> motor at 13VDC.
+
 ##### ERPM to RPM
 
 ERPM is the number of pole pairs your motor features times the RPM. Poles are the number magnets of a BLDC-Outrunner or Inrunner motor. If your motor has 12 magnets (which most have), your motor has 6 pole pairs. If it has 6 (some of which have) - then the pole pairs are 3. RPM = ERPM / pole pairs; or RPM x pole pairs = ERPM.
