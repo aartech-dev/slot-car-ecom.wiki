@@ -63,3 +63,5 @@
 [Submitting the Design to JLCPCB](https://github.com/adrianblakey/slot-car-ecom/wiki/Submitting-the-Board-Design-to-JLCPCB)
 
 [Flashing a Board](https://github.com/adrianblakey/slot-car-ecom/wiki/Flashing-a-Board)
+
+[Firmware Development](https://github.com/adrianblakey/slot-car-ecom/wiki/Firmware-Development)
