@@ -23,7 +23,6 @@ You can download the sources of ESCape32 and build them yourself assuming you ha
 
 Note: the CMake is configured to use the gnu arm cross compiler and it assumes it's running on an Intel machine despite the binary targets being for an arm binary. I made a half hearted effort to try to get it to run on a Apple Silicon Mac without the cross compiler - but failed. I am told it can be run in a [UTM](https://mac.getutm.app/) virtual machine on macOS - but I haven't tried yet. If you have success doing this we'd like instructions - please file a defect and tell us how, or submit a pull request in git.
 
-
 # The ESCape32 Firmware
 
 The Remora1 is programmed using the ESCape32 firmware. There are a number of good reasons for doing so, namely:
@@ -67,12 +66,9 @@ For the firmware:
 
     add_target(REMORA AT32F421 DEAD_TIME=0 COMP_MAP=123 ANALOG_PIN=6 ARM=0 VOLUME=0 INPUT_MODE=1 IO_AUX ANALOG_MIN=270 ANALOG_MAX=1440 FULL_DUTY DUTY_MIN=100 DUTY_MAX=100 DUTY_SPUP=25 DUTY_RAMP=0 DUTY_RATE=25) # 1.5 - 8V
     
-
 The firmware build is more complex, there's an explanation below which describes the parameters, there is a complete description of all the build options on the [ESCape32 WiKi](https://github.com/neoxic/ESCape32/wiki/BuildOptions).
 
 All the binaries are built from sources for ESCape32 and have no software added DEAD_TIME, which introduces a slight delay in switching. Dead time is delegated to the hardware. If you wish to test with dead time (which we know is unnecessary) please build your own or ask us for a build with a specific setting.
-
-The names of the binaries indicate the ANALOG_MIN and ANALOG_MAX values with which they were built. Refer to the [braking discussion below]( https://github.com/adrianblakey/slot-car-ecom/blob/main/README.md#notes-on-braking) in making your choice. The Remora1 shall be supplied fully flashed and ready to go with the best choice based on our testing. Should you want to try something else, pick one of the above, download it and use the WiFi Link to upload a new binary. All of them have 100% duty cycle and no ramping. Use the WiFi Link to set specific parameter values to suit your precise needs.
 
 Note: The firmware has NOT been compiled with the "ANALOG" option so that the board and ESCape32 can be configured either by connecting a computer serial interface, or a WiFi "dongle" to the signal pins.
 
@@ -304,72 +300,6 @@ Here's the process we used:
   - Attach a motor  
   - Power on at say 4v - restraining the motor  
   - This is where it's useful to have a command line or a WiFi dongle attached to enable you to change any compiled-in settings ...
-
-# Building the sources on Windows
-
-Install wsl - follow this: https://learn.microsoft.com/en-us/windows/wsl/install
-
-Install wsl with its default guest OS Ubuntu that we will not use. You'll need to reboot a couple of times, it's optional whether you take the advice to install the Windows Terminal. Don't bother opening Ubuntu in a terminal. We are going to install and use Arch Linux.
-
-Go to the Windows store https://apps.microsoft.com/ and download Arch linux. It's hosted here: https://github.com/VSWSL/Arch-WSL
-
-When it's finished downloading launch it from the Microsoft App Store App. to open a terminal window. Follow the prompts to create an Arch userid and password. You'll then be at a Linux command prompt.
-
-Get the latest sources by typing:  
-
-     git clone git clone https://github.com/neoxic/ESCape32.git   
-
-Then use pacman, the package installer to install the dependencies:   
-  
-     sudo pacman -Syu cmake arm-none-eabi-gcc arm-none-eabi-binutils arm-none-eabi-newlib libopencm3 stlink   
-   
-When it asks for the password use the one you created for the id you just created.
-
-Note right mouse implements cut/paste and you can edit the command line using the emacs key bindings (lol) and cursor keys.
-
-Try building all the targets to see if this has succeeded.
-
-    cd ESCape32   
-    cmake -B build   
-    cd build   
-    make   
-
-The G431 fails to compile with the pacman packages - don't fret - it's not important to us.
-
-Open the VSCode editor: 
-
-    code CMakeLists.txt
-   
-Move to the bottom and remove the targets you do not need and add the one and only target for REMORA e.g.
-
-    add_target(REMORA AT32F421 DEAD_TIME=0 COMP_MAP=123 ANALOG_PIN=6 ARM=0 VOLUME=0 INPUT_MODE=1 IO_AUX ANALOG_MIN=200 ANALOG_MAX=2218)  
-
-Hint: ctl-C to copy the line above, select the add_target lines in the editor and ctl-V to replace them. ctl-S to save it. 
-
-Use the File->Open->Arch/home/nnn/boot/CMakeLists.txt and do the same - remove all targets and replace with:
- 
-    add_target(BOOT3_PA2_XF STM32F0 AT32F4 IO_PA2 IO_AUX FAST_EXIT)
-
-Then build the files:
-
-    cd ~/ESCape32/build   
-    make clean  
-    make  
-
-You'll find the binaries in: 
-
-    ~/ESCape32/build   
-    ~/ESCape32/build/boot   
-  
-You might occasionally need to update the installed packages by typing:
-
-    sudo pacman -Syu
-
-Close the window by typing: exit
-
-Get back in again by opening a Windows Powershell and typing: Arch
-
-To see what you've got: wsl --list
 
 # Connectors
 
