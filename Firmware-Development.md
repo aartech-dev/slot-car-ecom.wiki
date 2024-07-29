@@ -1,0 +1,52 @@
+In order to add capabilities to the firmware it's necessary have a programming and debugging environment to make changes and test them on the mcu.
+
+This page is a work in progress that describes how to install an environment to extend the ESCape32 code and start hacking.
+
+There are several proprietary and open source tools to do this. We are going to use gnu and OpenOCD. https://openocd.org/pages/about.html
+
+The ESCape32 code builds on ArchLinux. So we'll use Arch on a laptop.
+
+We need a USB dongle to connect to the board. We'll use our PWLINK2 to connect to the SWDIO/COM pins, and we'll attach as serial terminal to the signal pins.
+
+Grab a Remora board and carefully solder a couple of wires to the SWDIO and SWDCOM pads. Connect these to the pins on the dongle.
+
+Solder wires to the power pads.
+
+Use the PA2/PA15 pins on the JST connector and connect these to ...
+
+Install 
+
+cmake.  
+arm-none-eabi-gcc.  
+arm-none-eabi-binutils.  
+arm-none-eabi-newlib.  
+libopencm3.  
+
+
+Install and IDE, eclipse, visual studio code. VSC plugin for arm. 
+
+https://mcuoneclipse.com/2021/05/01/visual-studio-code-for-c-c-with-arm-cortex-m-part-1/
+
+To do embedded development for ARM Cortex-M, I recommend the following extensions:
+
+C/C++, ms-vscode.cpptools.  
+Cortex-Debug, marus25.cortex-debug.  
+CMake Tools, ms-vscode.cmake-tools.  
+CMake Syntax highlighting, twxs.cmake.  
+ARM Assembly highlighting, dan-c-underwood.arm.  
+Linker Script highlighting, zixuanwang.linkerscript.  
+The first three are required, the other are optional but recommended.   
+
+The easiest way is to install them from the command prompt inside the IDE:
+
+   code --install-extension ms-vscode.cpptools    
+   code --install-extension marus25.cortex-debug    
+   code --install-extension twxs.cmake   
+   code --install-extension dan-c-underwood.arm   
+   code --install-extension zixuanwang.linkerscript   
+
+Links: https://andybrown.me.uk/2015/03/22/stm32dev-windows/ 
+
+## OpenOCD
+
+OpenOCD is an open source server process that is able to receive commands from ‘gdb’ and convert them internally to the ST-Link Serial Wire Debug (SWD) protocol to send to the discovery board. Eclipse will run gdb. gdb will talk to OpenOCD and openOCD will talk to the ST-Link chip. 
