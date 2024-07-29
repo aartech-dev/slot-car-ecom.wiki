@@ -14,7 +14,9 @@ To flash a board you need:
 
 To use the PWLINK2 USB dongle you'll either need a Windows computer on which to run the PowerWriter software, or a Linux/macOS machine to run the OpenOCD software.
 
-The PowerWriter software and the PWLINK2 dongle have the capability to flash the Artery F421 MCU as well as several other types of MCU. The ESCape32 WiKi also mentions using the STLINK device, however it's only useful for flashing STM MCU's and we are using the Artery. There is more information on the [ESCape32 WiKi about flashing](https://github.com/neoxic/ESCape32/wiki/Installation). You could also try the [Artery AT-LINK device](https://www.arterychip.com/en/news/220808_eng.jsp) and their UM_ICP_Programmer - if you use this, please tell us how it went.
+The PowerWriter software and the PWLINK2 dongle have the capability to flash the Artery F421 MCU as well as several other types of MCU. The ESCape32 WiKi also mentions using the STLINK device, however it's only useful for flashing STM MCU's and we are using the Artery. There is more information on the [ESCape32 WiKi about flashing](https://github.com/neoxic/ESCape32/wiki/Installation).
+ 
+You could also try the [Artery AT-LINK device](https://www.arterychip.com/en/news/220808_eng.jsp) and their UM_ICP_Programmer. There's more info in the [F421 getting started document.](https://www.arterychip.com/download/APNOTE/AN0024_AT32F421_Get_started_guide_EN_V2.0.4.pdf) [The AT-LINK is available here](https://www.lcsc.com/product-detail/Raspberry-Pi_ARTERY-AT-Link_C3294500.html). If you use this, please tell us how it went.
 
 We have tried some different solutions to connect the PWLINK2 to the board. All of them employ very fine spring loaded "pogo" pins which touch down on the single wire debug pads on the board. These are the pads marked 'I' and 'C' on the top side of the board. To locate them look at the picture in the [test document](https://github.com/adrianblakey/slot-car-ecom/blob/main/docs/Remora1ProductionTests.odt) in the docs directory, or open up KiCad and use the PCB editor to find them.
 
