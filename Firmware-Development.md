@@ -22,6 +22,11 @@ This page is a work in progress that describes how to install an environment to 
 
 ## Links
 
+https://www.linkedin.com/pulse/mastering-embedded-systems-programming-gnu-development-tools-uemgc/
+
+https://embdev.net/forum/all
+
+https://www.linkedin.com/pulse/buildingcompilation-process-using-gnu-arm-toolchain-mohamed-ali/
 
 https://developer.arm.com/Tools%20and%20Software/GNU%20Toolchain
 
