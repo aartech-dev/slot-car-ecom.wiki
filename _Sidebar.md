@@ -16,6 +16,8 @@
 
 [Suggested Settings](https://github.com/adrianblakey/slot-car-ecom/wiki/Suggested-Settings)
 
+[Firmware Development](https://github.com/adrianblakey/slot-car-ecom/wiki/Firmware-Development)
+
 [Changing the motor direction](https://github.com/adrianblakey/slot-car-ecom/wiki/Changing-The-Motor-Direction)
 
 [Increasing the timing](https://github.com/adrianblakey/slot-car-ecom/wiki/Increasing-the-Timing)
