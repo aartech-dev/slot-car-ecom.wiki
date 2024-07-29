@@ -50,7 +50,7 @@
 
 [The ESCape32 Firmware](https://github.com/adrianblakey/slot-car-ecom/wiki/The-ESCape32-Firmware)
 
-[Building ESCape32 on Windows]
+[Building ESCape32 on Windows](https://github.com/adrianblakey/slot-car-ecom/wiki/Building-ESCape32-on-Windows)
 
 [Simetrix Circuit Simulation](https://github.com/adrianblakey/slot-car-ecom/wiki/Simetrix-Circuit-Simulation)
 
