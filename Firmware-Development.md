@@ -2,7 +2,27 @@ In order to add capabilities to the firmware it's necessary have a programming a
 
 This page is a work in progress that describes how to install an environment to extend the ESCape32 code and start hacking.
 
-There are several proprietary and open source tools to do this. We are going to use gnu and OpenOCD. https://openocd.org/pages/about.html
+## Hardware
+
+    A Remora board   
+    Some lead wire    
+    A power supply    
+    An x64 computer running ArchLinux   
+    A USB programmer dongle - PWLINK2   
+    An oscilloscope    
+
+## Software
+
+   ArchLinux installed on the computer    
+   gnu tools and cross compiler
+   OpenOCD built for the Artery F421
+   Eclipse IDE
+   Visual Studio Code and some extensions
+   git    
+
+There are several proprietary tools, however we'll use open source tools to do this. 
+
+https://openocd.org/pages/about.html
 
 The ESCape32 code builds on ArchLinux. So we'll use Arch on a laptop.
 
