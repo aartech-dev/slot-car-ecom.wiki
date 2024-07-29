@@ -26,7 +26,7 @@
 
 [The WiFI Link](https://github.com/adrianblakey/slot-car-ecom/wiki/The-WiFi-Link)
 
-[Connectors]
+[Connectors](https://github.com/adrianblakey/slot-car-ecom/wiki/Connectors)
 
 [The ESP32 S2 WiFi Link Adapter (Shield)](https://github.com/adrianblakey/slot-car-ecom/wiki/The-ESP32-S2-WiFi-Link-Adapter-(Shield))
 
