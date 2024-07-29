@@ -50,6 +50,8 @@
 
 [The ESCape32 Firmware](https://github.com/adrianblakey/slot-car-ecom/wiki/The-ESCape32-Firmware)
 
+[Building ESCape32 on Windows]
+
 [Simetrix Circuit Simulation](https://github.com/adrianblakey/slot-car-ecom/wiki/Simetrix-Circuit-Simulation)
 
 [Why Can It Commutate a Very High K<sub>v</sub> Motor?](https://github.com/adrianblakey/slot-car-ecom/wiki/Why-Can-It-Commutate-a-22,000Kv-Motor%3F)
