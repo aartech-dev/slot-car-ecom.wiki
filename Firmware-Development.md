@@ -4,12 +4,13 @@ This page is a work in progress that describes how to install an environment to 
 
 ## Hardware
 
-    A Remora board   
-    Some lead wire    
-    A power supply    
-    An x64 computer running ArchLinux   
-    A USB programmer dongle - PWLINK2   
-    An oscilloscope    
+   A Remora board   
+   Some lead wire    
+   A power supply    
+   An x64 computer running ArchLinux   
+   A USB programmer dongle - PWLINK2   
+   An oscilloscope   
+   A USB to serial connector 
 
 ## Software
 
