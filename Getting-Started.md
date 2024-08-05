@@ -2,7 +2,7 @@ If you've just received a Remora1 and do not know what to do next - read on ...
 
 **IMPORTANT**
 
-As of August 2024 the bootloader and firmware binaries and built and distributed by ESCape32 on their [git releases page] (https://github.com/neoxic/ESCape32/releases/tag/rel11) We strongly recommend you ensure [this version of the bootloader](https://github.com/neoxic/ESCape32/releases/download/rel11/BOOT3_PA2_AF-rev2.bin) and [this version of the firmware](https://github.com/neoxic/ESCape32/releases/download/rel11/AART1-rev11.bin), are installed on your device. It will maximize its performance and obviates the need to try different builds, because everything is now a settable parameter.
+As of July 2024 the bootloader and firmware binaries are built and distributed by ESCape32 on their [git releases page] (https://github.com/neoxic/ESCape32/releases/tag/rel11). We strongly recommend you ensure [this version of the bootloader](https://github.com/neoxic/ESCape32/releases/download/rel11/BOOT3_PA2_AF-rev2.bin) and [this version of the firmware](https://github.com/neoxic/ESCape32/releases/download/rel11/AART1-rev11.bin), are installed on your device. It will maximize its performance and obviates the need to try different builds, because everything is now a settable parameter. We will eventually remove these from our own repo and stop distributing them ourself.
  
 ## What's in the Box?
 
