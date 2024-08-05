@@ -16,6 +16,6 @@ We hope that some of the vendors want to get involved and see an opportunity to 
 
 Besides the eCom there's an opportunity to create a third party marketplace around it for: an eCom tester, a flashing jig, motor tester etc. We want to encourage and see more of this. If you have ideas, please get in touch.
 
-There's also an opportunity to move the state of the art forward by innovating the hardware and the firmware. We have several ideas for this that hopefully we will be able to implement. If you have the skills and want to help - again, please get in touch. There's also nothing to stop you doing it one your own, however it would be nice to share your results for the benefit of everyone.
+There's also an opportunity to move the state of the art forward by innovating the hardware and the firmware. We have several ideas for this that hopefully we will be able to implement. If you have the skills and want to help - again, please get in touch. There's also nothing to stop you doing it on your own, however it would be nice to share your results for the benefit of everyone.
 
 Whatever money we make from this effort will find its way back into the hobby.
