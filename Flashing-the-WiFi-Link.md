@@ -43,7 +43,7 @@ To flash it on Windows download the flash tools from here: https://www.espressif
   - Complete the popup window:  
     - ChipType ESP32-S2   
     - WorkMode Develop   
-    - LoadModu'le USB   
+    - LoadModule USB   
   - Hit OK  
   - Another window is displayed with a single tab labeled SPIDownload  
   - In the top line, navigate to the binary (ESCape32-WiFi-Link-1.2-ESP32-S2.bin) by clicking on the elipise "..."   
