@@ -1,33 +1,35 @@
 There are two different WiFi Link options:
 
    1. The one sold by ESCape32 - which is a custom part.    
-   1. One we've made based on a ESP32 S2, with an accompanying adapter board.    
+   1. One we've made based on an off-the-shelf ESP32 S2, with an accompanying custom adapter board.    
 
-If you've bought either one of these then it'll already be flashed.
+If you've bought either one of these then it'll already be flashed and it will work out-of-the-box.
 
 If you intend to make one yourself or think you need to update the firmware on it then this page describes how to flash the latter part with the ESCape32 released binary. Flashing the one sold by ESCape32 should be similar ...
 
 ## Flashing an ESP32 S2 WiFi Link
 
-Follow the link in the [ESCape32 Wiki](https://github.com/neoxic/ESCape32/wiki/WiFiLink) and install the tooling. Connect the board to a computer using a USB-C cable. Make sure you can see the device in the computer's USB device list. (I had issues getting it to appear in Linux and resorted to using a Mac.) We have also flashed the device using Windows.
+Follow the link in the [ESCape32 Wiki](https://github.com/neoxic/ESCape32/wiki/WiFiLink) and install the software tooling. Connect the board to a computer using a USB-C cable. Make sure you can see the device in the computer's USB device list. (I had issues getting it to appear in Linux and resorted to using a Mac.) We have also flashed the device using Windows.
 
 Download the [binary](https://github.com/neoxic/ESCape32-WiFi-Link/releases/tag/1.2) from git. 
 
 Before you flash the device connect the device to your computer using a suitable USB-C cable. Then, reset the device by following this process:  
 
   1. Hold the board between thumb and index finger in left hand.  
-  1. Plug the USB-C cable at right.  
+  1. Plug the USB-C cable in at the right.  
   1. With your index finger hold the "0" button in.  
-  1. With thumb, press RST button and release it.  
+  1. With your thumb, press RST button and release it.  
   1. Release the "0" button.  
+
+It should now appear in the computer's USB device list.
 
 ## MacOS
 
-On a Mac, use the esptool python program to flash it. Detect the correct USB port by listing the devices before and after plugging it in, using this command from a terminal window:
+On a Mac, use the esptool python program to flash it. Detect the correct USB port by listing the devices after plugging it in and resetting it using the process above. From a terminal window, enter this command to see the USB device list:
 
   ls -alt /dev/cu*
   
-Plug it in and reset it using the process above. Then from a terminal window run something like this (substitute your device).
+From a terminal window run something like this (substitute your device identifier e.g. usbmodem010).
  
     esptool.py -p /dev/cu.usbmodem01 write_flash 0x00000 ESCape32-WiFi-Link-1.2-ESP32-S2.bin
 
