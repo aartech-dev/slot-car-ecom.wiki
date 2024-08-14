@@ -10,9 +10,9 @@ There are a couple of different parts to the Remora1. They are:
 
 1. The Remora1 eCom.
 1. The [WiFi Link](https://github.com/adrianblakey/slot-car-ecom/wiki/The-WiFi-Link), with its adapter and cable. (optional)
+1. A 3D printed case for the WiFi link. (optional)
 1. A small crocodile clip. (optional)
 1. A 3D printed board carrier. (optional)
-1. A 3D printed case for the WiFi link. (optional)
 
 ## Powering On the Remora1
 
