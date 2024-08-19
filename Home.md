@@ -8,4 +8,7 @@ If you want to know [the details ...](https://github.com/adrianblakey/slot-car-e
 
 The best place to get information is [Discord](https://discord.gg/7V5UPWzVCH).
 
-If you want to purchase one, try [our site](https://aart.dev).
+If you want to purchase one, you now have 2 options:
+
+1. [MidAmerica](https://slotcarstore.net/pages/Remora-ESC-Board-For-Brushless-Motors-Up-To-22000KV-(Drag-Strip-Safe)-W139868.html)
+1. [Our site](https://aart.dev).
