@@ -4,7 +4,7 @@ The WiFi Link connects to the Remora using a very small cable. The cable provide
 
 There are a couple of different sources for the WiFi Link, namely:
 
-1. Buy one from us.  
+1. Buy one from us at [https://aart.dev](https://aart.dev) 
 2. Make one yourself, by buying a ESP32 S2 mini, flashing it, and optionally, either buying or [making](https://github.com/adrianblakey/slot-car-ecom/tree/main/KiCad_ESP32Mini_interface) the [adapter shield](https://github.com/adrianblakey/slot-car-ecom/wiki/The-ESP32-S2-WiFi-Link-Adapter-(Shield)).  
 3. Buy an [ESCape32 WiFi Dongle](https://github.com/adrianblakey/slot-car-ecom/wiki/The-ESCape32-WiFi-Link-Dongle) and obtain and solder on a [connector cable](https://github.com/adrianblakey/slot-car-ecom/wiki/The-Connector-Cable) to attach it to the Remora1.  
 
