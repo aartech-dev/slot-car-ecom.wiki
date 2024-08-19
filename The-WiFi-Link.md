@@ -2,7 +2,7 @@ This is a device that attaches to a Remora1 in order to allow you to change and 
 
 The WiFi Link connects to the Remora using a very small cable. The cable provides power and signal to the WiFi Link from the Remora.
 
-There are a couple of different sources for this, (all of them called a WiFi Link), namely:
+There are a couple of different sources for the WiFi Link, namely:
 
 1. Buy one from us.  
 2. Make one yourself, by buying a ESP32 S2 mini, flashing it, and optionally, either buying or [making](https://github.com/adrianblakey/slot-car-ecom/tree/main/KiCad_ESP32Mini_interface) the [adapter shield](https://github.com/adrianblakey/slot-car-ecom/wiki/The-ESP32-S2-WiFi-Link-Adapter-(Shield)).  
