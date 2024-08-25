@@ -16,7 +16,7 @@ In detail:
 
 You'll need a smart phone or computer with WiFi capability (client device). Open a browser window and navigate to the [github repo that contains the latest binary](https://github.com/neoxic/ESCape32/releases/tag/rel11).
 
-Download the binary file that you want to install. The one you choose depends on the ANALOG_MIN/MAX values. If you do not want to invoke drag brakes [choose this one (1.2V - 8V)](https://github.com/adrianblakey/slot-car-ecom/blob/main/bin/REMORA_216_1442-rev11.bin) Note: a higher value of the first number in the name of the file corresponds to a higher minimum voltage (divide the number by 180 to get the voltage). This is the voltage below which drag brakes can be employed, and it needs to be slightly above 1.2V - the minimum voltage to energize the board.
+Download the binary file that you want to install - look for the one named like AART-*.bin
 
 Note: it's very rare that you ever need to update the boot loader.
 
@@ -48,7 +48,11 @@ Click on "Update"
 
 The process should complete successfully in a few seconds and the name of the updated binary shall now appear at the bottom of the screen.
 
-The Remora will reboot, but you might also want to remove and reinstate power to the eCom. The motor should turn and all the parameter values are reset to the defaults - so you might want to set them again. Go through the connection process again and navigate to the firmware tab in the WiFi Link browser page again to ensure that the name of the firmware update now appears.
+The Remora will reboot, but you might also want to remove and reinstate power to the eCom.
+
+The motor should turn and all the parameter values are reset to the defaults - so you might want to set them again. Go through the connection process again and navigate to the firmware tab in the WiFi Link browser page again to ensure that the name of the firmware update now appears.
+
+Go to the first tab and check the default values in the settings to make sure they are to your liking. Change whatever you disagree with.
 
 Remove power.
 
