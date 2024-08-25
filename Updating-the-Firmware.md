@@ -3,7 +3,7 @@ In order to update the firmware - do the following:
 The overall process is as follows:
 
 * Make sure your computer or smartphone device is connected to the Internet.
-* Use it to download the binary file from [github](https://github.com/neoxic/ESCape32/releases/tag/rel11). You'll need (AART1-*](https://github.com/neoxic/ESCape32/releases/download/rel11/AART1-rev11.bin)
+* Use it to download the binary file from [github](https://github.com/neoxic/ESCape32/releases/tag/rel11). You'll need  the one named: [AART1-*](https://github.com/neoxic/ESCape32/releases/download/rel11/AART1-rev11.bin)
 * Connect the WiFi link to the eCom.
 * Apply a small voltage to the eCom (say <5V).
 * Point your device to the eCom WiFi link.
