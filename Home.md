@@ -1,10 +1,12 @@
 # The Remora1 eCom
 
-News:
+**News Update:**
 
 We are no longer distributing the firmware. You can get the lastest firmware from https://github.com/neoxic/ESCape32/releases/tag/rel11
-The the driver : https://github.com/neoxic/ESCape32/releases/download/rel11/AART1-rev11.bin
-The bootloader : https://github.com/neoxic/ESCape32/releases/download/rel11/BOOT3_PA2_AF-rev2.bin
+
+The the driver: https://github.com/neoxic/ESCape32/releases/download/rel11/AART1-rev11.bin     
+The bootloader: https://github.com/neoxic/ESCape32/releases/download/rel11/BOOT3_PA2_AF-rev2.bin
+
 
 This is where you can find out everything about the Remora1 slot car brushless motor, eCom.
 
