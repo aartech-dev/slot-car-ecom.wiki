@@ -1,11 +1,21 @@
 # The Remora1 eCom
 
-**News Update:**
+## News
+
+### Binary Distribution
 
 We are no longer distributing the firmware. You can get the lastest firmware from https://github.com/neoxic/ESCape32/releases/tag/rel11
 
 The bootloader: https://github.com/neoxic/ESCape32/releases/download/rel11/BOOT3_PA2_AF-rev2.bin  
 The driver: https://github.com/neoxic/ESCape32/releases/download/rel11/AART1-rev11.bin     
+
+### About the MidAmerica board
+
+The board is very similar to the one we produced. It has the same parts as the Remora1 and is fabricated from the same design files that are distributed here. It only differs in perhaps 3 ways, namely:
+
+1. The pads are gold :-).  
+1. The board is slightly thicker. (ours is 1mm and actually could be made .8mm).  
+1. It's red not green and has the MidAmerica logo on it not the AART/Remora1.  
 
 ## Information
 
