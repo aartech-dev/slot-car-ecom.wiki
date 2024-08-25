@@ -7,6 +7,7 @@ We are no longer distributing the firmware. You can get the lastest firmware fro
 The the driver: https://github.com/neoxic/ESCape32/releases/download/rel11/AART1-rev11.bin     
 The bootloader: https://github.com/neoxic/ESCape32/releases/download/rel11/BOOT3_PA2_AF-rev2.bin
 
+## Information
 
 This is where you can find out everything about the Remora1 slot car brushless motor, eCom.
 
