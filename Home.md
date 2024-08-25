@@ -11,7 +11,7 @@ The driver: https://github.com/neoxic/ESCape32/releases/download/rel11/AART1-rev
 
 ### About the MidAmerica board
 
-The board is very similar to the one we produced. It has the same parts as the Remora1 and is fabricated from the same design files that are distributed here. It only differs in perhaps 3 ways, namely:
+The board is very similar to the one we produced. It runs the same firmware that can be updated using the WiFi link. It has the same parts as the Remora1 and is fabricated from the same design files that are distributed here. It only differs in perhaps 3 ways, namely:
 
 1. The pads are gold :-).  
 1. The board is slightly thicker. (ours is 1mm and actually could be made .8mm).  
