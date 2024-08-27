@@ -8,7 +8,7 @@ To flash a board you need:
    - A USB serial interface or "dongle" (different from the WiFi dongle) - we use the [PWLINK2.](https://www.powerwriter.com/index/index/products.html?p=5&c=description). Do a search to find them on AliExpress or you can [pick one up from EBay](https://www.ebay.com/sch/i.html?_from=R40&_trksid=p2332490.m570.l1313&_nkw=pwlink2&_sacat=0) for less than $12. 
    - Pogo pin connectors to connect the dongle to the board, and some connector leads with crocodile clips on the ends.
    - Computer software to flash the board using the dongle - for Windows we use [Power Writer](https://www.powerwriter.com/index/index/products.html?p=5&c=description) or [the OpenOCD fork for Artery MCU's](https://github.com/ArteryTek/openocd)
-   - Locally saved copies of the bootloader and Remora firmware bin files that are in the [github repo](https://github.com/adrianblakey/slot-car-ecom/tree/main/bin).
+   - Locally saved copies of the bootloader and Remora firmware bin files that are obtained from the [ESCape32 release repo](https://github.com/neoxic/ESCape32/releases/tag/rel11) https://github.com/neoxic/ESCape32/releases/download/rel11/BOOT3_PA2_AF-rev2.bin https://github.com/neoxic/ESCape32/releases/download/rel11/AART1-rev11.bin 
    - A locally saved copy of the [PowerWriter pkg file that's in git](https://github.com/adrianblakey/slot-car-ecom/blob/main/powerwriter/at32f421x8.pkg).
    - A bench power supply capable of delivering ~4VDC and about 2amps.
 
