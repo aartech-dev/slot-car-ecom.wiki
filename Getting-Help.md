@@ -6,4 +6,4 @@ I am very slow answering email - be patient.
 
 FaceBook - [do not make me angry :-)](https://www.amazon.co.uk/Age-Surveillance-Capitalism-Future-Frontier/dp/B07MJH8N3R?ref_=ast_author_mpb)
 
-Post an issue on git.
+Post an issue on [git.](https://github.com/adrianblakey/slot-car-ecom/issues)
