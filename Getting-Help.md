@@ -25,4 +25,4 @@ Then tell us:
 
 If you are sophisticated and have the equipment it's very helpful to have oscilloscope traces from the motor phases.
 
-Please try to describe the issue as clearly as possible. The usual issues seem to be "desync's" or "cogging" - this is either when the motor will not start and seems to stutter, or stops and desyncs when it's either accelerating or slowing. The other complaints are often related to braking.
+Please try to describe the issue as clearly as possible. If you have a video - that's useful. The usual issues seem to be "desync's" or "cogging" - this is either when the motor will not start and seems to stutter, or stops and desyncs when it's either accelerating or slowing. The other complaints are often related to braking.
