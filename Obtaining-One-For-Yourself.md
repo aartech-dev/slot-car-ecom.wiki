@@ -10,9 +10,11 @@ We've tried to keep the prices reasonable. However we don't get large volume dis
 
 You can make one yourself. Everything is here to do that. It is not hard to do and you'll have some fun doing it and learn some new skills. If you want to make a lot and sell them - please do ... The basic steps to do so are: create an account on [JLCPCB](https://jlcpcb.com/), upload some files from the KiCad production directory, possibly order missing parts from them to make it, wait a while, download the boot loader and firmware, flash the part, test it, put it in a chassis.
 
+We've also had some experience of using [OurPCB](https://www.ourpcb.com/) who might be a better option for you.
+
 If you want help doing this and the WiKi doesn't explain it all, please feel free to get in touch with us.
 
-We hope that some of the vendors want to get involved and see an opportunity to make and sell these at a profit. As you'll see there is some effort and cost involved for them to do that. Hopefully by being able to commit to larger volumes they'll be able to offer them at lower cost. If you want to sell them commercially we'd like to collect a small royalty payment from you.
+We hope that some of the vendors want to get involved and see an opportunity to make and sell these at a profit. As you'll see there is some effort and cost involved for them to do that. By being able to commit to larger volumes they'll be able to offer them at lower cost. If you want to sell them commercially we'd like to collect a small royalty payment from you.
 
 Besides the eCom there's an opportunity to create a third party marketplace around it for: an eCom tester, a flashing jig, motor tester etc. We want to encourage and see more of this. If you have ideas, please get in touch.
 
