@@ -19,7 +19,7 @@ The board is very similar to the one we produced. It runs the same firmware that
 
 # Support
 
-If you are having issue with the board or firmware - WE WANT TO KNOW ABOUT IT.
+If you are having issue with the board or firmware - ***WE WANT TO KNOW ABOUT IT.***
 
 ## Reporting
 
