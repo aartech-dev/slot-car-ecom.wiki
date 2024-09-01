@@ -9,6 +9,8 @@ We are no longer distributing the firmware. You can get the lastest firmware fro
 The bootloader: https://github.com/neoxic/ESCape32/releases/download/rel11/BOOT3_PA2_AF-rev2.bin  
 The driver: https://github.com/neoxic/ESCape32/releases/download/rel11/AART1-rev11.bin     
 
+Use the WiFi Link to update these on the board.
+
 ### About the MidAmerica board
 
 The board is very similar to the one we produced. It runs the same firmware that can be updated using the WiFi link. It has the same parts as the Remora1 and is fabricated from the same design files that are distributed here. It only differs in perhaps 3 ways, namely:
