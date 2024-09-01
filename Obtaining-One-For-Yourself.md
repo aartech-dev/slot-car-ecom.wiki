@@ -2,7 +2,7 @@ If you want one of these - you have a few choices, namely:
 
   1. [Buy one from us.](https://aart.dev)
   2. Make some yourself - that's what this Wiki can help you with.
-  3. Buy one from your favorite slot car parts vendor: [MidAmerica](https://slotcarstore.net/pages/Remora-ESC-Board-For-Brushless-Motors-Up-To-22000KV-(Drag-Strip-Safe)-W139868.html) or maybe sometime soon ... [Betta](http://www.bettaandclassic.com/) or [K-Slot Car](http://www.kslotcar.uwclub.net/) or [AB Slotsport](https://abslotsport.biz/) in the UK, or do-slot in the EU, or RedFox.
+  3. Buy one from your favorite slot car parts vendor: [MidAmerica](https://slotcarstore.net/pages/Remora-ESC-Board-For-Brushless-Motors-Up-To-22000KV-(Drag-Strip-Safe)-W139868.html) or maybe sometime soon ... [Betta](http://www.bettaandclassic.com/) or [K-Slot Car](http://www.kslotcar.uwclub.net/) or [AB Slotsport](https://abslotsport.biz/) in the UK, or [do-slot in the EU](https://doslot.de/Shop/product_info.php?info=p6252_remora-esc-e-com-chip--ohne-zubehoer-.html), or RedFox.
 
 We do not keep a huge inventory of parts, and after some recent successes demand for them has been high. If we don't have them to sell we'll tell you when we have some more.
 
