@@ -2,6 +2,8 @@
 
 [Getting Started ](https://github.com/adrianblakey/slot-car-ecom/wiki/Getting-Started)
 
+[Getting Help](https://github.com/adrianblakey/slot-car-ecom/wiki/Getting-Help)
+
 [Support](https://github.com/adrianblakey/slot-car-ecom/wiki/Support)
 
 [Obtaining One for Yourself](https://github.com/adrianblakey/slot-car-ecom/wiki/Obtaining-One-For-Yourself)
@@ -11,8 +13,6 @@
 [Slot Car Racing](https://github.com/adrianblakey/slot-car-ecom/wiki/Slot-Car-Racing)
 
 [Naming](https://github.com/adrianblakey/slot-car-ecom/wiki/Naming)
-
-[Getting Help](https://github.com/adrianblakey/slot-car-ecom/wiki/Getting-Help)
 
 [Github Repo Organization](https://github.com/adrianblakey/slot-car-ecom/wiki/Github-Repo-Organization)
 
