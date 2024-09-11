@@ -2,6 +2,16 @@
 
 ## News
 
+### Remora 1.2
+
+We just checked in an update to the KiCad files in the AART11. This replaces FETs Q4 and Q5-Q10 which were respectively an AlphaOmega AON7418 for reverse polarity protection, and the AllPower AP90N03Q for the phase FETs, with a Jiangsu JMSL0302AU. 
+
+These have a superior operating characteristics to the previously used parts while having a similar footprint at a reasonable price.
+
+We have successfully tested a Remora 1.1 with the Toshiba TPN1R603PL, which has different pads and required a subtle change to the board. This part also carries a premium price which is hard to justify. The JMSL0302AU has very similar specs to the Toshiba at a much more reasonable price.
+
+An order was placed with JLCPCB for several boards that will be delivered in a couple of weeks to test the change.
+
 ### Binary Distribution
 
 We are no longer distributing the firmware. You can get the lastest firmware from https://github.com/neoxic/ESCape32/releases/tag/rel11
