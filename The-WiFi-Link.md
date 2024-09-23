@@ -85,7 +85,9 @@ If the browser display does not refresh, try forcibly refreshing the browser.
 
 If the device and the Remora seem like they are "pulsing" or continually rebooting ***make sure you do not have more than one web page open to the WiFi link's URL, namely [http://escape32.local](http://escape32.local)***. If you have the link open in more than one tab or browser it'll cause it to repetitively reboot.
 
-If things behave badly - suspect the socket on either the adapter or eCom have bad connections to the board. If a power connection fails - there's no blue led on the board; if a signal connection fails - there'll be no browser output. They are fragile, and it's possible that they were not properly soldered to the boards in the manufacturing process, or the cable has broken or the cable connector has failed. Ask us for a replacement ...
+Again - if things behave badly - suspect the socket on either the adapter or eCom have bad connections to the board. If a power connection fails - there's no blue led on the board; if a signal connection fails - there'll be no browser output. They are fragile, and it's possible that they were not properly soldered to the boards in the manufacturing process, or the cable has broken or the cable connector has failed. Ask us for a replacement ...
+
+We've also had reports that updating firmware from a browser has issues. One thing that can happen is the browser will not open the bin files from a folder on the device. If this occurs try updating your browser, or using a different browser on the device - Safari works on my iPhone, and Chrome is fine on a Mac and Linux machine.
 
 ## Removing the Connector
 
