@@ -71,7 +71,13 @@ If the WiFi link is connected properly, the blue led on the device will flash, a
 
 ## Troubleshooting
 
-If the SSID does not appear in your available WiFi access points on you device, then remove the power from the eCom and check the JST cables are properly inserted. They are very small and sometimes it takes a couple of attempts to make sure they are properly located in the socket and make sure the blue led on the WiFi Link is illuminated.
+Be patient :-) your first attempt might be frustrating.
+
+If the SSID does not appear in your available WiFi access points on you device, then remove the power from the eCom (or slot car) and check the JST cables are properly inserted. They are very small and sometimes it takes a couple of attempts to make sure they are properly located in the socket. When you apply power make sure the blue led on the WiFi Link flashes.
+
+It's also possible that the cable has broken, or the little socket on the WiFi Link adapter or on the eCom itself have broken off their solder pads - they are all very delicate and it's easy to break. If you need another cable try the links here: https://github.com/adrianblakey/slot-car-ecom/wiki/The-Connector-Cable If you need a new adapter or eCom try: https://www.aart.dev/
+
+Make sure you are supplying enough power to the eCom and in turn the WiFi link. The WiFi link's radio needs at least an amp - check your power supply is capable of supplying this current and not restricted. If you have the eCom, motor and WiFi link attached - make sure you have say 3A or more available. Also it's import to provide about 5V, again to power the eCom (and motor if it's attached). The WiFi link needs more than 3.3V, but can tolerate a lot more, the adapter circuit will protect the board from higher voltages.
 
 If the browser page displays and advises you to reboot - ignore it, just give it a bit more time to initialize and refresh the page.
 
