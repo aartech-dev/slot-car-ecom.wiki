@@ -1,4 +1,4 @@
-This is a device that attaches to a Remora1 in order to allow you to change and save a Remora's configuration by using a device that can connect to WiFi - such as your phone, a tablet or a computer. You'll only need one of these for all your Remoras.
+This is a device that attaches to a Remora1 in order to allow you to change and save a Remora's configuration (parameters and software) by using a device that can connect to WiFi - such as your phone, a tablet or a computer. You'll only need one of these for all your Remoras.
 
 The WiFi Link connects to the Remora using a very small cable. The cable provides power and signal to the WiFi Link from the Remora.
 
