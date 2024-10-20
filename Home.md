@@ -4,7 +4,7 @@
 
 ### The Worlds in Italy
 
-We'd very much like to know who was using the Remora at the Worlds in Italy. If you'd like to share something, please [send us some email](mailto:sales@aart.dev?subject=[ISRA results]) and tell us about it. If it's on FaceBook don't assume we've seen it :-)
+We'd very much like to know who was using the Remora at the Worlds in Italy. If you'd like to share something, please [send us some email](mailto:sales@aart.dev?subject=[ISRA%20results]) and tell us about it. If it's on FaceBook don't assume we've seen it :-)
 
 We'd like to hear about not only successes but also failures. Please tell us what worked and what didn't - it's all useful information that'll go into the design of the Remora2 (yes there will be one).
 
