@@ -12,7 +12,7 @@ For example: we are well aware of the apparent preference for single sided board
 
 ### Braking with Power Off
 
-There are two types of brakes:
+There are [two types of brakes](https://github.com/adrianblakey/slot-car-ecom/wiki/Braking):
 
 1. Controller braking.
 1. Motor braking.
