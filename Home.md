@@ -14,12 +14,12 @@ An order was placed with JLCPCB for several boards that will be delivered in a c
 
 ### Fet Comparison
 
-| Part Number | Manufacturer | JLCPCB part number | Oct 2023 | March 2024 | Aug 2024 | Rdson max (mΩ) at VGS=10V | Rdson max (mΩ) at VGS=4.5V | Qg (10V)(nC) typ | notes
+| Part Number | Manufacturer | JLCPCB part number | Oct 2024 | Rdson max (mΩ) at VGS=10V | Rdson max (mΩ) at VGS=4.5V | Qg (10V)(nC) typ | notes
 | ----------- | ------------ | ------------------ | -------- | ---------- | -------- | ------------------------- | -------------------------- | ---------------- | ---------------------------------------------------------------------- |
-| AP90N03Q | Allpower | C2828593 | 0.1439 | 0.1823 | 0.1823 | 4.2 | 7 | 42 | original output mosfets |
-| TPN1R603PL | Toshiba | C141548 | 0.315 | 0.369 | 0.7605 | 1.6 | 2.5 | 41 | Remora 1.1 output & reverse polarity |
-| JMSL0302AU | Jiangsu | C2890409 | ? | ? | 0.3615 | 1.5 | 2.9 | 39 | Remora 1.2 alternative to Toshiba |
-| AON7418 | AlphaOmega | C74384 | 0.3801 | ? | 0.5655 | 1.7 | 2.8 | 65 | original reverse polarity mosfet |
+| AP90N03Q | Allpower | C2828593 | 0.1849 | 4.2 | 7 | 42 | Original output mosfets |
+| TPN1R603PL | Toshiba | C141548 | 0.7715  |  1.6 | 2.5 | 41 | Remora 1.1 output & reverse polarity |
+| JMSL0302AU | Jiangsu | C2890409 | 0.2829 | 1.5 | 2.9 | 39 | Remora 1.2 alternative to Toshiba |
+| AON7418 | AlphaOmega | C74384 | 0.5889 | 1.7 | 2.8 | 65 | Original reverse polarity mosfet |
 
 
 ### Binary Distribution
