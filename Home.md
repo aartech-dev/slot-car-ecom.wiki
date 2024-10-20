@@ -22,7 +22,7 @@ An order was placed with JLCPCB for several boards that was delivered and tested
 | JMSL0302AU | Jiangsu | C2890409 | 0.2829 | 1.5 | 2.9 | 39 | Remora 1.2 alternative to Toshiba |
 
 
-We base our parts selection on price/performance. You can see from the above that the original output mosfets were very inexpensive - offering excellent cost/performance. We did an interim switch to the Toshiba parts for the unreleased Remora 1.1 - but you can see it's a 500% cost increase. We have settled on the Jiangsu fets as an optimal cost performance solution and replaced the output fets and the reverse protection fet (7) with this in the design. 
+We base our parts selection on cost/performance. You can see from the above that the original output mosfets were inexpensive - offering excellent cost/performance. We did an interim switch to the Toshiba parts for the unreleased Remora 1.1 - but you can see it's a 500% cost increase. We have settled on the Jiangsu fets as an optimal cost/performance solution and replaced the output fets and the reverse protection fet (7) with this in the design. 
 
 ### Binary Distribution
 
@@ -33,13 +33,16 @@ The driver: https://github.com/neoxic/ESCape32/releases/download/rel11/AART1-rev
 
 Use the WiFi Link to update these on the board.
 
+Note: I made an exception, there are a couple of binaries in our bin directory. They are all recent builds form the ESCape32 source. The -PWM build only differs from the released binaries by omitting the FULL_DUTY parameter for a test.
+
 ### About the MidAmerica board
 
-The board is very similar to the one we produced. It runs the same firmware that can be updated using the WiFi link. It has the same parts as the Remora1 and is fabricated from the same design files that are distributed here. It only differs in perhaps 3 ways, namely:
+The board is very similar to the Remora1 we produced. It runs the same firmware that can be updated using the WiFi link. It has the same parts as the Remora1 and is fabricated from the same design files that are distributed here. It only differs in perhaps 3 ways, namely:
 
 1. The pads are gold :-).  
 1. The board is slightly thicker. (ours is 1mm and actually could be made .8mm).  
-1. It's red not green and has the MidAmerica logo on it not the AART/Remora1.  
+1. It's red not green and has the MidAmerica logo on it not the AART/Remora1. 
+1. The firmware is slightly out-of-date - but not enough to cause you any issues. You'll need a WiFi link to update it.
 
 # Information
 
@@ -53,7 +56,9 @@ The best place to get information is [Discord](https://discord.gg/7V5UPWzVCH).
 
 If you want to purchase one, you now have several options:
 
+1. [Won-O-Won](https://www.won-o-won.co.uk/)
 1. [MidAmerica](https://slotcarstore.net/pages/Remora-ESC-Board-For-Brushless-Motors-Up-To-22000KV-(Drag-Strip-Safe)-W139868.html)
 1. [ABSlotSport](https://abslotsport.biz/page15.html)
 1. [Do-slot](https://doslot.de/Shop/product_info.php?info=p6252_remora-esc-e-com-chip--ohne-zubehoer-.html)
+1. RedFox :-)
 1. [Our site](https://aart.dev).
