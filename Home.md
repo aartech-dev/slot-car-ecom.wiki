@@ -2,6 +2,25 @@
 
 ## News
 
+### The Worlds in Italy
+
+We'd very much like to know who was using the Remora at the Worlds in Italy. If you'd like to share something, please [send us some email](mailto:sales@aart.dev?subject=[ISRA results]) and tell us about it. If it's on FaceBook don't assume we've seen it :-)
+
+We'd like to hear about not only successes but also failures. Please tell us what worked and what didn't - it's all useful information that'll go into the design of the Remora2 (yes there will be one).
+
+For example: we are well aware of the apparent preference for single sided boards and deletion of the reverse protection circuit from some of them. We strongly ***disapprove of the removal of this circuit*** and said so back in April 2024 in a letter to the BSCRA detailing the reasons why - ask us if you want a copy.
+
+### Braking with Power Off
+
+There are two types of brakes:
+
+1. Controller braking.
+1. Motor braking.
+
+Motor braking has to have the mcu energized so the mcu can turn on the coils to short them. Controller braking works by the controller shorting the power circuit making the motor a generator. Brushless motors are very efficient and do not generate a lot of drag.
+
+Working with the idea that if we could keep some power on to the mcu after track power goes away, we could still have brakes. Therefore we've been prototyping putting capacitors of different values in the power circuit of a Remora. Unfortunately, the people who've tried it don't like the drivability - although the jury is still out. The other downside is there is a very short period of time needed when power comes on to charge the capacitor (nothing is free). In a very competitive race this might not be worth the later gain, especially if when a car flys off the track as they did many times at the Worlds, a track call is made, negating any real advantage.
+
 ### Remora 1.2
 
 We just checked in an update to the KiCad files in the AART11. This replaces FETs Q4 and Q5-Q10 which were respectively an AlphaOmega AON7418 for reverse polarity protection, and the AllPower AP90N03Q for the phase FETs, with a Jiangsu JMSL0302AU. 
