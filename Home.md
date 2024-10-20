@@ -2,7 +2,7 @@
 
 ## News
 
-### The Worlds in Italy
+### The ISRA Worlds in Italy
 
 We'd very much like to know who was using the Remora at the Worlds in Italy. If you'd like to share something, please [send us some email](mailto:sales@aart.dev?subject=[ISRA%20results]) and tell us about it. If it's on FaceBook don't assume we've seen it :-)
 
