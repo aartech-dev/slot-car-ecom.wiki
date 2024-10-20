@@ -10,7 +10,7 @@ These have a superior operating characteristics to the previously used parts whi
 
 We have successfully tested a Remora 1.1 with the Toshiba TPN1R603PL, which has different pads and required a subtle change to the board. This part also carries a premium price which is hard to justify. The JMSL0302AU has very similar specs to the Toshiba at a much more reasonable price.
 
-An order was placed with JLCPCB for several boards that will be delivered in a couple of weeks to test the change.
+An order was placed with JLCPCB for several boards that was delivered and tested, we also made these as .8mm boards.
 
 ### Fet Comparison
 
