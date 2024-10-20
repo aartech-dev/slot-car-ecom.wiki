@@ -14,13 +14,15 @@ An order was placed with JLCPCB for several boards that will be delivered in a c
 
 ### Fet Comparison
 
-| Part Number | Manufacturer | JLCPCB part number | Oct 2024 | Rdson max (mΩ) at VGS=10V | Rdson max (mΩ) at VGS=4.5V | Qg (10V)(nC) typ | notes
-| ----------- | ------------ | ------------------ | -------- | ------------------------- | -------------------------- | ---------------- | -------------------------------------- | 
+| Part Number | Manufacturer | JLCPCB part number | $ Oct 2024 | Rdson max (mΩ) at VGS=10V | Rdson max (mΩ) at VGS=4.5V | Qg (10V)(nC) typ | notes
+| ----------- | ------------ | ------------------ | ---------- | ------------------------- | -------------------------- | ---------------- | -------------------------------------- | 
 | AP90N03Q | Allpower | C2828593 | 0.1849 | 4.2 | 7 | 42 | Original output mosfets |
+| AON7418 | AlphaOmega | C74384 | 0.5889 | 1.7 | 2.8 | 65 | Original reverse polarity mosfet |
 | TPN1R603PL | Toshiba | C141548 | 0.7715  |  1.6 | 2.5 | 41 | Remora 1.1 output & reverse polarity |
 | JMSL0302AU | Jiangsu | C2890409 | 0.2829 | 1.5 | 2.9 | 39 | Remora 1.2 alternative to Toshiba |
-| AON7418 | AlphaOmega | C74384 | 0.5889 | 1.7 | 2.8 | 65 | Original reverse polarity mosfet |
 
+
+We base our parts selection on price/performance. You can see from the above that the original output mosfets were very inexpensive - offering excellent cost/performance. We did an interim switch to the Toshiba parts for the unreleased Remora 1.1 - but you can see it's a 500% cost increase. We have settled on the Jiangsu fets as an optimal cost performance solution and replaced the output fets and the reverse protection fet (7) with this in the design. 
 
 ### Binary Distribution
 
