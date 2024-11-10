@@ -26,7 +26,7 @@ Whilst we might be willing to accept any potential damage to our own car being i
 
 During a recent race we saw a car flip into another lane backwards 3 times.
 
-# A Scrutineering proposal
+# A Scrutineering Proposal
 
 A car flipping into another lane backwards means that the reverse polarity protection circuit has to rapidly switch between normal operation to reverse blocking, this is highly likely to be its most difficult mode of operation.
 
