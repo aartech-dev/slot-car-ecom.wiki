@@ -1,4 +1,4 @@
-#Key Points
+# Key Points
 
 1. The mosfet output stage of an eCom presents a near short circuit across the lane if a car is inadvertently placed or ends up backwards on a live lane, even if the eCom does not fail.
 1. There is a high chance that the eCom will fail and produce a more severe short circuit across the lane.
@@ -6,7 +6,7 @@
 1. If the car ends up backwards in another lane it's likely that another driver's controller fails.
 1. A simple error or accident could easily result in the failure of both an eCom and a controller.
 
-#Additional details
+# Additional details
 
 Mosfets inherently have an anti-parallel diode as part of their structure, so if reverse polarity is applied the diode conducts.
 In an eCom there are three high-side mosfets and three low-side mosfets so under reverse polarity conditions there are three parallel diode branches that will conduct current. This effectively looks like a near short circuit across the lane.
@@ -26,7 +26,7 @@ Whilst we might be willing to accept any potential damage to our own car being i
 
 During a recent race we saw a car flip into another lane backwards 3 times.
 
-#Scrutineering proposal
+# A Scrutineering proposal
 
 A car flipping into another lane backwards means that the reverse polarity protection circuit has to rapidly switch between normal operation to reverse blocking, this is highly likely to be its most difficult mode of operation.
 
