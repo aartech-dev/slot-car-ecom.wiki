@@ -61,7 +61,7 @@ Note: I made an exception, there are a couple of binaries in our bin directory. 
 The board is very similar to the Remora1 we produced. It runs the same firmware that can be updated using the WiFi link. It has the same parts as the Remora1 and is fabricated from the same design files that are distributed here. It only differs in perhaps 3 ways, namely:
 
 1. The pads are gold :-).  
-1. The board is slightly thicker. (ours is 1mm and actually could be made .8mm).  
+1. The board is slightly thicker. (our first Remora 1.0's were 1mm, we made the 1.2 with .8mm thick boards).  
 1. It's red not green and has the MidAmerica logo on it not the AART/Remora1. 
 1. The firmware is slightly out-of-date - but not enough to cause you any issues. You'll need a WiFi link to update it.
 
