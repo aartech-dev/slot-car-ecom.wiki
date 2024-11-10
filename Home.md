@@ -8,7 +8,7 @@ We'd very much like to know who was using the Remora at the Worlds in Italy. If 
 
 We'd like to hear about not only successes but also failures. Please tell us what worked and what didn't - it's all useful information that'll go into the design of the Remora2 (yes there will be one).
 
-For example: we are well aware of the apparent preference for single sided boards and deletion of the reverse protection circuit from some of them. We strongly ***disapprove of the removal of this circuit*** and said so back in April 2024 in a letter to the BSCRA detailing the reasons why - ask us if you want a copy.
+For example: we are well aware of the apparent preference for single sided boards and deletion of the [reverse protection circuit](https://github.com/adrianblakey/slot-car-ecom/wiki/Reverse-Protection) from some of them. We strongly ***disapprove of the removal of this circuit*** and said so back in April 2024 in a letter to the BSCRA detailing the reasons why - ask us if you want a copy.
 
 ### Braking with Power Off
 
