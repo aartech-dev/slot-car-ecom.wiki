@@ -22,6 +22,8 @@
 
 [Braking](https://github.com/adrianblakey/slot-car-ecom/wiki/Braking)
 
+[Reverse Protection](https://github.com/adrianblakey/slot-car-ecom/wiki/Reverse-Protection)
+
 [Soldering the pads](https://github.com/adrianblakey/slot-car-ecom/wiki/Soldering-The-Pads)
 
 [The WiFI Link](https://github.com/adrianblakey/slot-car-ecom/wiki/The-WiFi-Link)
