@@ -27,7 +27,7 @@ It should now appear in the computer's USB device list.
 
 On a Mac, use the esptool python program to flash it. Detect the correct USB port by listing the devices after plugging it in and resetting it using the process above. From a terminal window, enter this command to see the USB device list:
 
-  ls -alt /dev/cu*
+    ls -alt /dev/cu*
   
 From a terminal window run something like this (substitute your device identifier e.g. usbmodem010).
  
