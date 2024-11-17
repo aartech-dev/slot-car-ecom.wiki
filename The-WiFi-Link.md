@@ -23,7 +23,7 @@ There are a couple of different sources for the WiFi Link, namely:
 
 ## The Enclosure 
 
-We have developed a small 3D-printed enclosure for ours - but it's quite usable without one. If you'd like one, you can buy one from us at [https://aart.dev](https://aart.dev), or make some yourself. The STL files to print them are in [the git repo](https://github.com/adrianblakey/slot-car-ecom/tree/main/WiFi-Link-Encl) - [JLCPCB's 3D printing service can help](https://jlc3dp.com/).
+The latest WiFi links come in a 3D-printed enclosure, it's quite usable without one. If you'd like one, you can buy one from us at [https://aart.dev](https://aart.dev), or make some yourself. The STL files to print them are in [the git repo](https://github.com/adrianblakey/slot-car-ecom/tree/main/WiFi-Link-Encl) - [JLCPCB's 3D printing service can help](https://jlc3dp.com/).
 
 ## Connecting a WiFi dongle to the Remora
 
@@ -34,7 +34,7 @@ If you look very closely at the Remora you'll see a very small .6mm, 4 pin JST c
    - VIN (+ve power from the eCom): pin 3 (third from the left).  
    - GND (-ve ground from the eComp): pin 4 (far right).     
 
-Hint: Look at page 3 of the KiCad schematic - top right J1.
+Hint: For details - look at page 3 of the KiCad schematic - top right J1.
 
 The [connector cable](https://github.com/adrianblakey/slot-car-ecom/wiki/The-Connector-Cable) we supply is correctly wired to connect this socket on the Remora1 to the WiFi link and you'll notice one of the signal wires is deliberately crossed over.
 
