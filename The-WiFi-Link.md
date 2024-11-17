@@ -44,7 +44,7 @@ If you choose to use the [ESCape32 WiFi Link Dongle](https://github.com/adrianbl
 
 The WiFi link attaches to a Remora1 by a very fine four wire cable terminated by very small (.6mm) JST connectors. The connector socket on the Remora1 is a small black part located on the top left side of the Remora1. The other end of the cable plugs into a similar socket on a voltage regulator card on our WiFi link which is mounted on an "off-the-shelf" ESP32 S2 mini board.
 
-It's very easy to break the cable and its connector - we are working on a better solution. You can replace the cable by buying one from an electronics parts supplier, or ask us for one - it's a standard part. To make it easier to insert and remove the connector into the board, we have found hat a very small [crocodile clip](https://github.com/adrianblakey/slot-car-ecom/wiki/The-Crocodile-Clip) with one end bent over, makes the task simpler and less error prone.
+It's very easy to break [the cable](https://github.com/adrianblakey/slot-car-ecom/wiki/The-Connector-Cable) and its connector socket - we are working on a better solution. You can replace the cable by buying one from an electronics parts supplier, or ask us for one - it's a standard part. To make it easier to insert and remove the connector into the board, we have found hat a very small [crocodile clip](https://github.com/adrianblakey/slot-car-ecom/wiki/The-Crocodile-Clip) with one end bent over, makes the task simpler and less error prone.
 
 ## Connecting the Cable
 
@@ -70,7 +70,7 @@ Open the WiFi settings in the device and look for WiFi networks. You need to loo
 
 Connect to it. It does not require a password. A note: your WiFi link and everyone else's have the same identifier, we haven't tested several WiFi links located close together to see how they behave, the range of the ESP32 S2 WiFi radio is small and hence access will be very localized. However, we suggest you make changes away from others who might be doing the same :-)
 
-The WiFi link only allows one client to connect at a time, (first come first served) and it does reboot the Remora periodically, which causes it to lose power from the Remora and have to restart, which kills the WiFi connection. Most WiFi clients have a "auto join" option which will cause the client to immediately reconnect. However this can result in some strange and unexpected behavior that seems like a connected motor is pulsing.
+The WiFi link only allows one client to connect at a time, (first come first served) and it does reboot the Remora, which causes it to lose power from the Remora and have to restart, which kills the WiFi connection. Most WiFi clients have a "auto join" option which will cause the client to reconnect. This can result in some strange and unexpected behavior that seems like a connected motor is pulsing.
 
 Depending on you device's software you may or may not be immediately redirected to a browser page at the link: [http://escape32.local](http://escape32.local) It should look like these [screenshots](https://github.com/neoxic/ESCape32/wiki/WiFiLink#screenshots).
 
@@ -90,9 +90,9 @@ Make sure you've connected power to the Remora and the polarity is correct, and 
 
 If the SSID does not appear in your available WiFi access points on you device, then remove the power from the eCom (or slot car) and check the JST cables are properly inserted. They are very small and sometimes it takes a couple of attempts to make sure they are properly located in the socket. When you apply power make sure the blue led on the WiFi Link flashes.
 
-It's also possible that the cable has broken, or the little socket on the WiFi Link adapter or on the eCom itself have broken off their solder pads - they are all very delicate and it's easy to break. If you need another cable try the links here: https://github.com/adrianblakey/slot-car-ecom/wiki/The-Connector-Cable If you need a new adapter or eCom try: https://www.aart.dev/
+It's also possible that the cable has broken, or the little socket on the WiFi Link adapter or on the eCom itself have broken off their solder pads - they are all very delicate and easy to break. If you need another cable try the links here: https://github.com/adrianblakey/slot-car-ecom/wiki/The-Connector-Cable If you need a new adapter or eCom try: https://www.aart.dev/
 
-Make sure you are supplying enough power to the eCom and in turn the WiFi link. The WiFi link's radio needs at least an amp - check your power supply is capable of supplying this current and is not restricted. If you have the eCom, motor and WiFi link attached - make sure you have say 3A or more available. Also it's import to provide about 7V, again to power the eCom (and motor if it's attached). The WiFi link needs 3.3V, but can tolerate a lot more, the adapter circuit will protect the board from higher voltages.
+Make sure you are supplying enough power to the eCom and in turn the WiFi link. The WiFi link's radio needs at least an amp - check your power supply is capable of supplying this current and is not restricted. If you have the eCom, motor and WiFi link attached - make sure you have say 3A or more available. Also it's import to provide about 7V, again to power the eCom (and motor if it's attached). The WiFi link needs 3.3V, but can tolerate a lot more due to the adapter circuit which will protect the board from higher voltages.
 
 If the browser page displays and advises you to reboot - ignore it, just give it a bit more time to initialize and refresh the page.
 
