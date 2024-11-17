@@ -6,6 +6,10 @@
 
 We've started testing motors to gain some better insight into how to best control them. This has involved making some testing equipment including: a power supply, a synthetic load, a current sensor, and a speed sensor. We've noticed a couple of effects and that has changed the suggested settings which have been updated. We hope to publish more information as this work progresses.
 
+### Firmware Update
+
+ESCape32 Rev 12 has been released. It would be sensible to apply it.
+
 ### Mea Culpa
 
 I'd like to humbly apologize for making a huge mistake. The checked-in KiCad files for the Remora1.2 had an error in them that in effect did not change the fets from the original ones to the newer ones. A error was correct several days ago with an update. The files had the manufacturers part number updated but not the JLCPCB part number.
