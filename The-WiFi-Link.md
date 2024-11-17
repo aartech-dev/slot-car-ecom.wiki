@@ -8,6 +8,19 @@ There are a couple of different sources for the WiFi Link, namely:
 2. Make one yourself, by buying a ESP32 S2 mini, flashing it, and optionally, either buying or [making](https://github.com/adrianblakey/slot-car-ecom/tree/main/KiCad_ESP32Mini_interface) the [adapter shield](https://github.com/adrianblakey/slot-car-ecom/wiki/The-ESP32-S2-WiFi-Link-Adapter-(Shield)).  
 3. Buy an [ESCape32 WiFi Dongle](https://github.com/adrianblakey/slot-car-ecom/wiki/The-ESCape32-WiFi-Link-Dongle) and obtain and solder on a [connector cable](https://github.com/adrianblakey/slot-car-ecom/wiki/The-Connector-Cable) to attach it to the Remora1.  
 
+## Quick Start
+
+1. You'll need some sort of intelligent device that has 2.4GHz WiFi - such as a phone, tablet of computer. Turn it on and keep it close.
+1. Attach the WiFi Link to the Remora using the skinny four wire cable. There's a very small black socket on the top left side of the Remora (the one opposite to the +ve and -ve pads) about half way along. Make sure the cable is fully inserted into the socket.
+1. If the Remora is connected to a motor, it might be best to disconnect the gear or remove the wheels, because the motor will run. 
+1. Apply about 7V, 1.5A to the Remora with the right polarity. If the Remora is in a car, use a pair of crocodile clips to apply the power to the braids. If the motor is attached and it does not start, turn off the power immediately and disconnect the motor from the Remora.
+1. The WiFi link will flash a blue led - once as power is applied.
+1. Open the WiFi settings in your intelligent device and connect to: ***ESCape32-WiFi-Link*** (there is no password)
+1. If your device hasn't opened the a web browser at the URL: escape32.local then open a browser on the device and open the link [escape32.local](escape32.local)
+1. It will open a three tabbed display like this:[screenshots](https://github.com/neoxic/ESCape32/wiki/WiFiLink#screenshots)
+1. Use the first tab to change settings.
+1. Use the third tab to update the firmware.
+
 ## The Enclosure 
 
 We have developed a small 3D-printed enclosure for ours - but it's quite usable without one. If you'd like one, you can buy one from us at [https://aart.dev](https://aart.dev), or make some yourself. The STL files to print them are in [the git repo](https://github.com/adrianblakey/slot-car-ecom/tree/main/WiFi-Link-Encl) - [JLCPCB's 3D printing service can help](https://jlc3dp.com/).
@@ -72,6 +85,8 @@ If the WiFi link is connected properly, the blue led on the device will flash, a
 ## Troubleshooting
 
 Be patient :-) your first attempt might be frustrating.
+
+Make sure you've connected power to the Remora and the polarity is correct, and the Remora and WiFi link are connected using the cable.
 
 If the SSID does not appear in your available WiFi access points on you device, then remove the power from the eCom (or slot car) and check the JST cables are properly inserted. They are very small and sometimes it takes a couple of attempts to make sure they are properly located in the socket. When you apply power make sure the blue led on the WiFi Link flashes.
 
