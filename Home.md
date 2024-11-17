@@ -2,6 +2,10 @@
 
 ## News
 
+### Mea Culpa
+
+I'd like to humbly apologize for making a huge mistake. The checked-in KiCad files for the Remora1.2 had an error in them that in effect did not change the fets from the original ones to the newer ones. A error was correct several days ago with an update. The files had the manufacturers part number updated but not the JLCPCB part number.
+
 ### The ISRA Worlds in Italy
 
 We'd very much like to know who was using the Remora at the Worlds in Italy. If you'd like to share something, please [send us some email](mailto:sales@aart.dev?subject=[ISRA%20results]) and tell us about it. If it's on FaceBook don't assume we've seen it :-)
@@ -22,6 +26,8 @@ Motor braking has to have the mcu energized so the mcu can turn on the coils to 
 If we could keep some power on to the mcu after track power goes away, we could still have brakes. Therefore we've been prototyping putting capacitors of different values in the power circuit of a Remora. Unfortunately, the people who've tried it don't like the drivability - although the jury is still out. The other downside is there is a very short period of time needed when power comes on to charge the capacitor (nothing is free). In a very competitive race this might not be worth the later gain, especially if when a car flys off the track as they did many times at the Worlds, a track call is made, negating any real advantage.
 
 We've also tried setting ANALOG_MIN to some very low value - say 180 (1V) and setting DUTY_DRAG to say 20, the assumption here is that there is some residual power in the circuit as the power goes off, and as the voltage drops below 1V the drag brake gets invoked. Keep the ANALOG_MIN below 216 (1.2V) though so drag brake is not invoked suddenly on braking.
+
+Some very recent motor testing - which we'll publish soon suggests that it's best to set analog_min to 0 - more to follow.
 
 ### Remora 1.2
 
