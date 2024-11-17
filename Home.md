@@ -8,7 +8,7 @@ We've started testing motors to gain some better insight into how to best contro
 
 ### Firmware Update
 
-ESCape32 Rev 12 has been released. It would be sensible to apply it.
+ESCape32 Rev 12 has been released. It would be sensible to apply it. We've been using it for a week and it works fine.
 
 ### Mea Culpa
 
