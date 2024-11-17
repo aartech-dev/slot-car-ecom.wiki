@@ -43,7 +43,7 @@ Make sure the wire connector is orientated correctly, with the copper lead wires
 
 ## Power On
 
-Apply about 3.5 - 5 volts, with at least 2 - 3 amps of current available from the power supply, to the Remora1. The voltage should be above 3.3V but not much more because the motor will spin if it's attached. It's possible to apply up to 18V for a short period without causing damage - but that's just silly.
+Apply about 7 volts, with at least 2 - 3 amps of current available from the power supply, to the Remora1. It's possible to apply up to 18V for a short period without causing damage - but that's just silly.
 
 If there is a motor attached to the Remora1 it will rotate, so be ready by keeping the car's wheels out of contact with a surface, or removing the gear. Hint: Once you've figured out the WiFi link user interface, use the slider at the bottom to stop the motor by sliding it right then left to stop the motor.
 
@@ -77,7 +77,7 @@ If the SSID does not appear in your available WiFi access points on you device, 
 
 It's also possible that the cable has broken, or the little socket on the WiFi Link adapter or on the eCom itself have broken off their solder pads - they are all very delicate and it's easy to break. If you need another cable try the links here: https://github.com/adrianblakey/slot-car-ecom/wiki/The-Connector-Cable If you need a new adapter or eCom try: https://www.aart.dev/
 
-Make sure you are supplying enough power to the eCom and in turn the WiFi link. The WiFi link's radio needs at least an amp - check your power supply is capable of supplying this current and not restricted. If you have the eCom, motor and WiFi link attached - make sure you have say 3A or more available. Also it's import to provide about 5V, again to power the eCom (and motor if it's attached). The WiFi link needs more than 3.3V, but can tolerate a lot more, the adapter circuit will protect the board from higher voltages.
+Make sure you are supplying enough power to the eCom and in turn the WiFi link. The WiFi link's radio needs at least an amp - check your power supply is capable of supplying this current and is not restricted. If you have the eCom, motor and WiFi link attached - make sure you have say 3A or more available. Also it's import to provide about 7V, again to power the eCom (and motor if it's attached). The WiFi link needs 3.3V, but can tolerate a lot more, the adapter circuit will protect the board from higher voltages.
 
 If the browser page displays and advises you to reboot - ignore it, just give it a bit more time to initialize and refresh the page.
 
