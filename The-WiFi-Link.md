@@ -17,7 +17,7 @@ There are a couple of different sources for the WiFi Link, namely:
 1. The WiFi link will flash a blue led - once as power is applied.
 1. Open the WiFi settings in your intelligent device and connect to: ***ESCape32-WiFi-Link*** (there is no password)
 1. If your device hasn't opened the a web browser at the URL: escape32.local then open a browser on the device and open the link [escape32.local](escape32.local)
-1. It will open a three tabbed display like this:[screenshots](https://github.com/neoxic/ESCape32/wiki/WiFiLink#screenshots)
+1. It will open a three tabbed display like these: [screenshots](https://github.com/neoxic/ESCape32/wiki/WiFiLink#screenshots)
 1. Use the first tab to change settings.
 1. Use the third tab to update the firmware.
 
