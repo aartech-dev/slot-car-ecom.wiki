@@ -27,12 +27,12 @@ that are affected by frequency to increase.
 |----------|---------------|-------|
 |revdir|0|change this if motor runs backwards, so you do not have to re-solder the motor wires.|
 |timing|16|a higher value might result in more speed, but at the expense of brakes. Higher advance might be needed to sync K<sub>v</sub> motors >10,000K<sub>v</sub>, but the default value works well for a wide variety of motors.|
-|duty_min|100|setting it to 100% seems to result in a fast start especially if you set ANALOG_MIN to a value slightly above 1.2VDC|
+|duty_min|100|setting it to 100% gives you a fast start. This duty cycle is applied at analog_min.|
 |duty_max|100|set it to 100%, but if for any reason you do not want the car to have its highest top speed this can be reduced, but duty_min should be the same or less.|
-|freq_min|48|use the highest value of 48kHz. Remora will use this frequency for PWM during its startup procedure, but if current peaks are very high or you are having issues starting the motor increase this value. Note: There may be some interaction with duty_spup.|
-|freq_max|96|use the highest value of 96kHz. Remora will use this frequency for PWM during its startup procedure and once running if duty_max is less than 100%, but if current peaks are very high you may want to increase it.|
+|freq_min|48|use the highest value of 48kHz. Remora will use this frequency for PWM during its startup procedure. We set this to the highest value assuming current peaks are very high and to aid starting the motor. Note: There may be some interaction with duty_spup.|
+|freq_max|96|use the highest value of 96kHz. Remora will use this frequency for PWM during its startup procedure and once running if duty_max is less than 100%. We set this to the max assuming current peaks are high.|
 |duty_spup|20|higher values give a higher duty cycle percentage during initial alignment and rotation until the first synchronised revolution, but it may result in excessive current. Just be careful if you increase this.|
-|duty_ramp|100|Set this to the maximum|
+|duty_ramp|100|Set this to the maximum.|
 |duty_rate|25|rate of increase of PWM during the initial alignment and rotation from a standing start. 25 is 40mSec (10&divide;25). Should the motor stutter, try decreasing this value, i.e. a longer time, but not too low, or else the car will be very sluggish off the line.|
 |duty_drag|0|best to turn this off. Drag brakes come into effect below the ANALOG_MIN - if this is set at or below the eCom energization voltage (1.2V starting,  1.16V decreasing) it has no effect. This sets the duty cycle percentage.|
 |analog_min|0|it's most beneficial to set this to 0.|
