@@ -8,19 +8,11 @@ We've started testing motors to gain some better insight into how to best contro
 
 ### Firmware Update
 
-ESCape32 Rev 12 has been released. It would be sensible to apply it. We've been using it for a week and it works fine.
+(ESCape32 Rev 12, patch 3 has been released)[https://github.com/neoxic/ESCape32/releases/tag/rel12] It would be sensible to apply it. We've been using it and it works fine.
 
 ### Mea Culpa
 
 I'd like to humbly apologize for making a huge mistake. The checked-in KiCad files for the Remora1.2 had an error in them that in effect did not change the fets from the original ones to the newer ones. A error was correct several days ago with an update. The files had the manufacturers part number updated but not the JLCPCB part number.
-
-### The ISRA Worlds in Italy
-
-We'd very much like to know who was using the Remora at the Worlds in Italy. If you'd like to share something, please [send us some email](mailto:sales@aart.dev?subject=[ISRA%20results]) and tell us about it. If it's on FaceBook don't assume we've seen it :-)
-
-We'd like to hear about not only successes but also failures. Please tell us what worked and what didn't - it's all useful information that'll go into the design of the Remora2 (yes there will be one).
-
-For example: we are well aware of the apparent preference for single sided boards and deletion of the [reverse protection circuit](https://github.com/adrianblakey/slot-car-ecom/wiki/Reverse-Protection) from some of them. We strongly ***disapprove of the removal of this circuit*** and said so back in April 2024 in a letter to the BSCRA detailing the reasons why - ask us if you want a copy.
 
 ### Braking with Power Off
 
