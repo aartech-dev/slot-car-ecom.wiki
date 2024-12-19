@@ -1,3 +1,12 @@
+If you are going to attempt this it’s important to have a very good understanding of the ESCape32 code. The code is very terse and efficient because it “orchestrates” the hardware rather than trying to drive it (like AM32). 
+
+Key to doing this are a couple of interrupt service routines that are in main.c, namely:
+
+   [https://github.com/neoxic/ESCape32/blob/master/src/main.c#L381C1-L381C45](void iftim_isr(void) { // BEMF zero-crossing)
+   [https://github.com/neoxic/ESCape32/blob/master/src/main.c#L406C1-L406C58](void tim3_isr(void) { // Any change on Hall sensor inputs)
+
+Timers are explained in this document: https://www.st.com/resource/en/application_note/dm00042534-stm32-crossseries-timer-overview-stmicroelectronics.pdf
+
 In order to add capabilities to the firmware it's necessary have a programming and debugging environment to make changes and test them on the mcu.
 
 This page is a work in progress that describes how to install an environment to extend the ESCape32 code and start hacking.
