@@ -56,7 +56,7 @@ Make sure the wire connector is orientated correctly, with the copper lead wires
 
 ## Power On
 
-Apply about 7 volts, with at least 2 - 3 amps of current available from the power supply, to the Remora1. It's possible to apply up to 18V for a short period without causing damage - but that's just silly.
+Apply about 7 volts, with at least 2 - 3 amps of current available from the power supply, to the Remora1. It's possible to apply up to 18V for a short period without causing damage - but that's just silly and very dangerous (at high voltages we’ve seen motors quite literally explode, throwing bits of the rotor out like shrapnel).
 
 If there is a motor attached to the Remora1 it will rotate, so be ready by keeping the car's wheels out of contact with a surface, or removing the gear. Hint: Once you've figured out the WiFi link user interface, use the slider at the bottom to stop the motor by sliding it right then left to stop the motor.
 
