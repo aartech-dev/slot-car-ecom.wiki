@@ -88,6 +88,8 @@ Be patient :-) your first attempt might be frustrating.
 
 Make sure you've connected power to the Remora and the polarity is correct, and the Remora and WiFi link are connected using the cable.
 
+Do ***not*** apply any power to the WiFi link itself using a USB cable!
+
 If the SSID does not appear in your available WiFi access points on you device, then remove the power from the eCom (or slot car) and check the JST cables are properly inserted. They are very small and sometimes it takes a couple of attempts to make sure they are properly located in the socket. When you apply power make sure the blue led on the WiFi Link flashes.
 
 It's also possible that the cable has broken, or the little socket on the WiFi Link adapter or on the eCom itself have broken off their solder pads - they are all very delicate and easy to break. If you need another cable try the links here: https://github.com/adrianblakey/slot-car-ecom/wiki/The-Connector-Cable If you need a new adapter or eCom try: https://www.aart.dev/
