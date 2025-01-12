@@ -44,7 +44,7 @@ If you choose to use the [ESCape32 WiFi Link Dongle](https://github.com/adrianbl
 
 The WiFi link attaches to a Remora1 by a very fine four wire cable terminated by very small (.6mm) JST connectors. The connector socket on the Remora1 is a small black part located on the top left side of the Remora1. The other end of the cable plugs into a similar socket on a voltage regulator card on our WiFi link which is mounted on an "off-the-shelf" ESP32 S2 mini board.
 
-It's very easy to break [the cable](https://github.com/adrianblakey/slot-car-ecom/wiki/The-Connector-Cable) and its connector socket - we are working on a better solution. You can replace the cable by buying one from an electronics parts supplier, or ask us for one - it's a standard part. To make it easier to insert and remove the connector into the board, we have found hat a very small [crocodile clip](https://github.com/adrianblakey/slot-car-ecom/wiki/The-Crocodile-Clip) with one end bent over, makes the task simpler and less error prone.
+It's very easy to break [the cable](https://github.com/adrianblakey/slot-car-ecom/wiki/The-Connector-Cable) and its connector socket - we are working on a better solution. You can replace the cable by buying one from an electronics parts supplier, or ask us for one - it's a standard part. To make it easier to insert and remove the connector into the board, we have found that a very small [crocodile clip](https://github.com/adrianblakey/slot-car-ecom/wiki/The-Crocodile-Clip) with one end bent over, makes the task simpler and less error prone.
 
 ## Connecting the Cable
 
