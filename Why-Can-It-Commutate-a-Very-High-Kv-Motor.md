@@ -9,7 +9,7 @@ Also, the circuit that drives the field effect transistors is designed so that i
 ## Some Numbers
 
 1. Let's say the motor gets up to 180k RPM on the straight. (say it's about a 15,000K<sub>v</sub> motor with a 12VDC supply. i.e 12&times;15000)
-1. With a 12 pole (pairs) motor, that's 180&times;12&divide;2=1080 kERPM.
+1. With a 12 magnet, 6 pole (pairs) motor, that's 180&times;12&divide;2=1080 kERPM.
 1. 1080000&times;6&divide;60=108,000 commutations per second, or one commutation every ~9.26&micro;s (microsecond).
 
 At 120MHz the mcu is capable of doing approximately 1 instruction every 8&#x33B1; (nano seconds) - or 10,000 instructions every micro second. So in the time between each commutation (reading the back emf and energizing a different pair of coils) - we can run 92,500 instructions! If the code was hopelessly inefficient and the commutation had to be done in software there would be a lot of time to get things done. However ESCape32 depends more on the mcu's peripherals (timers, comparators).
