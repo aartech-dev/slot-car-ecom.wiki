@@ -2,6 +2,12 @@
 
 ## News
 
+### WiFi Link
+
+We’ve recently experienced some issues with the WiFi Link that have resulted in serious damage. We are in the process of investigating the issues and will post information as and when it becomes available.
+
+In the meantime we strongly suggest you do ***NOT*** connect the WiFi link to the board while a motor is attached - especially something that draws a lot of current ...
+
 ### Motor Testing
 
 We've started testing motors to gain some better insight into how to best control them. This has involved making some testing equipment including: a power supply, a synthetic load, a current sensor, and a speed sensor. We've noticed a couple of effects and that has changed the suggested settings which have been updated. We hope to publish more information as this work progresses.
