@@ -1,3 +1,5 @@
+Note: A lot of this is out-of-date ...
+
 # The Firmware
 
 The Remora1 board has to be programmed with software in order for it to be able to operate. If you choose to make one for yourself, you'll need to understand how to obtain the correct software and program or "flash" the board. If you either obtain a board from us or a vendor, it'll already be flashed ready to use.
