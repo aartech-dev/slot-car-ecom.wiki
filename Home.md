@@ -14,11 +14,11 @@ We've started testing motors to gain some better insight into how to best contro
 
 ### Firmware Update
 
-[ESCape32 Rev 12, patch 3 has been released](https://github.com/neoxic/ESCape32/releases/tag/rel12) It would be sensible to apply it. We've been using it and it works fine.
+[ESCape32 Rev 12, patch 5 has been released](https://github.com/neoxic/ESCape32/releases) It would be sensible to apply it. We've been using it and it works fine.
 
 ### Mea Culpa
 
-I'd like to humbly apologize for making a huge mistake. The checked-in KiCad files for the Remora1.2 had an error in them that in effect did not change the fets from the original ones to the newer ones. A error was correct several days ago with an update. The files had the manufacturers part number updated but not the JLCPCB part number.
+I'd like to humbly apologize for making a huge mistake. The checked-in KiCad files for the Remora1.2 had an error in them that in effect did not change the fets from the original ones to the newer ones. A error was corrected several days ago with an update. The files had the manufacturers part number updated but not the JLCPCB part number.
 
 ### Braking with Power Off
 
@@ -34,6 +34,14 @@ If we could keep some power on to the mcu after track power goes away, we could 
 We've also tried setting ANALOG_MIN to some very low value - say 180 (1V) and setting DUTY_DRAG to say 20, the assumption here is that there is some residual power in the circuit as the power goes off, and as the voltage drops below 1V the drag brake gets invoked. Keep the ANALOG_MIN below 216 (1.2V) though so drag brake is not invoked suddenly on braking.
 
 Some very recent motor testing - which we'll publish soon suggests that it's best to set analog_min to 0 - more to follow.
+
+You’ll notice the [Latvian Board](https://www.latslot.lv/products/auto-brake-ecom) advertises power off braking. It's implemented by hardware and firmware. The firmware operation is similar to drag brakes. Down to about 5V brakes behaves as usual - the motor is a generator. At about 5V it shorts the coils (like drag brakes) and applies motor brakes. The mcu is provided current and voltage feedback to help it determine when to apply brakes. 
+
+Power off (track calls) braking is facilitated by storing energy in a small capacitor in its power circuit. When the track power goes off some energy in this circuit continues to power the mcu which determines power is off and applies drag brakes. There’s also a very small (micro seconds) delay at startup in order to charge the capacitor, that you might notice getting off the line.
+
+This capability may benefit you if it suits your driving style and the track. For example to get the best times on our local club track it needs to be driven hard by letting off for the corners but not applying brakes. 
+
+Stopping the car “hard" on a track call might be more of a disadvantage than not. We’ve noticed that a lot of the track calls at last year's ISRA nationals were a result of cars (literally) flying off the track. Any sort of brakes are not a benefit to them :-) The cars still on the track that have conventional braking will continue to roll forward when the track power goes off until they run out of energy. The others will attempt to brake hard. Being able to roll forward might give you a slight advantage over a hard stop ...
 
 ### Remora 1.2
 
