@@ -65,17 +65,6 @@ An order was placed with JLCPCB for several boards that was delivered and tested
 
 We base our parts selection on cost/performance. You can see from the above that the original output mosfets were inexpensive - offering excellent cost/performance. We did an interim switch to the Toshiba parts for the unreleased Remora 1.1 - but you can see it's a 500% cost increase. We have settled on the Jiangsu fets as an optimal cost/performance solution and replaced the output fets and the reverse protection fet (7) with this in the design. 
 
-### Binary Distribution
-
-We are no longer distributing the firmware. You can get the lastest firmware from https://github.com/neoxic/ESCape32/releases/tag/rel11
-
-The bootloader: https://github.com/neoxic/ESCape32/releases/download/rel11/BOOT3_PA2_AF-rev2.bin  
-The driver: https://github.com/neoxic/ESCape32/releases/download/rel11/AART1-rev11.bin     
-
-Use the WiFi Link to update these on the board.
-
-Note: I made an exception, there are a couple of binaries in our bin directory. They are all recent builds form the ESCape32 source. The -PWM build only differs from the released binaries by omitting the FULL_DUTY parameter for a test.
-
 ### About the MidAmerica board
 
 The board is very similar to the Remora1 we produced. It runs the same firmware that can be updated using the WiFi link. It has the same parts as the Remora1 and is fabricated from the same design files that are distributed here. It only differs in perhaps 3 ways, namely:
