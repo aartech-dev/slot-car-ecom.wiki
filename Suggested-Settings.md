@@ -19,7 +19,7 @@ hotter than with a smooth waveform.
 
 To reduce the current peaks it is
 beneficial to have a higher freq_max, but this might cause some losses
-that are affected by frequency to increase.
+that are affected by frequency to increase. [More info. about tuning.](https://github.com/neoxic/ESCape32/wiki/TipsAndTricks#tuning-for-inertial-load)
 
 ## Recommended Settings
 
