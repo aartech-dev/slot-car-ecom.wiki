@@ -2,17 +2,17 @@ If you've just received a Remora1 and do not know what to do next - read on ...
 
 **IMPORTANT**
 
-As of July 2024 the bootloader and firmware binaries are built and distributed by ESCape32 on their [git releases page](https://github.com/neoxic/ESCape32/releases/). We strongly recommend you ensure the latest firmware is installed on your device. It will maximize its performance and obviates the need to try different builds, because everything is now a settable parameter. We have removed these from our own repo and stopped distributing them ourself.
+As of July 2024 the bootloader and firmware binaries are built and distributed by ESCape32 on their [git releases page](https://github.com/neoxic/ESCape32/releases/). We strongly recommend you ensure the latest firmware is installed on your device. It will maximize its performance and obviates the need to try different builds, because everything is now a settable parameter. We have removed these from our own repo and stopped distributing them ourselves.
  
 ## What's in the Box?
 
 There are a couple of different parts to the Remora1. They are:
 
 1. The Remora1 eCom.
-1. The [WiFi Link](https://github.com/adrianblakey/slot-car-ecom/wiki/The-WiFi-Link), with its adapter and cable. (optional)
-1. A 3D printed case for the WiFi link. (optional)
-1. A small crocodile clip. (optional)
-1. A 3D printed board carrier. (optional)
+1. The [WiFi Link](https://github.com/adrianblakey/slot-car-ecom/wiki/The-WiFi-Link), with its adapter and cable.   
+1. A 3D printed enclosure for the WiFi link. 
+1. A small crocodile clip. 
+1. A 3D printed board carrier. 
 
 ## Powering On the Remora1
 
