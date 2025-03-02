@@ -1,4 +1,4 @@
-We debated whether or not to attach or specify power or motor connectors for the board. The pragmatic solution we chose was to just have connector holes drilled in the phase pads. 
+We debated whether or not to attach or specify power or motor connectors for the board. The pragmatic solution we chose was to just have connector holes drilled in the phase pads. The best solution both electrically and mechanically is to solder the wires to the board.
 
 However if you want to attach connectors you should know the soldering pads on the board are for a 2mm pitch connector.
 
