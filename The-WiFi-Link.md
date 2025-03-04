@@ -2,6 +2,8 @@ This is a device that attaches to a Remora1 in order to allow you to change and 
 
 The WiFi Link connects to the Remora using a very small cable. The cable provides power and signal to the WiFi Link from the Remora.
 
+***The cable is quite fragile and cannot carry much current. You should detach the motor from the board when you attach the WiFi link if the motor is likely to draw a lot of current.***
+
 There are a couple of different sources for the WiFi Link, namely:
 
 1. Buy one from us at [https://aart.dev](https://aart.dev) 
@@ -56,7 +58,7 @@ Make sure the wire connector is orientated correctly, with the copper lead wires
 
 ## Power On
 
-Apply about 7 volts, with at least 2 - 3 amps of current available from the power supply, to the Remora1. It's possible to apply up to 18V for a short period without causing damage - but that's just silly and very dangerous (at high voltages we’ve seen motors quite literally explode, throwing bits of the rotor out like shrapnel).
+Apply about 7 volts, with at least 2 - 3 amps of current available from the power supply, to the Remora1. If you do not limit the current and the motor draws more than about 3 amps you run the risk of the cable getting very hot and self destructing. It’s possible to apply up to 18V for a short period without causing damage - but that's just silly and very dangerous (at high voltages we’ve seen motors quite literally explode, throwing bits of the rotor out like shrapnel).
 
 If there is a motor attached to the Remora1 it will rotate, so be ready by keeping the car's wheels out of contact with a surface, or removing the gear. Hint: Once you've figured out the WiFi link user interface, use the slider at the bottom to stop the motor by sliding it right then left to stop the motor.
 
@@ -81,6 +83,10 @@ Modern browsers do not like connecting to insecure, http sites, and it's possibl
 ## The Settings
 
 If the WiFi link is connected properly, the blue led on the device will flash, and after a few seconds you'll get a tabbed display in the browser, which will allow you to change parameters and update the firmware. Be patient, it can take several seconds.
+
+You’ll notice that the settings in the first tab are ones that are baked in to the firmware. All of these can be changed - only some of them are relevant.
+
+To change a value - enter the new value. Then scroll to the bottom of the screen and slide the slider to the right than the left before pressing SAVE.
 
 ## Troubleshooting
 
