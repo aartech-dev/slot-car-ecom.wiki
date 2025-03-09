@@ -123,11 +123,11 @@ Open the clip, and carefully clasp the top of the tiny bit of the protruding plu
 
 When you use the slider at the bottom of the WiFi Web page to stop the motor in order to save settings it stops the motor quickly.
 
-If you are connected to a relatively low speed 3,000K<sub>v</sub>motor using say 4V, the regenerated energy (braking power from the motor) raises the power voltage to 10V.
+If you are connected say to a relatively low speed 3,000K<sub>v</sub> motor using say 4V, the regenerated energy (braking power from the motor) raises the power voltage to 10V(!).
 
-Kinetic energy is proportional to speed squared so it's easy to see how a faster motor and perhaps a higher supply voltage could easily exceed the safe voltage of the WiFi Link and indeed the perhaps Remora. 
+Kinetic energy is proportional to speed squared so it's easy to see how a faster motor and perhaps a higher supply voltage could easily exceed the safe voltage of the WiFi Link and indeed the Remora (~18V). 
 
 We think this is because the WiFi link is designed for running motors from a battery. It’s probably quite acceptable behaviour if you are
-running on a battery as there somewhere for the energy from the motor to go. However the issue with power supplies is that they only work to source current, and they do not accept current coming back to them while keeping the voltage correct.
+running off a battery as the power supply, as there is somewhere for the energy from the motor to go. However the issue with power supplies is that they only work to source current, and they do not accept current coming back to them while keeping the voltage correct.
 
 We’re are investigating this and hope to be able fix the issue by letting the motor coast to stop instead of making a rapid stop, this should prevent the regeneration, and stop the damage.
