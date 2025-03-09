@@ -1,6 +1,6 @@
 ***Important***
 
-If you have a motor attached to the board when making changes - BE VERY CAREFUL. In order to save parameters the motor has to be stopped. Stopping the motor quickly using the slider can generate a very high voltage that can destroy the WiFi Link and possibly the board. If you want the motor to coast when it's stopped you can disable complementary PWM.
+If you have a motor attached to the board when making changes - BE VERY CAREFUL. In order to save parameters the motor has to be stopped. Stopping the motor quickly using the slider can generate a very high voltage that can destroy the WiFi Link and possibly the board. A simple fix is to disable the complementary PWM to allow the motor to coast when it's stopped - but this is probably not a desirable permanent setting.
 
 # The Device 
 
