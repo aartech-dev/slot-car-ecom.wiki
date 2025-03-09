@@ -4,9 +4,11 @@
 
 ### WiFi Link
 
-We’ve recently experienced some issues with the WiFi Link that have resulted in serious damage. We are in the process of investigating the issues and will post information as and when it becomes available.
+We’ve recently experienced some issues with the WiFi Link that have resulted in serious damage. 
 
-In the meantime we strongly suggest you do ***NOT*** connect the WiFi link to the board while a motor is attached - especially something that draws a lot of current ...
+If you have a motor attached to the board when making changes with the WiFi Link - BE VERY CAREFUL. 
+
+In order to save parameters the motor has to be stopped. Stopping the motor quickly using the slider can cause the motor to generate a very high voltage that can destroy the WiFi Link and possibly the board. A simple fix is to disable the complementary PWM to allow the motor to coast when it's stopped - but this is not a desirable permanent setting.
 
 ### Motor Testing
 
