@@ -18,7 +18,7 @@ There are a couple of different sources for the WiFi Link, namely:
 1. Apply about 7V, 1.5A to the Remora with the right polarity. If the Remora is in a car, use a pair of crocodile clips to apply the power to the braids. If the motor is attached and it does not start, turn off the power immediately and disconnect the motor from the Remora.
 1. The WiFi link will flash a blue led - once as power is applied.
 1. Open the WiFi settings in your intelligent device and connect to: ***ESCape32-WiFi-Link*** (there is no password)
-1. If your device hasn't opened the a web browser at the URL: escape32.local then open a browser on the device and open the link [escape32.local](escape32.local)
+1. If your device hasn't opened a web browser at the URL: escape32.local then open a browser on the device and open the link [escape32.local](escape32.local)
 1. It will open a three tabbed display like these: [screenshots](https://github.com/neoxic/ESCape32/wiki/WiFiLink#screenshots)
 1. Use the first tab to [change the settings](https://github.com/adrianblakey/slot-car-ecom/wiki/Suggested-Settings).
 1. Use the third tab to [update the firmware](https://github.com/adrianblakey/slot-car-ecom/wiki/Updating-the-Firmware).
