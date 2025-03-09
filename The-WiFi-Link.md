@@ -2,7 +2,7 @@ This is a device that attaches to a Remora1 in order to allow you to change and 
 
 The WiFi Link connects to the Remora using a very small cable. The cable provides power and signal to the WiFi Link from the Remora.
 
-***The cable is quite fragile and cannot carry a lot of power. We suspect that if you have a motor attached, the operation of the slider can cause a very high voltage to be returned from the motor when the slider is moved to the left causing possible damage to the WiFi link and perhpaps the Remora.***
+***The cable is quite fragile and cannot carry a lot of power. We suspect that if you have a motor attached, the operation of the slider can cause a very high voltage to be returned from the motor when the slider is moved to the left causing possible damage to the WiFi link and perhaps the Remora.***
 
 There are a couple of different sources for the WiFi Link, namely:
 
