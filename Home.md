@@ -16,7 +16,7 @@ We've started testing motors to gain some better insight into how to best contro
 
 ### Firmware Update
 
-[ESCape32 Rev 12, patch 5 has been released](https://github.com/neoxic/ESCape32/releases) It would be sensible to apply it. We've been using it and it works fine.
+[ESCape32 Rev 14 has been released](https://github.com/neoxic/ESCape32/releases) It would be sensible to apply it. We've been using it and it works fine.
 
 ### Mea Culpa
 
