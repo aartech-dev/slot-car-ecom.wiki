@@ -27,7 +27,6 @@ Try building all the targets to see if this has succeeded.
     cd build   
     make   
 
-The G431 fails to compile with the pacman packages - don't fret - it's not important to us.
 
 Open the VSCode editor: 
 
