@@ -11,13 +11,13 @@ If you intend to make one yourself or think you need to update the firmware on i
 
 Follow the link in the [ESCape32 Wiki](https://github.com/neoxic/ESCape32/wiki/WiFiLink) and install the software tooling. Connect the board to a computer using a USB-C cable. Make sure you can see the device in the computer's USB device list. (I had issues getting it to appear in Linux and resorted to using a Mac.) We have also flashed the device using Windows.
 
-Download the [binary](https://github.com/neoxic/ESCape32-WiFi-Link/releases/tag/1.3) from git. 
+Download the latest [binary release](https://github.com/neoxic/ESCape32-WiFi-Link/releases) from git. 
 
 Before you flash the device connect the device to your computer using a suitable USB-C cable. Then, reset the device by following this process:  
 
-  1. Hold the board between thumb and index finger in left hand.  
+  1. Hold the board between thumb and index finger in your left hand.  
   1. Plug the USB-C cable in at the right.  
-  1. With your index finger hold the "0" button in.  
+  1. With your index finger hold in the "0" button.  
   1. With your thumb, press RST button and release it.  
   1. Release the "0" button.  
 
@@ -31,7 +31,7 @@ On a Mac, use the esptool python program to flash it. Detect the correct USB por
   
 From a terminal window run something like this (substitute your device identifier e.g. usbmodem010).
  
-    esptool.py -p /dev/cu.usbmodem01 write_flash 0x00000 ESCape32-WiFi-Link-1.3-ESP32-S2.bin
+    esptool.py -p /dev/cu.usbmodem01 write_flash 0x00000 ESCape32-WiFi-Link-1.4-ESP32-S2.bin
 
 
 ## Windows
@@ -46,7 +46,7 @@ To flash it on Windows download the flash tools from here: https://www.espressif
     - LoadModule USB   
   - Hit OK  
   - Another window is displayed with a single tab labeled SPIDownload  
-  - In the top line, navigate to the binary (ESCape32-WiFi-Link-1.3-ESP32-S2.bin) by clicking on the ellipse "..."   
+  - In the top line, navigate to the binary (ESCape32-WiFi-Link-1.4-ESP32-S2.bin) by clicking on the ellipse "..."   
   - After the "@" enter "0x00000"  
   - Check the box to the left of the file name - the whole line then should be highlighted in green.  
   - You can just use the default values - or, I like to set SPI Speed to 20MHz. Note clicking on "Default" resets all of these values.  
@@ -65,13 +65,13 @@ Reboot it by plugging/unplugging the USB cable.
 
 ## Finishing Up
 
-Connect it to the Remora1.
+Connect it to the Remora1 - preferably without a motor attached to the board.
 
 Apply power (at least 7v) to the Remora1. In your phone/tablet/computer browse the available WiFi networks and attach to the WiFI AP - named: ***ESCape32-WiFi-Link***
 
 Open a browser and browse the link: [http://escape32.local](http://escape32.local)
 
-If you look closely at the bottom of the third firmware tab you'll see you are now running the 1.3 version of the WiFi link firmware.
+Look closely at the bottom of the third firmware tab you'll see you are running the 1.4 version of the WiFi link firmware.
 
 
 
