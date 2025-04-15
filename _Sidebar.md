@@ -26,6 +26,8 @@
 
 [Soldering the pads](https://github.com/adrianblakey/slot-car-ecom/wiki/Soldering-The-Pads)
 
+[Starting Low Impedance, High Kv Motors](https://github.com/adrianblakey/slot-car-ecom/wiki/ChatGPT-and-Startup)
+
 [The WiFI Link](https://github.com/adrianblakey/slot-car-ecom/wiki/The-WiFi-Link)
 
 [Board Connectors](https://github.com/adrianblakey/slot-car-ecom/wiki/Connectors)
