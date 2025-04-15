@@ -19,25 +19,29 @@ Startup Boost | Enabled but moderate | To ensure initial rotor movement without
 
 ## Sensor vs. Sensorless
 
-With sensor (Hall or encoder): Use closed-loop startup for guaranteed synchronization.
-Sensorless: You must quickly ramp the motor to a commutation-stable RPM, which is challenging without enough back-EMF at zero speed.
-🧠 Why This Is Hard
+- With sensor (Hall or encoder): Use closed-loop startup for guaranteed synchronization.  
+- Sensorless: You must quickly ramp the motor to a commutation-stable RPM, which is challenging without enough back-EMF at zero speed.
 
-## High Kv motors spin fast at low voltage, so:
+## 🧠 Why This Is Hard
 
-They generate back-EMF quickly and can easily desync if commutation timing lags.
-Low impedance means any voltage change results in high current spikes — which can damage ESCs if not managed.
-They have low torque at low RPM, making it hard to overcome static friction and inertia.
+High Kv motors spin fast at low voltage, so:
+
+- They generate back-EMF quickly and can easily desync if commutation timing lags.  
+- Low impedance means any voltage change results in high current spikes — which can damage ESCs if not managed.  
+- They have low torque at low RPM, making it hard to overcome static friction and inertia.  
+
 ## ✅ Practical Tips
 
-Use an ESC with FOC or tuneable startup parameters (like VESC).
-Pre-position the rotor or manually spin before startup in extreme cases.
+- Use an ESC with FOC or tuneable startup parameters (like VESC).  
+- Pre-position the rotor or manually spin before startup in extreme cases.  
+
 If using sensorless control, consider:
-High-start RPM mode
-Predefined startup ramp table
-Optional “alignment pulse” (holding a fixed phase for a few ms before ramp)
+- High-start RPM mode
+- Predefined startup ramp table
+- Optional “alignment pulse” (holding a fixed phase for a few ms before ramp)
+
 ## ⚠️ Avoid
 
-Long startup ramp times (will stall)
-Low timing advance (leads to back-EMF conflicts)
-Low PWM resolution or update rates
+- Long startup ramp times (will stall).  
+- Low timing advance (leads to back-EMF conflicts).  
+- Low PWM resolution or update rates.  
