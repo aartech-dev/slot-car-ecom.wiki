@@ -4,17 +4,18 @@ Here’s a breakdown of what settings are most desirable to start such a motor r
 
 
 ## 
-Setting | Ideal Configuration | Why It Matters.  
-------- | ------------------- | —--------------  
-Startup Mode | Closed-loop (with sensor) or open-loop ramp-up with high start frequency | High Kv motors generate back-EMF quickly; startup must be fast or aided by sensors.  
-Commutation Method | Sinusoidal FOC (Field-Oriented Control) or advanced trapezoidal with back-EMF prediction | FOC gives better control at low speed, smoother startup, and better torque.  
-Startup Duty Cycle | Lower (soft start) ramped rapidly | Avoids current spikes, helps overcome initial inertia without overshoot.  
-Initial Phase Advance | Aggressive (e.g., 15–30° or dynamic) | High Kv motors benefit from earlier commutation to match high back-EMF.  
-Startup Ramp Time | Short but smooth (e.g., 100–300 ms) | You want to reach commutation-friendly RPM quickly but avoid losing sync.  
-Timing Advance | High / Dynamic timing | Helps prevent losing sync as motor rapidly generates back-EMF.  
-Current Limit | Tightly controlled, with fast response | To avoid overloading ESC due to low winding resistance.  
-PWM Frequency | High (e.g., 32 kHz or more) | Helps manage EMI, smooth control, and precise voltage control on low inductance motors.  
-Startup Boost | Enabled but moderate | To ensure initial rotor movement without jerking or stalling.  
+
+Setting           | Ideal Configuration                                                           | Why It Matters                       | 
+----------------- | ----------------------------------------------------------------------------- | ---------------------------------- |  
+Startup Mode | Closed-loop (with sensor) or open-loop ramp-up with high start frequency | High Kv motors generate back-EMF quickly; startup must be fast or aided by sensors. |
+Commutation Method | Sinusoidal FOC (Field-Oriented Control) or advanced trapezoidal with back-EMF prediction | FOC gives better control at low speed, smoother startup, and better torque. |  
+Startup Duty Cycle | Lower (soft start) ramped rapidly | Avoids current spikes, helps overcome initial inertia without overshoot. | 
+Initial Phase Advance | Aggressive (e.g., 15–30° or dynamic) | High Kv motors benefit from earlier commutation to match high back-EMF. | 
+Startup Ramp Time | Short but smooth (e.g., 100–300 ms) | You want to reach commutation-friendly RPM quickly but avoid losing sync. | 
+Timing Advance | High / Dynamic timing | Helps prevent losing sync as motor rapidly generates back-EMF. |
+Current Limit | Tightly controlled, with fast response | To avoid overloading ESC due to low winding resistance. | 
+PWM Frequency | High (e.g., 32 kHz or more) | Helps manage EMI, smooth control, and precise voltage control on low inductance motors. | 
+Startup Boost | Enabled but moderate | To ensure initial rotor movement without jerking or stalling. |
 
 ## Sensor vs. Sensorless
 
