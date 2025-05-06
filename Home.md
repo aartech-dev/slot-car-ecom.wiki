@@ -4,7 +4,7 @@
 
 ### UK 1/32nd Nationals
 
-The UK 1/32nd Nationals were just held in Corby over the May 2nd (2025) weekend. Hard to tell who of the 48 or so entrants were using the Remora in two F1 and sport classes. There was a huge variety of boards ranging from the Latvian, to the Frankie (smooth), to the do-slot and there are SBM boards still being used that I believe (if my eyes were sharp) James Cleave and Gavin Wills are running.
+The UK 1/32nd Nationals were just held in Corby over the May 2nd (2025) weekend. Hard to tell who of the 48 or so entrants were using the Remora in two F1 and sport classes. There was a huge variety of boards ranging from the Latvian, to the Frankie (smooth), to the do-slot and there are SBM boards still being used that I believe (if my eyes were sharp) James Cleave and Gavin Wills were running.
 
 We’ve been lucky to have a close look at most of them and have gained insight. It seems the one you use is the result of a lot of experimentation, how the thing “feels" and personal taste. And, there are some people (Martin Ellis perhaps) that are so good at setting up a car that it could be powered by a rusty nail and a sixpence and he’d still beat 95% of the field. 
 
