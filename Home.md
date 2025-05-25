@@ -16,9 +16,9 @@ We put that experience into  a new single sided board design called the Remora/g
 
 You always find the latest firmware on the [ESCape32 github WiKi releases link](https://github.com/neoxic/ESCape32/releases) if you are looking for them to apply to the board using the WiFi link.
 
-Release 14.2 of the firmware [is this binary file.](https://github.com/neoxic/ESCape32/releases/download/rel14/AART1-rev14.2.bin)
+Release 14.3 of the firmware [is this binary file.](https://github.com/neoxic/ESCape32/releases/download/rel14/AART1-rev14.3.bin)
 
-Release 14.2 of the [bootloader is this file.](https://github.com/neoxic/ESCape32/releases/download/rel14/BOOT3_PA2_AF-rev4.bin)
+Release 14.3 of the [bootloader is this file.](https://github.com/neoxic/ESCape32/releases/download/rel14/BOOT3_PA2_AF-rev4.bin)
 
 ### WiFi Link
 
