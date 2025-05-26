@@ -2,6 +2,12 @@
 
 ## News
 
+### Preventing WiFi Link Failures
+
+We have provided a “clamp” circuit to prevent destroying WiFi links if a motor is attached. The (schematic is in git)[https://github.com/adrianblakey/slot-car-ecom/blob/main/docs/PSUclamp.pdf], and we have made a (very small number to sell.)[https://aart.dev]
+
+*** Do not attempt to update a Remora using the WiFi link if you have a motor attached to the board unless you have a clamp. ***
+
 ### UK 1/32nd Nationals
 
 The UK 1/32nd Nationals were just held in Corby over the May 2nd (2025) weekend. Hard to tell who of the 48 or so entrants were using the Remora in two F1 and sport classes. There was a huge variety of boards ranging from the Latvian, to the Frankie (smooth), to the do-slot and there are SBM boards still being used that I believe (if my eyes were sharp) James Cleave and Gavin Wills were running.
