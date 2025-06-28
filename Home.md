@@ -8,23 +8,13 @@ We have provided a “clamp” circuit to prevent destroying WiFi links if a mot
 
 **Do not attempt to update a Remora using the WiFi link if you have a motor attached to the board unless you have a clamp.**
 
-### UK 1/32nd Nationals
-
-The UK 1/32nd Nationals were just held in Corby over the May 2nd (2025) weekend. Hard to tell who of the 48 or so entrants were using the Remora in two F1 and sport classes. There was a huge variety of boards ranging from the Latvian, to the Frankie (smooth), to the do-slot and there are SBM boards still being used that I believe (if my eyes were sharp) James Cleave and Gavin Wills were running.
-
-We’ve been lucky to have a close look at most of them and have gained insight. It seems the one you use is the result of a lot of experimentation, how the thing “feels" and personal taste. And, there are some people (Martin Ellis perhaps) that are so good at setting up a car that it could be powered by a rusty nail and a sixpence and he’d still beat 95% of the field. 
-
-The Remora 1 was our first attempt at one of these boards, working to some clear requirements and some (mistaken?) beliefs. These forced a couple compromises to the board layout to get a lot of parts into a small space on two sides, at a low cost. There is room for improvement.
-
-We put that experience into  a new single sided board design called the Remora/g 1.0. We are making parts for it after a small redesign to the prototype’s reverse protection circuit. The BSCRA are hopefully converging on using this as a sealed component in a proposed 1/32nd brushless Genesis class. As such, it will not have a WiFi link interface.
-
 ### Link to the Latest Firmware
 
 You always find the latest firmware on the [ESCape32 github WiKi releases link](https://github.com/neoxic/ESCape32/releases) if you are looking for them to apply to the board using the WiFi link.
 
-Release 14.3 of the firmware [is this binary file.](https://github.com/neoxic/ESCape32/releases/download/rel14/AART1-rev14.3.bin)
+Release 14.4 of the firmware [is this binary file.](https://github.com/neoxic/ESCape32/releases/download/rel14/AART1-rev14.4.bin)
 
-Release 14.3 of the [bootloader is this file.](https://github.com/neoxic/ESCape32/releases/download/rel14/BOOT3_PA2_AF-rev4.bin)
+Release 14.4 of the [bootloader is this file.](https://github.com/neoxic/ESCape32/releases/download/rel14/BOOT3_PA2_AF-rev4.bin)
 
 ### WiFi Link
 
