@@ -4,7 +4,7 @@
 
 ### Preventing WiFi Link Failures
 
-We have provided a “clamp” circuit to prevent destroying WiFi links if a motor is attached. The [schematic is in git](https://github.com/adrianblakey/slot-car-ecom/blob/main/docs/PSUclamp.pdf), and we have made a [very small number to sell.](https://aart.dev)
+We have provided a “clamp” circuit to prevent destroying WiFi links if a motor is attached. The [schematic is in git](https://github.com/adrianblakey/slot-car-ecom/blob/main/docs/PSUclamp.pdf), and we have made a [very small number to sell.](https://aart.dev) There is now a [KiCad design to make one in git.](https://github.com/adrianblakey/slot-car-ecom/tree/main/OVclampKiCad)
 
 **Do not attempt to update a Remora using the WiFi link if you have a motor attached to the board unless you have a clamp.**
 
