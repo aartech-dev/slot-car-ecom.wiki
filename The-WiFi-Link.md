@@ -6,7 +6,7 @@ The simple fixes are:
 
   1. Disable the complementary PWM to allow the motor to coast when it's stopped - but this is probably not a desirable permanent setting and it’s a catch 22, you need to attach and save the setting first.  
   1. Disconnect the motor from the board.   
-  1. Put a “clamp” on the power supplied to the board. We have designed a simple clamp circuit, we have only a couple left for sale on https://aart.dev The KiCad files to make one are here ….  
+  1. Put a “clamp” on the power supplied to the board. We have designed a simple clamp circuit, we have only a couple left for sale on https://aart.dev The [KiCad files to make one are in github](https://github.com/adrianblakey/slot-car-ecom/tree/main/OVclampKiCad). 
 
 # The Device 
 
