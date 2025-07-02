@@ -20,7 +20,7 @@ Release 14.4 of the [bootloader is this file.](https://github.com/neoxic/ESCape3
 
 We’ve experienced issues with the WiFi Link that have resulted in serious damage to the connecting cable and the WiFi link itself.
 
-We will shortly publish a clamp circuit that will prevent the issue from happening. In the meantime ...
+We have published a clamp circuit that will prevent the issue from happening. In the meantime ...
 
 If you have a motor attached to the Remora board when making changes to it with the WiFi Link - BE VERY CAREFUL. To be perfectly safe - disconnect the motor from the board.
 
