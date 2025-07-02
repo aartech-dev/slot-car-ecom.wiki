@@ -1,6 +1,6 @@
 # The Board Design Files
 
-In this github repo you'll find the complete set of KiCad 7 files for the design in the [directory AART11](https://github.com/adrianblakey/slot-car-ecom/tree/main/AART11). We chose KiCad because it's freely available and there's plenty of information to describe how to use it.
+In this github repo you'll find the complete set of KiCad 9 files for the design in the [directory AART11](https://github.com/adrianblakey/slot-car-ecom/tree/main/AART11). We chose KiCad because it's freely available and there's plenty of information to describe how to use it.
 
 If you so wish you can modify the design and create your own variation. If you choose to do that we'd like to know about it. Alternatively, if you have issues with the design please file an issue on github and we'll try to address it for you.
 
