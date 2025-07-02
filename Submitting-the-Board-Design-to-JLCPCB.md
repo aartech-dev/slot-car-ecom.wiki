@@ -45,7 +45,7 @@ If you choose to have JLCPCB to panelize them you'll need to separate them along
 
 ![Gerber upload](https://raw.githubusercontent.com/wiki/adrianblakey/slot-car-ecom/images/jlcpcb0.png)
 
-On a successful upload JLCPCB will detect the board dimensions and that it's a 4 layer board and you see something like this -
+On a successful upload JLCPCB will detect the board dimensions and that it's a 4 layer board. Accept the FR-4 default and enter your order quantity (75 in the example) and you'll see something like this -
 
 ![Successful upload](https://raw.githubusercontent.com/wiki/adrianblakey/slot-car-ecom/images/jlcpcb1.png)
 
