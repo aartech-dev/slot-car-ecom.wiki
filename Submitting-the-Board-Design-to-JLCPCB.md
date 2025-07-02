@@ -41,9 +41,11 @@ If you choose to have JLCPCB to panelize them you'll need to separate them along
 
   1. Clone the git repo. onto you computer. Or just use the github UI to download copies of the Gerbers/bom/placement files.  
   1. Use a browser to open the [JLCPCB order page](https://cart.jlcpcb.com/quote?spm=Jlcpcb.Homepage.1006)  
-  1. Upload the Gerbers file from your computer. 
+  1. Upload the Gerbers file from your computer by clicking on "^ Add Gerber file". 
 
 ![Gerber upload](https://raw.githubusercontent.com/wiki/adrianblakey/slot-car-ecom/images/jlcpcb0.png)
+
+![Gerber upload](https://raw.githubusercontent.com/wiki/adrianblakey/slot-car-ecom/images/jlcpcb1.png)
 
 ![Advanced options](https://github.com/adrianblakey/slot-car-ecom/blob/main/images/jlcpcb-advanced-options.png)
 
