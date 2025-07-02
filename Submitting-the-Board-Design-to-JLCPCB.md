@@ -57,7 +57,11 @@ Edit the high specification options.  Higher weight copper will cost more and ha
 
 ![PCB High Specification](https://raw.githubusercontent.com/wiki/adrianblakey/slot-car-ecom/images/jlcpcb3.png)
 
+In here you'll want to annotate the Via options. Note: there is also an option to ask JLCPCB to flash the boards for you too - we are in the process of experimenting with this ...
+
 ![PCB High Specification](https://raw.githubusercontent.com/wiki/adrianblakey/slot-car-ecom/images/jlcpcb4.png)
+
+![Advanced options](https://raw.githubusercontent.com/wiki/adrianblakey/slot-car-ecom/images/jlcpcb4.png)
 
 ![Advanced options](https://github.com/adrianblakey/slot-car-ecom/blob/main/images/jlcpcb-advanced-options.png)
 
