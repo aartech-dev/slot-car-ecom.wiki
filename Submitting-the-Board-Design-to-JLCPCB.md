@@ -49,7 +49,7 @@ On a successful upload JLCPCB will detect the board dimensions and that it's a 4
 
 ![Successful upload](https://raw.githubusercontent.com/wiki/adrianblakey/slot-car-ecom/images/jlcpcb1.png)
 
-Edit the PCB specification to suit, and see how the price changes. The default values usually result in the best price. We have noticed that JLCPCB pricing is very dynamic and you might expect to see differences from order to order. So it's a good idea to experiment. You can change these to make large or marginal changes to the cost. In this example we've chosen a .6mm blue board board with ENIG surface finish (gold) 
+Edit the PCB specification to suit, and see how the price changes. The default values usually result in the best price. We have noticed that JLCPCB pricing is very dynamic and you might expect to see differences from order to order. So it's a good idea to experiment. You can change these to make large or marginal changes to the cost. In this example we've chosen the option to have JLCPCB supply the boards separated from the panel and a .6mm blue board board with ENIG surface finish (gold) 
 
 ![PCB Specification](https://raw.githubusercontent.com/wiki/adrianblakey/slot-car-ecom/images/jlcpcb2.png)
 
@@ -57,11 +57,13 @@ Edit the high specification options.  Higher weight copper will cost more and ha
 
 ![PCB High Specification](https://raw.githubusercontent.com/wiki/adrianblakey/slot-car-ecom/images/jlcpcb3.png)
 
-In here you'll want to annotate the Via options. Note: there is also an option to ask JLCPCB to flash the boards for you too - we are in the process of experimenting with this ...
-
-![PCB High Specification](https://raw.githubusercontent.com/wiki/adrianblakey/slot-car-ecom/images/jlcpcb4.png)
+In here you'll want to annotate the Via options. Note: there is also an option to ask JLCPCB to flash the boards for you too - we are in the process of experimenting with this ... Accept the terms and hit confirm. You are now done with the board.
 
 ![Advanced options](https://raw.githubusercontent.com/wiki/adrianblakey/slot-car-ecom/images/jlcpcb4.png)
+
+![Advanced options](https://raw.githubusercontent.com/wiki/adrianblakey/slot-car-ecom/images/jlcpcb5.png)
+
+
 
 ![Advanced options](https://github.com/adrianblakey/slot-car-ecom/blob/main/images/jlcpcb-advanced-options.png)
 
