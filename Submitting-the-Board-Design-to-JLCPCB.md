@@ -49,7 +49,11 @@ On a successful upload JLCPCB will detect the board dimensions and that it's a 4
 
 ![Successful upload](https://raw.githubusercontent.com/wiki/adrianblakey/slot-car-ecom/images/jlcpcb1.png)
 
-![Successful upload](https://raw.githubusercontent.com/wiki/adrianblakey/slot-car-ecom/images/jlcpcb2.png)
+Edit the PCB specification to suit, and see how the price changes. The default values usually result in the best price. We have noticed that JLCPCB pricing is very dynamic and you might expect to see differences from order to order. So it's a good idea to experiment. You can change these to make large or marginal changes to the cost. In this example we've chosen a .6mm blue board board with ENIG surface finish (gold) 
+
+![PCB Specification](https://raw.githubusercontent.com/wiki/adrianblakey/slot-car-ecom/images/jlcpcb2.png)
+
+![PCB Specification](https://raw.githubusercontent.com/wiki/adrianblakey/slot-car-ecom/images/jlcpcb3.png)
 
 ![Advanced options](https://github.com/adrianblakey/slot-car-ecom/blob/main/images/jlcpcb-advanced-options.png)
 
