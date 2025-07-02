@@ -23,8 +23,6 @@ The process to generate the files in "production" was as follows:
 
 Note: There are a couple of defects in this plugin that incorrectly swaps the columns around in the placement and bom files. The corrected files are checked in to repo. in the "production" directory. Note: this defect might be a result of not setting up the plugin correctly - if you know how to fix it - submit a defect and tell us how.
 
-Note: If you run the design through the pcb design rules checker it might give warning messages. These are generally caused by parts overlapping each other. I was always told "a warning is an error" - and needs to be addressed. Despite this advice you may ignore them. We are in the process of addressing them and will provide an update to the design files.
-
 There are 2 types of vias used in the pcb design. They differ in size to differentiate one type from the other. We asked JLCPCB about this before submitting the design because their order input only allows you to specify one type of via. 
 
 The solution to this is to annotate the order in the PCB remarks field with something like this: "0.3mm via holes are standard through-hole vias, namely: "Via Covering" Tented.
