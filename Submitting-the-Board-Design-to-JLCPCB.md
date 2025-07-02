@@ -36,7 +36,11 @@ You might also want to "panelize" the boards you order so that they are manufact
 
 If you choose to have JLCPCB to panelize them you'll need to separate them along the "V-cut" - they can be broken apart if you're careful and perhaps after running a very sharp (tungsten) knife blade along the cut.
 
-JLCPCB pages 
+# JLCPCB Ordering Process
+
+  1. Clone the git repo. onto you computer. Or just use the github UI to download copies of the Gerbers/bom/placement files.  
+  1. Use a browser to open the [JLCPCB order page](https://cart.jlcpcb.com/quote?spm=Jlcpcb.Homepage.1006)  
+  1. Upload the Gerbers file from your computer. 
 
 ![Advanced options](https://github.com/adrianblakey/slot-car-ecom/blob/main/images/jlcpcb-advanced-options.png)
 
