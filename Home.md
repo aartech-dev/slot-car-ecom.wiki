@@ -32,17 +32,9 @@ If you can’t or don’t want to disconnect the motor and a temporary fix is to
 
 Note: it might be possible to reflash the firmware with the motor attached and not cause this issue - but it’s an expensive experiment.
 
-### Motor Testing
-
-We've started testing motors to gain some better insight into how to best control them. This has involved making some testing equipment including: a power supply, a synthetic load, a current sensor, and a speed sensor. We've noticed a couple of effects and that has changed the suggested settings which have been updated. We hope to publish more information as this work progresses.
-
 ### Firmware Update
 
 [ESCape32 Rev 14 has been released](https://github.com/neoxic/ESCape32/releases) It would be sensible to apply it. We've been using it and it works fine.
-
-### Mea Culpa
-
-I'd like to humbly apologize for making a huge mistake. The checked-in KiCad files for the Remora1.2 had an error in them that in effect did not change the fets from the original ones to the newer ones. A error was corrected several days ago with an update. The files had the manufacturers part number updated but not the JLCPCB part number.
 
 ### Braking with Power Off
 
@@ -69,13 +61,13 @@ Stopping the car “hard" on a track call might be more of a disadvantage than n
 
 ### Remora 1.2
 
-We just checked in an update to the KiCad files in the AART11. This replaces FETs Q4 and Q5-Q10 which were respectively an AlphaOmega AON7418 for reverse polarity protection, and the AllPower AP90N03Q for the phase FETs, with a Jiangsu JMSL0302AU. 
+The 1.2 release has different fets from the 1.0 and the (unreleased design) 1.1. This replaces FETs Q4 and Q5-Q10 which were respectively an AlphaOmega AON7418 for reverse polarity protection, and the AllPower AP90N03Q for the phase FETs, with a Jiangsu JMSL0302AU. 
 
 These have a superior operating characteristics to the previously used parts while having a similar footprint at a reasonable price.
 
-We have successfully tested a Remora 1.1 with the Toshiba TPN1R603PL, which has different pads and required a subtle change to the board. This part also carries a premium price which is hard to justify. The JMSL0302AU has very similar specs to the Toshiba at a much more reasonable price.
+We successfully tested a Remora 1.1 with the Toshiba TPN1R603PL, which has different pads and required a subtle change to the board. This part also carries a premium price which is hard to justify. The JMSL0302AU has very similar specs to the Toshiba at a much more reasonable price.
 
-An order was placed with JLCPCB for several boards that was delivered and tested, we also made these as .8mm boards.
+We tested this change with .8mm boards.
 
 ### Fet Comparison
 
@@ -91,7 +83,7 @@ We base our parts selection on cost/performance. You can see from the above that
 
 ### About the MidAmerica board
 
-The board is very similar to the Remora1 we produced. It runs the same firmware that can be updated using the WiFi link. It has the same parts as the Remora1 and is fabricated from the same design files that are distributed here. It only differs in perhaps 3 ways, namely:
+This board is very similar to the Remora1 we produced. It runs the same firmware that can be updated using the WiFi link. It has the same parts as the Remora1 and is fabricated from the same design files that are distributed here. It only differs in perhaps 3 ways, namely:
 
 1. The pads are gold :-).  
 1. The board is slightly thicker. (our first Remora 1.0's were 1mm, we made the 1.2 with .8mm thick boards).  
