@@ -1,5 +1,3 @@
-0# The Board Design Files
-
 You'll find the complete set of KiCad 9 files for the Remora1 design in the [directory AART11](https://github.com/adrianblakey/slot-car-ecom/tree/main/AART11). We chose KiCad because it's freely available and there's plenty of information to describe how to use it.
 
 You can modify the design and create your own variation. If you choose to do that we'd like to know about it. Alternatively, if you have issues with the design please file an issue on github and we'll try to address it for you.
