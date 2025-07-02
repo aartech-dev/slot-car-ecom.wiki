@@ -53,7 +53,11 @@ Edit the PCB specification to suit, and see how the price changes. The default v
 
 ![PCB Specification](https://raw.githubusercontent.com/wiki/adrianblakey/slot-car-ecom/images/jlcpcb2.png)
 
-![PCB Specification](https://raw.githubusercontent.com/wiki/adrianblakey/slot-car-ecom/images/jlcpcb3.png)
+Edit the high specification options.  Higher weight copper will cost more and have the benefit of (very marginal) lower on-board resistances. We've check "confirm production".
+
+![PCB High Specification](https://raw.githubusercontent.com/wiki/adrianblakey/slot-car-ecom/images/jlcpcb3.png)
+
+![PCB High Specification](https://raw.githubusercontent.com/wiki/adrianblakey/slot-car-ecom/images/jlcpcb4.png)
 
 ![Advanced options](https://github.com/adrianblakey/slot-car-ecom/blob/main/images/jlcpcb-advanced-options.png)
 
