@@ -71,7 +71,9 @@ If they have a parts shortage that's listed here you'll need to separately order
 
 ![Advanced options](https://raw.githubusercontent.com/wiki/adrianblakey/slot-car-ecom/images/jlcpcb6.png)
 
+![Advanced options](https://raw.githubusercontent.com/wiki/adrianblakey/slot-car-ecom/images/jlcpcb7.png)
 
+<!--
 ![Advanced options](https://github.com/adrianblakey/slot-car-ecom/blob/main/images/jlcpcb-advanced-options.png)
 
 ![Assembly options](https://github.com/adrianblakey/slot-car-ecom/blob/main/images/jlcpcb-assembly.png)
@@ -83,3 +85,4 @@ If they have a parts shortage that's listed here you'll need to separately order
 ![PCB Type](https://github.com/adrianblakey/slot-car-ecom/blob/main/images/jlcpcb-pcb-type.png)
 
 ![Size Requirement](https://github.com/adrianblakey/slot-car-ecom/blob/main/images/jlcpcb-size-requirement.png)
+-->
