@@ -4,12 +4,11 @@ You can modify the design and create your own variation. If you choose to do tha
 
 It's simple to send this automated design to the JLCPCB to get the boards manufactured. Everything you need to do that is in the "production" directory. This directory is output by the KiCad ["Fabrication Toolkit"](https://github.com/bennymeg/Fabrication-Toolkit) plugin that can be added to your KiCad install. 
 
-The directory contains three files which are important, namely:
+The directory contains three files which are needed by JLCPCB (or any fabricator) to make the boards, namely:
 
-  - [AART11.zip](https://github.com/adrianblakey/slot-car-ecom/blob/main/AART11/production/AART11.zip) - the gerber file  
-  - [bom.csv](https://github.com/adrianblakey/slot-car-ecom/blob/main/AART11/production/bom.csv)  
-  - [positions.csv](https://github.com/adrianblakey/slot-car-ecom/blob/main/AART11/production/positions.csv)  
-
+  - [AART11.zip](https://github.com/adrianblakey/slot-car-ecom/blob/main/AART11/production/AART11.zip) - the Gerber file to make the board  
+  - [bom.csv](https://github.com/adrianblakey/slot-car-ecom/blob/main/AART11/production/bom.csv) - bill of materials (parts list)    
+  - [positions.csv](https://github.com/adrianblakey/slot-car-ecom/blob/main/AART11/production/positions.csv) - where to place the parts  
 
 The process to generate the files in "production" was as follows: 
 
@@ -20,6 +19,8 @@ The process to generate the files in "production" was as follows:
   - Click on the project file to open them in KiCad. 
   - Open the pcb editor.
   - Use the Fabrication Toolkit icon to generate the Gerber, bill of materials (bom) and placement files.
+  - Verify the csv files are created according to [JLCPCB's requirements](https://jlcpcb.com/help/article/bill-of-materials-for-pcb-assembly) and edit accordingly using a spreadsheet program.  
+  - Use KiCad to open the Gerbers file and check the output.
 
 Note: There are a couple of defects in this plugin that incorrectly swaps the columns around in the placement and bom files. The corrected files are checked in to repo. in the "production" directory. Note: this defect might be a result of not setting up the plugin correctly - if you know how to fix it - submit a defect and tell us how.
 
