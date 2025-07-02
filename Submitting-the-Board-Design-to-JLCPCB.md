@@ -65,7 +65,9 @@ Now go on to the assembly instructions. **Make sure you check both sides.**
 
 ![Assembly options](https://raw.githubusercontent.com/wiki/adrianblakey/slot-car-ecom/images/jlcpcb5.png)
 
-Upload the bom and positions files.
+Upload the bom and positions files. If JLCPCB have the parts in stock you'll see something like this. Are parts selections are quite popular and generally this list will always be complete.
+
+If they have a parts shortage that's listed here you'll need to separately order and inventory your own parts supply. Follow the links in JLCPCB to locate and order and buy the missing parts and wait until you have them in your inventory before restarting this order. On the very rare occasion they no longer supply one of our parts you'll need to specify an alternative part - if this is an issue please get in touch with us and we'll help.
 
 ![Advanced options](https://raw.githubusercontent.com/wiki/adrianblakey/slot-car-ecom/images/jlcpcb6.png)
 
