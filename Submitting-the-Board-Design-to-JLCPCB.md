@@ -45,7 +45,7 @@ If you choose to have JLCPCB to panelize them you'll need to separate them along
 
 ![Gerber upload](https://raw.githubusercontent.com/wiki/adrianblakey/slot-car-ecom/images/jlcpcb0.png)
 
-On a successful upload JLCPCB will detect the board dimensions and that it's a 4 layer board. Accept the FR-4 default and enter your order quantity (75 in the example) and you'll see something like this -
+On a successful upload JLCPCB will detect the board dimensions and that it's a 4 layer board. Accept the FR-4 default and enter your order quantity (75 in the example - you might want to start with a very small quantity say 5, and accept most of the defaults the first time you do this to minimize any risk you got it wrong ...) and you'll see something like this -
 
 ![Successful upload](https://raw.githubusercontent.com/wiki/adrianblakey/slot-car-ecom/images/jlcpcb1.png)
 
@@ -71,7 +71,15 @@ If they have a parts shortage that's listed here you'll need to separately order
 
 ![Advanced options](https://raw.githubusercontent.com/wiki/adrianblakey/slot-car-ecom/images/jlcpcb6.png)
 
+Accept and agree and you'll get a confirmation page.
+
 ![Advanced options](https://raw.githubusercontent.com/wiki/adrianblakey/slot-car-ecom/images/jlcpcb7.png)
+
+Go through the ordering process and by providing payment details (and any coupon they might have offered you). Play around with the shipping options to optimize the cost of shipping. It's possible to save quite a lot by choosing a slower delivery service.
+
+Note: Be prepared to pay both duty and local taxes (sales tax in the US, VAT in the UK) to the delivery service when the boards arrive. (I want to rant here about these charges - but ...)
+
+Once they arrive you'll need to flash some firmware onto them - unless JLCPCB have done it for you.
 
 <!--
 ![Advanced options](https://github.com/adrianblakey/slot-car-ecom/blob/main/images/jlcpcb-advanced-options.png)
