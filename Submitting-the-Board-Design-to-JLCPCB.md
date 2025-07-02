@@ -45,7 +45,11 @@ If you choose to have JLCPCB to panelize them you'll need to separate them along
 
 ![Gerber upload](https://raw.githubusercontent.com/wiki/adrianblakey/slot-car-ecom/images/jlcpcb0.png)
 
-![Gerber upload](https://raw.githubusercontent.com/wiki/adrianblakey/slot-car-ecom/images/jlcpcb1.png)
+On a successful upload JLCPCB will detect the board dimensions and that it's a 4 layer board and you see something like this -
+
+![Successful upload](https://raw.githubusercontent.com/wiki/adrianblakey/slot-car-ecom/images/jlcpcb1.png)
+
+![Successful upload](https://raw.githubusercontent.com/wiki/adrianblakey/slot-car-ecom/images/jlcpcb2.png)
 
 ![Advanced options](https://github.com/adrianblakey/slot-car-ecom/blob/main/images/jlcpcb-advanced-options.png)
 
