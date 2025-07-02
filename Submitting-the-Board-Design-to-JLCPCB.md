@@ -43,7 +43,7 @@ If you choose to have JLCPCB to panelize them you'll need to separate them along
   1. Use a browser to open the [JLCPCB order page](https://cart.jlcpcb.com/quote?spm=Jlcpcb.Homepage.1006)  
   1. Upload the Gerbers file from your computer. 
 
-![Gerber upload](wiki/images/jlcpcb0.png)
+![Gerber upload](https://raw.githubusercontent.com/wiki/adrianblakey/slot-car-ecom/images/jlcpcb0.png)
 
 ![Advanced options](https://github.com/adrianblakey/slot-car-ecom/blob/main/images/jlcpcb-advanced-options.png)
 
