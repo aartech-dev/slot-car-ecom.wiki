@@ -61,8 +61,13 @@ In here you'll want to annotate the Via options. Note: there is also an option t
 
 ![Advanced options](https://raw.githubusercontent.com/wiki/adrianblakey/slot-car-ecom/images/jlcpcb4.png)
 
-![Advanced options](https://raw.githubusercontent.com/wiki/adrianblakey/slot-car-ecom/images/jlcpcb5.png)
+Now go on to the assembly instructions. **Make sure you check both sides.**
 
+![Assembly options](https://raw.githubusercontent.com/wiki/adrianblakey/slot-car-ecom/images/jlcpcb5.png)
+
+Upload the bom and positions files.
+
+![Advanced options](https://raw.githubusercontent.com/wiki/adrianblakey/slot-car-ecom/images/jlcpcb6.png)
 
 
 ![Advanced options](https://github.com/adrianblakey/slot-car-ecom/blob/main/images/jlcpcb-advanced-options.png)
