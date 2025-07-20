@@ -28,6 +28,8 @@
 
 [Starting Low Impedance, High Kv Motors](https://github.com/adrianblakey/slot-car-ecom/wiki/ChatGPT-and-Startup)
 
+[Making a WiFi Link](https://github.com/adrianblakey/slot-car-ecom/wiki/How-to-Make-Your-Own-WiFi-Link)
+
 [The WiFI Link](https://github.com/adrianblakey/slot-car-ecom/wiki/The-WiFi-Link)
 
 [Board Connectors](https://github.com/adrianblakey/slot-car-ecom/wiki/Connectors)
