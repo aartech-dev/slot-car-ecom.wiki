@@ -31,7 +31,7 @@ On a Mac, use the esptool python program to flash it. Detect the correct USB por
   
 From a terminal window run something like this (substitute your device identifier e.g. usbmodem010).
  
-    esptool.py -p /dev/cu.usbmodem01 write_flash 0x00000 ESCape32-WiFi-Link-1.4-ESP32-S2.bin
+    esptool.py -p /dev/cu.usbmodem01 write_flash 0x00000 ESCape32-WiFi-Link-1.5-ESP32-S2.bin
 
 
 ## Windows
