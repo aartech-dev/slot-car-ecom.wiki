@@ -25,7 +25,7 @@ Do this by creating an account on [JLCPCB](https://jlcpcb.com), then create an o
 
 ## Buy Some JST Connector Cables
 
-[See this.]{https://github.com/adrianblakey/slot-car-ecom/wiki/The-Connector-Cable)
+[See this.](https://github.com/adrianblakey/slot-car-ecom/wiki/The-Connector-Cable)
 
 ## Optionally - Make Containers
 
