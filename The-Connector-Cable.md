@@ -1,4 +1,4 @@
-The WiFi Link is connected to the Remora1 by means of a connector cable.
+The WiFi Link is connected to the Remora1 by means of a very small JST connector cable.
 
 The connector system is by JST and is the XSR series. Obtain the cable assembly either [from us](https://aart.dev) or, from these suppliers in the UK:
 
