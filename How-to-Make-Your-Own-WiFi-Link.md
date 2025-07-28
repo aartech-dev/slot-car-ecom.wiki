@@ -49,6 +49,8 @@ You need to solder a couple of the headers onto the boards in the outer rows (th
 
 Put the shorter protruding ends of header pins into the corresponding holes in the boards. The little WiFi link socket on the adapter faces outwards in the same direction as the USB-C socket on the board. 
 
+Carefully, with a small, well-wetted soldering iron, put a tiny bit of solder on the header pin protruding through the board. Make sure you don’t fry the board or solder pins together.
+
 ## Final Assembly
 
 Plug the JST cable into the little socket on the adapter board.
