@@ -25,6 +25,13 @@ Do this by creating an account on [JLCPCB](https://jlcpcb.com), then create an o
 
 ## Buy Some JST Connector Cables
 
+[See this.]{https://github.com/adrianblakey/slot-car-ecom/wiki/The-Connector-Cable)
+
+## Optionally - Make Containers
+
+If you’d like to put your WiFi link in a little box the [files to make one are in github.](https://github.com/adrianblakey/slot-car-ecom/tree/main/WiFi-Link-Encl)
+
+You can upload these to JLCPCB to get them made, or if you or a friend have a 3D printer you can DIY.
 
 ## Computer Set Up
 
@@ -41,3 +48,11 @@ The ESP32 S2 will arrive in a little electrostatic packet with 4 header pins.
 You need to solder a couple of the headers onto the boards in the outer rows (the inner rows aren’t used). The easiest way to do this is take a header and insert it into the outer row of sockets in the adapter on each side. The ends are longer than the adapter sockets, you can cut them or break them off (be careful) to the same length, or just leave them long.
 
 Put the shorter protruding ends of header pins into the corresponding holes in the boards. The little WiFi link socket on the adapter faces outwards in the same direction as the USB-C socket on the board. 
+
+## Final Assembly
+
+Plug the JST cable into the little socket on the adapter board.
+
+Put the assembly into a box.
+
+Test it by plugging the cable into a socket on a Remora, and applying say 7V to the Remora.
