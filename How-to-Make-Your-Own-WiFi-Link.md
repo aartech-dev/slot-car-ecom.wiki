@@ -2,7 +2,7 @@ This describes how to make your own WiFi Link. There are several steps to do thi
 
 You’ll need the following resources:
 
-  - A credit card to buy some parts from AliExpress and JLCPCB.  
+  - A credit card to buy some parts from AliExpress, JLCPCB and Farnell. 
   - A computer with a USB port. 
   - A USB cable for your computer with a USB-C end on it.  
   - A soldering iron and some solder.  
@@ -23,11 +23,21 @@ Do this by creating an account on [JLCPCB](https://jlcpcb.com), then create an o
  - Complete the order by shopping for shipping options, and pay.  
  - It’ll take a couple of weeks for them to arrive.  
 
+## Buy Some JST Connector Cables
+
+
 ## Computer Set Up
 
 Once you receive the ESP32 S2 boards you need to flash them. To do that you’ll need a computer with a USB port.
 
 You can flash the boards on a machine running either Windows, MacOS or Linux.
 
-Download the lastest [firmware from ESCape32.](https://github.com/neoxic/ESCape32-WiFi-Link/releases/download/1.5/ESCape32-WiFi-Link-1.5-ESP32-S2.bin)
+Download the lastest [firmware from ESCape32.](https://github.com/neoxic/ESCape32-WiFi-Link/releases/download/1.5/ESCape32-WiFi-Link-1.5-ESP32-S2.bin) and follow [our flashing instructions.](https://github.com/adrianblakey/slot-car-ecom/wiki/Flashing-the-WiFi-Link)
 
+## Solder the Headers on the ESP32 S2
+
+The ESP32 S2 will arrive in a little electrostatic packet with 4 header pins. 
+
+You need to solder a couple of the headers onto the boards in the outer rows (the inner rows aren’t used). The easiest way to do this is take a header and insert it into the outer row of sockets in the adapter on each side. The ends are longer than the adapter sockets, you can cut them or break them off (be careful) to the same length, or just leave them long.
+
+Put the shorter protruding ends of header pins into the corresponding holes in the boards. The little WiFi link socket on the adapter faces outwards in the same direction as the USB-C socket on the board. 
