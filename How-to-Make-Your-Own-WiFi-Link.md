@@ -18,7 +18,7 @@ Place an order with JLCPCB for a similar number of Adapters. The minimum order q
 Do this by creating an account on [JLCPCB](https://jlcpcb.com), then create an order for the part. The files you need to do that are [checked in to github](https://github.com/adrianblakey/slot-car-ecom/tree/main/KiCad_ESP32Mini_interface/production)
 
  - Upload the [gerber zip file](https://github.com/adrianblakey/slot-car-ecom/blob/main/KiCad_ESP32Mini_interface/production/KiCad_ESP32Mini_interface.zip) first. Then select the defaults to get the board made - choose the cheapest options.  
- - Move on to assembly. It’s a simple single sided board. Upload the [bill of materials file](https://github.com/adrianblakey/slot-car-ecom/blob/main/KiCad_ESP32Mini_interface/production/bom.csv) and the (positions file)[https://github.com/adrianblakey/slot-car-ecom/blob/main/KiCad_ESP32Mini_interface/production/positions.csv]. 
+ - Move on to assembly. It’s a simple single sided board. Upload the [bill of materials file](https://github.com/adrianblakey/slot-car-ecom/blob/main/KiCad_ESP32Mini_interface/production/bom.csv) and the [positions file](https://github.com/adrianblakey/slot-car-ecom/blob/main/KiCad_ESP32Mini_interface/production/positions.csv). 
  - You might get lucky and get some discount coupons to lower the price.  
  - Complete the order by shopping for shipping options, and pay.  
  - It’ll take a couple of weeks for them to arrive.  
