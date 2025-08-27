@@ -9,7 +9,7 @@ You’ll need the following resources:
 
 ## Obtain an ESP32 S2 single board computer
 
-Do a search on Google to find a source for them - they’re available from [Amazon](https://www.amazon.co.uk/s?k=esp32+S2) and [AliExpress](https://www.aliexpress.com/w/wholesale-esp32-s2.html?spm=a2g0o.productlist.search.0). Do price comparisons to find the best price, and order as many a you need.
+Do a search on Google to find a source for them - they’re available from [Amazon](https://www.amazon.co.uk/s?k=esp32+S2) and [AliExpress](https://www.aliexpress.com/w/wholesale-esp32-s2.html?spm=a2g0o.productlist.search.0). Do price comparisons to find the best price, and order as many a you need. Note: AliExpress seems to restrict you to making a maximum one time purchase of 20 boards.
 
 ## Order Adapters from JLCPCB
 
@@ -23,15 +23,15 @@ Do this by creating an account on [JLCPCB](https://jlcpcb.com), then create an o
  - Complete the order by shopping for shipping options, and pay.  
  - It’ll take a couple of weeks for them to arrive.  
 
-## Buy Some JST Connector Cables
+## Buy JST Connector Cables
 
 [See this.](https://github.com/adrianblakey/slot-car-ecom/wiki/The-Connector-Cable)
 
 ## Optionally - Make Containers
 
-If you’d like to put your WiFi link in a little box the [files to make one are in github.](https://github.com/adrianblakey/slot-car-ecom/tree/main/WiFi-Link-Encl)
+If you’d like to put your WiFi link in a little box the [lid and box cad files are in github.](https://github.com/adrianblakey/slot-car-ecom/tree/main/WiFi-Link-Encl)
 
-You can upload these to JLCPCB to get them made, or if you or a friend have a 3D printer you can DIY.
+Upload these to [JLCPCB](https://jlc3dp.com/) to get them made, or if you or a friend have a 3D printer you can DIY.
 
 ## Computer Set Up
 
@@ -49,12 +49,12 @@ You need to solder a couple of the headers onto the boards in the outer rows (th
 
 Put the shorter protruding ends of header pins into the corresponding holes in the boards. The little WiFi link socket on the adapter faces outwards in the same direction as the USB-C socket on the board. 
 
-Carefully, with a small, well-wetted soldering iron, put a tiny bit of solder on the header pin protruding through the board. Make sure you don’t fry the board or solder pins together.
+Carefully, with a small, well-wetted soldering iron, put a tiny bit of solder on the header pin protruding through the board. Make sure you don’t fry the board or solder pins together. You could use a drop of liquid electical flux to make this easier.
 
 ## Final Assembly
 
-Plug the JST cable into the little socket on the adapter board.
+Plug the JST cable into the little JST socket on the adapter board.
 
 Put the assembly into a box.
 
-Test it by plugging the cable into a socket on a Remora, and applying say 7V to the Remora.
+Test it by plugging the cable into a socket on a Remora, and applying say 7V to the Remora. It’s best if a motor is not attached to the board.
