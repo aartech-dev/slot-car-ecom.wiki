@@ -9,8 +9,8 @@ procedure to discover the position of the rotor.
 To avoid excessive current while this initial alignment and rotation is
 carried out pulse width modulation (PWM) is in action to control the power applied to the motor.
 
-We would normally set duty_min and duty_max to 100% so once the initial
-alignment and rotation is complete PWM is no longer present.
+We set duty_min and duty_max to 100% and instruct the firmware to turn off PWM entirely once the initial
+alignment and rotation is complete and PWM is no longer present.
 
 The motors we are using have a very low inductance, meaning that when PWM
 is applied the current is not a nice smooth waveform and it has high current
