@@ -12,6 +12,8 @@
 
 [Naming](https://github.com/adrianblakey/slot-car-ecom/wiki/Naming)
 
+[Calculating Kv](https://github.com/adrianblakey/slot-car-ecom/wiki/Calculating-a-Motor%E2%80%99s-Actual-Kv-Using-Values-Displayed-by-the-WiFi-Link)
+
 [Github Repo Organization](https://github.com/adrianblakey/slot-car-ecom/wiki/Github-Repo-Organization)
 
 [Suggested Settings](https://github.com/adrianblakey/slot-car-ecom/wiki/Suggested-Settings)
