@@ -22,7 +22,6 @@ K<sub>v</sub> (Velocity Constant): This is a measure of how many revolutions per
 
 Therefore if you have a 4,500 K<sub>v</sub> motor you should expect it to turn at 4,500 RPM when you apply 1V, and 9,000 RPM when you apply 2V etc ...
 
-
 # Calculating the Motor’s K<sub>v</sub>
 
 To calculate the motor’s K<sub >v</sub> when you know the eRPM and voltage that is displayed by the WiFi Link. If you look at the [WiFI Link page](https://github.com/neoxic/ESCape32/wiki/WiFiLink) these values are displyed at the bottom left on the first tab.
@@ -30,6 +29,10 @@ To calculate the motor’s K<sub >v</sub> when you know the eRPM and voltage tha
 Using the number of pole pairs, convert the eRPM to RPM, e.g. for a 12 magnet motor with an eRPM of 12120 
 
 RPM = 12120/6 = 2,020 (RPM = eRPM/pp)
+
+Then calculate the K<sub>v</sub> as:
+
+ K<sub>v</sub> = RPM/Volts e.g. so if eRPM is 12120 and the voltage is 2.2V then 12120/6*2.2 = 4,444 K<sub>v</sub>
 
 ​  
 
