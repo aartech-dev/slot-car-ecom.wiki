@@ -10,7 +10,7 @@ When it's finished downloading launch it from the Microsoft App Store App. to op
 
 Get the latest sources by typing:  
 
-     git clone git clone https://github.com/neoxic/ESCape32.git   
+     git clone https://github.com/neoxic/ESCape32.git   
 
 Then use pacman, the package installer to install the dependencies:   
   
