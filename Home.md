@@ -2,6 +2,9 @@
 
 ## News
 
+### PWM Frequencies
+
+
 ### Preventing WiFi Link Failures
 
 We have provided a “clamp” circuit to prevent destroying WiFi links if a motor is attached. The [schematic is in git](https://github.com/adrianblakey/slot-car-ecom/blob/main/docs/PSUclamp.pdf), and we have made a [very small number to sell.](https://aart.dev) There is now a [KiCad design to make one in git.](https://github.com/adrianblakey/slot-car-ecom/tree/main/OVclampKiCad)
@@ -12,9 +15,9 @@ We have provided a “clamp” circuit to prevent destroying WiFi links if a mot
 
 You always find the latest firmware on the [ESCape32 github WiKi releases link](https://github.com/neoxic/ESCape32/releases) if you are looking for them to apply to the board using the WiFi link.
 
-Release 14.4 of the firmware [is this binary file.](https://github.com/neoxic/ESCape32/releases/download/rel14/AART1-rev14.4.bin)
+Release 15.0 of the firmware [is this binary file.](https://github.com/neoxic/ESCape32/releases/download/rel15/AART1-rev15.0.bin)
 
-Release 14.4 of the [bootloader is this file.](https://github.com/neoxic/ESCape32/releases/download/rel14/BOOT3_PA2_AF-rev4.bin)
+Release 15.0 of the [bootloader is this file.](https://github.com/neoxic/ESCape32/releases/download/rel15/BOOT3_PA2_FE-rev4.bin)
 
 ### WiFi Link
 
