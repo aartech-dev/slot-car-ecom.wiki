@@ -1,15 +1,12 @@
 # The Remora1 eCom
 
-## News
+## PWM Frequencies
 
-### PWM Frequencies
+I just put out a couple of Remora 1 binaries in https://github.com/adrianblakey/slot-car-ecom/tree/main/bin that are built from a fork of the ESCape32 git repo. that’s here: https://github.com/adrianblakey/ESCape32 They permit the freq_min to be set up to 72kHz and freq_max to a corresponding 144kHz.
 
-I just put out a couple of Remora 1 binaries in https://github.com/adrianblakey/slot-car-ecom/tree/main/bin that are built from a fork of the ESCape32 git repo. that’s here: https://github.com/adrianblakey/ESCape32
+### ESCape32 Settings
 
-
-#### ESCape32 Settings
-
-The documented settings are:
+The documented settings in the code are:
 - `freq_min` — Minimum PWM frequency (kHz), range **[16..48]**
 - `freq_max` — Maximum PWM frequency (kHz), range **[16..96]**
 
@@ -17,9 +14,9 @@ A smooth transition from `freq_min` to `freq_max` occurs across the 30–60 kERP
 
 So the firmware permits up to **96 kHz** at high RPM, which is quite reasonable. The more important constraints are the *lower* bounds — 16 kHz minimum — and the *upper* bound of 48 kHz for `freq_min`.
 
-#### Hard limits imposed by the AT32F421 hardware
+### Hard limits imposed by the AT32F421 hardware
 
-The AT32F421 is a Cortex-M4 running at **120 MHz**. Its advanced timer (TMR1) is a 16-bit timer, giving an ARR range of 0–65535. The practical upper frequency limit is:
+The AT32F421 is a Cortex-M4 running at **120 MHz**. Its advanced timer (TMR1) is a 16-bit timer, giving an Auto Reset Range (ARR) range of 0–65535. The practical upper frequency limit is:
 
 | PWM Freq | ARR value | Duty cycle resolution |
 |---|---|---|
@@ -32,13 +29,13 @@ The AT32F421 is a Cortex-M4 running at **120 MHz**. Its advanced timer (TMR1) is
 
 However, the firmware's *real* ceiling is lower for a different reason:
 
-#### The ISR timing constraint
+### The ISR timing constraint
 
-ESCape32 runs a commutation ISR that must execute within one PWM period. At 96 kHz, each period is only **10.4 µs**. At 120 MHz, that's roughly 1,250 CPU cycles per period — enough for the current ISR. But as frequency rises, the interrupt service time begins to eat into actual PWM duty cycle resolution and may eventually cause the ISR to overrun. The author likely chose 96 kHz as the ceiling because it's safe across all supported MCUs including the slower STM32F051 (48 MHz), which could not support much above 48 kHz.
+ESCape32 runs a commutation Interrupt Service Routine (ISR) that must execute within one PWM period. At 96 kHz, each period is only **10.4 µs**. At 120 MHz, that's roughly 1,250 CPU cycles per period — enough for the current ISR. But as frequency rises, the interrupt service time begins to eat into actual PWM duty cycle resolution and may eventually cause the ISR to overrun. The author likely chose 96 kHz as the ceiling because it's safe across all supported MCUs including the slower STM32F051 (48 MHz), which could not support much above 48 kHz.
 
 ---
 
-#### Why high-Kv motors benefit from higher PWM frequencies
+### Why high-Kv motors benefit from higher PWM frequencies
 
 High-Kv motors (low inductance, high pole count) have very short electrical time constants. At lower PWM frequencies, the ripple current per switching cycle is large relative to the average current, causing:
 - Increased winding losses and heating
@@ -49,13 +46,15 @@ Raising the PWM frequency reduces ripple current, smoother torque delivery, and 
 
 ---
 
-#### Recommended AT32F421-specific patch
+### Recommended AT32F421-specific patch
 
 The `freq_min` and `freq_max` are **not independent settings** in the existing code. They are coupled by a single encoded value `x`, with a hard-wired 1:2 ratio. Let me break it down:
 
+See: https://github.com/adrianblakey/ESCape32/blob/master/src/io.c#L503
+
 ---
 
-#### What the current code does
+### What the ESCape32 code does
 
 ```c
 x = (cfg.freq_min >> 2) + 1   // decode: x = (freq_min / 4) + 1
@@ -73,22 +72,22 @@ Which gives:
 | 11 | 44 kHz | 88 kHz |
 | 12 | 48 kHz | 96 kHz |
 
-So `freq_max` is always exactly `2 × freq_min`. You cannot set them independently with this encoding. The wiki's stated range of `[16..96]` for `freq_max` appears aspirational or for a different code path.
+So `freq_max` is always exactly `2 × freq_min`. You cannot set them independently with this encoding.
 
 ---
 
-#### The constraints you might want
+### The constraints you might want
 
 - `freq_min` up to **96 kHz** → needs x up to **24**
 - `freq_max` up to **150 kHz** → this **breaks the 1:2 ratio** (150 is not a power-of-2 multiple of 96)
 
-This means you have two options:
+This means there are two options:
 
 ---
 
-#### Option A — Keep the 1:2 ratio, just raise the ceiling
+### Option A — Keep the 1:2 ratio, just raise the ceiling
 
-Simply extend x's valid range up to 24 (giving freq_min=96, freq_max=192). You lose the ability to target exactly 150 kHz for freq_max, but it's the minimal, safest change:
+Simply extend x's valid range up to 24 (giving freq_min=96, freq_max=192). This loses the ability to target exactly 150 kHz for freq_max, but it's the minimal, safest change:
 
 ```c
 if ((x = (cfg.freq_min >> 2) + 1) > 24 || x < 6) x = 6;
@@ -96,13 +95,13 @@ cfg.freq_min = x << 2;
 cfg.freq_max = x << 3;
 ```
 
-This gives you x=24 → **freq_min=96 kHz, freq_max=192 kHz**. If 192 kHz is too high, you can cap at x=20 (80/160 kHz) or x=18 (72/144 kHz) as a gentler step.
+This gives x=24 → **freq_min=96 kHz, freq_max=192 kHz**. If 192 kHz is too high, cap at x=20 (80/160 kHz) or x=18 (72/144 kHz) as a gentler step.
 
 ---
 
-#### Option B — Decouple freq_min and freq_max with independent validation
+### Option B — Decouple freq_min and freq_max with independent validation
 
-This is the proper fix if you want freq_max=150 specifically, or want true independence. You need to replace the single-x encoding with two separate clamps:
+This is the proper fix for a freq_max=150 specifically, or independent values. Replace the single-x encoding with two separate clamps:
 
 ```c
 // freq_min: round down to nearest multiple of 4, clamp 24..96
@@ -115,20 +114,22 @@ cfg.freq_max = (cfg.freq_max >> 2) << 2;
 if (cfg.freq_max > 192 || cfg.freq_max < cfg.freq_min) cfg.freq_max = cfg.freq_min << 1;
 ```
 
-You would then also need to find wherever `freq_max` is **consumed** downstream (the timer ARR calculation) and confirm it handles values above 96 correctly — which it should if it's doing `ARR = CLK_MHZ * 1000 / freq_kHz` as expected.
+Make sure that whenever `freq_max` is **consumed** downstream (the timer ARR calculation) and confirm it handles values above 96 correctly — which it should if it's doing `ARR = CLK_MHZ * 1000 / freq_kHz` as expected.
 
 ---
 
 #### Important caveat on 150 kHz specifically
 
-At 150 kHz on the AT32F421 (120 MHz clock), ARR = 799, giving only about **9.6 bits** of duty cycle resolution. That's borderline acceptable. More critically, you should check whether the **DSHOT input capture** or **commutation ISR timing** still fits within 6.67 µs (one period at 150 kHz). If the ISR takes longer than that, you'll get timing corruption. Option A with x=18 giving 72/144 kHz is a safer real-world target that stays well within budget.
+At 150 kHz on the AT32F421 (120 MHz clock), ARR = 799, giving only about **9.6 bits** of duty cycle resolution. That's borderline acceptable. More critically, check whether the **DSHOT input capture** (not applicable to us) or the **commutation ISR timing** still fits within 6.67 µs (one period at 150 kHz). If the ISR takes longer than that, there will be timing corruption. Option A with x=18 giving 72/144 kHz is a safer real-world target that stays well within budget.
 
 ---
 
 ### The approach
 
-Unless you specifically need exact 150 kHz, **Option A with the cap raised to 24** is the cleanest one-line patch with minimal risk of side effects elsewhere in the codebase.
+Unless an exact 150 kHz is needed, **Option A with the cap raised to 18** is the cleanest one-line patch with minimal risk of side effects elsewhere in the codebase.
 
+
+—--
 
 ### Preventing WiFi Link Failures
 
