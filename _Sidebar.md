@@ -62,6 +62,8 @@
 
 [Building ESCape32 on Windows](https://github.com/adrianblakey/slot-car-ecom/wiki/Building-ESCape32-on-Windows)
 
+[Programming-(Flashing)-the-Board](https://github.com/adrianblakey/slot-car-ecom/wiki/Programming-(Flashing)-the-Board)
+
 [Simetrix Circuit Simulation](https://github.com/adrianblakey/slot-car-ecom/wiki/Simetrix-Circuit-Simulation)
 
 [Why Can It Commutate a Very High K<sub>v</sub> Motor?](https://github.com/adrianblakey/slot-car-ecom/wiki/Why-Can-It-Commutate-a-Very-High-Kv-Motor?)
