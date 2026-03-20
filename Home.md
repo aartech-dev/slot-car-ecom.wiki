@@ -6,9 +6,20 @@ https://deepwiki.com/neoxic/ESCape32
 
 ## PWM Frequencies
 
-I just put out a couple of Remora 1 binaries in https://github.com/adrianblakey/slot-car-ecom/tree/main/bin that are built from a fork of the ESCape32 git repo. that’s here: https://github.com/adrianblakey/ESCape32 They permit the freq_min to be set up to 72kHz and freq_max to a corresponding 144kHz.
+I just put out a couple of Remora 1 binaries in https://github.com/adrianblakey/slot-car-ecom/tree/main/bin that are built from a fork of the ESCape32 git repo. that’s here: https://github.com/adrianblakey/ESCape32 they permit a higher freq_min and freq_max.
 
-### ESCape32 Settings
+### Why high-Kv motors benefit from higher PWM frequencies
+
+High-Kv motors (low inductance, high pole count) have very short electrical time constants. At lower PWM frequencies, the ripple current per switching cycle is large relative to the average current, causing:
+- Increased winding losses and heating
+- Coarser torque control
+- Potential demagnetisation effects at light load
+
+Raising the PWM frequency reduces ripple current, smoother torque delivery, and reduces audible noise. 48–96 kHz is already good for most motors up to ~10,000 Kv. For very high Kv motors (>15,000 Kv), 96–150 kHz may provide measurable benefit.
+
+—--
+
+### The Conventional ESCape32 Settings
 
 The documented settings in the code are:
 - `freq_min` — Minimum PWM frequency (kHz), range **[16..48]**
@@ -35,105 +46,10 @@ However, the firmware's *real* ceiling is lower for a different reason:
 
 ### The Comparator Blanking Timing Constraint
 
-Comparator blanking that can't overlap your PWM pulses at low RPM. The maximum PWM frequency doesn't have any restrictions in the software. 
+[Comparator blanking that can't overlap your PWM pulses at low RPM. The maximum PWM frequency doesn't have any restrictions in the software.](https://claude.ai/chat/031514f6-3440-4648-a4ee-98bd232a2894) 
 
 ---
 
-### Why high-Kv motors benefit from higher PWM frequencies
-
-High-Kv motors (low inductance, high pole count) have very short electrical time constants. At lower PWM frequencies, the ripple current per switching cycle is large relative to the average current, causing:
-- Increased winding losses and heating
-- Coarser torque control
-- Potential demagnetisation effects at light load
-
-Raising the PWM frequency reduces ripple current, smoother torque delivery, and reduces audible noise. 48–96 kHz is already good for most motors up to ~10,000 Kv. For very high Kv motors (>15,000 Kv), 96–150 kHz may provide measurable benefit.
-
----
-
-### Recommended AT32F421-specific patch
-
-The `freq_min` and `freq_max` are **not independent settings** in the existing code. They are coupled by a single encoded value `x`, with a hard-wired 1:2 ratio. Let me break it down:
-
-See: https://github.com/adrianblakey/ESCape32/blob/master/src/io.c#L503
-
----
-
-### What the ESCape32 code does
-
-```c
-x = (cfg.freq_min >> 2) + 1   // decode: x = (freq_min / 4) + 1
-```
-Valid range enforced: `6 ≤ x ≤ 12`
-
-Which gives:
-| x | freq_min (x<<2) | freq_max (x<<3) |
-|---|---|---|
-| 6 | 24 kHz | 48 kHz |
-| 7 | 28 kHz | 56 kHz |
-| 8 | 32 kHz | 64 kHz |
-| 9 | 36 kHz | 72 kHz |
-| 10 | 40 kHz | 80 kHz |
-| 11 | 44 kHz | 88 kHz |
-| 12 | 48 kHz | 96 kHz |
-
-So `freq_max` is always exactly `2 × freq_min`. You cannot set them independently with this encoding.
-
----
-
-### The constraints you might want
-
-- `freq_min` up to **96 kHz** → needs x up to **24**
-- `freq_max` up to **150 kHz** → this **breaks the 1:2 ratio** (150 is not a power-of-2 multiple of 96)
-
-This means there are two options:
-
----
-
-### Option A — Keep the 1:2 ratio, just raise the ceiling
-
-Simply extend x's valid range up to 24 (giving freq_min=96, freq_max=192). This loses the ability to target exactly 150 kHz for freq_max, but it's the minimal, safest change:
-
-```c
-if ((x = (cfg.freq_min >> 2) + 1) > 24 || x < 6) x = 6;
-cfg.freq_min = x << 2;
-cfg.freq_max = x << 3;
-```
-
-This gives x=24 → **freq_min=96 kHz, freq_max=192 kHz**. If 192 kHz is too high, cap at x=20 (80/160 kHz) or x=18 (72/144 kHz) as a gentler step.
-
----
-
-### Option B — Decouple freq_min and freq_max with independent validation
-
-This is the proper fix for a freq_max=150 specifically, or independent values. Replace the single-x encoding with two separate clamps:
-
-```c
-// freq_min: round down to nearest multiple of 4, clamp 24..96
-cfg.freq_min = (cfg.freq_min >> 2) << 2;
-if (cfg.freq_min > 96 || cfg.freq_min < 24) cfg.freq_min = 24;
-
-// freq_max: round down to nearest multiple of 4, clamp to [freq_min..192]
-// (or whatever absolute ceiling you choose)
-cfg.freq_max = (cfg.freq_max >> 2) << 2;
-if (cfg.freq_max > 192 || cfg.freq_max < cfg.freq_min) cfg.freq_max = cfg.freq_min << 1;
-```
-
-Make sure that whenever `freq_max` is **consumed** downstream (the timer ARR calculation) and confirm it handles values above 96 correctly — which it should if it's doing `ARR = CLK_MHZ * 1000 / freq_kHz` as expected.
-
----
-
-#### Important caveat on 150 kHz specifically - not really ...
-
-At 150 kHz on the AT32F421 (120 MHz clock), ARR = 799, giving only about **9.6 bits** of duty cycle resolution. That's borderline acceptable. More critically, check whether the **DSHOT input capture** (not applicable to us) or the **commutation ISR timing** still fits within 6.67 µs (one period at 150 kHz). If the ISR takes longer than that, there will be timing corruption. Option A with x=18 giving 72/144 kHz is a safer real-world target that stays well within budget.
-
----
-
-### The approach
-
-Unless an exact 150 kHz is needed, **Option A with the cap raised to 18** is the cleanest one-line patch with minimal risk of side effects elsewhere in the codebase.
-
-
-—--
 
 ### Preventing WiFi Link Failures
 
