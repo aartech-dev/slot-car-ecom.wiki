@@ -1,5 +1,9 @@
 # The Remora1 eCom
 
+## Insight into ESCape32
+
+https://deepwiki.com/neoxic/ESCape32
+
 ## PWM Frequencies
 
 I just put out a couple of Remora 1 binaries in https://github.com/adrianblakey/slot-car-ecom/tree/main/bin that are built from a fork of the ESCape32 git repo. that’s here: https://github.com/adrianblakey/ESCape32 They permit the freq_min to be set up to 72kHz and freq_max to a corresponding 144kHz.
@@ -29,9 +33,9 @@ The AT32F421 is a Cortex-M4 running at **120 MHz**. Its advanced timer (TMR1) is
 
 However, the firmware's *real* ceiling is lower for a different reason:
 
-### The ISR timing constraint
+### The Comparator Blanking Timing Constraint
 
-ESCape32 runs a commutation Interrupt Service Routine (ISR) that must execute within one PWM period. At 96 kHz, each period is only **10.4 µs**. At 120 MHz, that's roughly 1,250 CPU cycles per period — enough for the current ISR. But as frequency rises, the interrupt service time begins to eat into actual PWM duty cycle resolution and may eventually cause the ISR to overrun. The author likely chose 96 kHz as the ceiling because it's safe across all supported MCUs including the slower STM32F051 (48 MHz), which could not support much above 48 kHz.
+Comparator blanking that can't overlap your PWM pulses at low RPM. The maximum PWM frequency doesn't have any restrictions in the software. 
 
 ---
 
@@ -118,7 +122,7 @@ Make sure that whenever `freq_max` is **consumed** downstream (the timer ARR cal
 
 ---
 
-#### Important caveat on 150 kHz specifically
+#### Important caveat on 150 kHz specifically - not really ...
 
 At 150 kHz on the AT32F421 (120 MHz clock), ARR = 799, giving only about **9.6 bits** of duty cycle resolution. That's borderline acceptable. More critically, check whether the **DSHOT input capture** (not applicable to us) or the **commutation ISR timing** still fits within 6.67 µs (one period at 150 kHz). If the ISR takes longer than that, there will be timing corruption. Option A with x=18 giving 72/144 kHz is a safer real-world target that stays well within budget.
 
