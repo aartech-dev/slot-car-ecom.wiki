@@ -42,7 +42,7 @@ Using the number of pole pairs, convert the eRPM to RPM, e.g. for a 6 magnet mot
 
  RPM = 792000 &divide; 3 = 264,000 (RPM = eRPM &divide; pp)
 
-Then calculate the K<sub>v</sub> by dividing the resulting value by the applied voltage, e.g. for a 12 magnet motor with an eRPM of 12120 and the voltage is 2.2V
+Then calculate the K<sub>v</sub> by dividing the resulting value by the applied voltage, e.g. for a 6 magnet motor (3 pp) with an eRPM of 792000 and the voltage is 12V
 
  K<sub>v</sub> = (792000 &divide; 3) &divide; 12V = 22,000 (eRPM &divide; pp &divide; V)
  
