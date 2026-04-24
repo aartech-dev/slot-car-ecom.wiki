@@ -1,6 +1,6 @@
 If you have manufactured a board you'll need to install firmware on it by flashing it. This page describes how to do that.
 
-The simplest way to understand this is to [watch the video](https://drive.google.com/file/d/1bu797Or6FMViphN9rv0BAsPjWLBlNEQW/view?usp=drive_link) which describes how to flash a Remora1 using Windows and PowerWriter.
+The simplest way to understand this is to [watch the video](https://drive.proton.me/urls/MAY0D4RGBW#r4zU1gG7NkrO) which describes how to flash a Remora1 using Windows and PowerWriter.
 
 To flash a board you need:
 
