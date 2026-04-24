@@ -3,29 +3,33 @@ In order to update the firmware - do the following:
 The overall process is as follows:
 
 * Make sure your computer or smartphone device is connected to the Internet.
-* Use it to download the binary file from [github](https://github.com/neoxic/ESCape32/releases/tag/rel11). You'll need  the one named: [AART1-*](https://github.com/neoxic/ESCape32/releases/download/rel11/AART1-rev11.bin)
+* Use it to download the both the [boot loader](https://github.com/neoxic/ESCape32/releases/download/rel15/BOOT3_PA2_FE-rev4.bin)and [firmware file](https://github.com/neoxic/ESCape32/releases/download/rel15/AART1-rev15.0.bin) from github. You'll need the ones named: BOOT3_PA2_FE* and AART1-*
 * **Disconnect the motor from the Remora.**  
 * Connect the WiFi link to the eCom.
 * Apply a small voltage to the eCom (say <5V).
-* Point your device to the eCom WiFi link.
-* Open a browser window and browse the WiFi link.
-* Click on the third tab.
-* Select the file that you downloaded onto your device.
+* Open “WiFi” on your device, and select the ESCape32-WiFi-Link access point (no password).
+* Open a browser window and browse the url: escape32.local.
+* Click on the third tab in the browser page.
+* Select the bootloader file (BOOT*) that you downloaded onto your device.
+* Choose bootloader from the menu.
+* Click update.
+* Select the binary file (AART* )that you downloaded onto your device.
+* Choose firmware from the menu.
 * Click update.
 
 In detail:
 
-You'll need a smart phone or computer with WiFi capability (client device). Open a browser window and navigate to the [github repo that contains the latest binary](https://github.com/neoxic/ESCape32/releases/tag/rel11).
+You'll need a smart phone or computer with WiFi capability (client device). Open a browser window and navigate to the [github repo that contains the latest binary](https://github.com/neoxic/ESCape32/releases/tag/rel15).
 
-Download the binary file that you want to install - look for the one named like AART-*.bin
+Download the binary files that you want to install - look for the ones named like AART-*.bin and the one named BOOT3_PA2_FE*.bin
 
-Note: it's very rare that you ever need to update the boot loader.
+Once you've downloaded the binary files, you need to switch your client device to point to the WiFi Link.
 
-Once you've downloaded the binary, you need to switch your client device to point to the WiFi Link.
+Attach the WiFi Link to the eCom using the skinny little JST connector cable. This cable provides power and signal. **DO NOT** connect a USB-C cable to the WiFi Link.
 
-Attach the WiFi Link to the eCom using the skinny little JST connector cable. This cable provides power and signal. **DO NOT** connect the USB-C to the WiFi Link.
+** Disconnect the motor from the Remora - otherwise it’s possible to burn up the JST cable. **
 
-Apply some power to the eCom. If it's in a car, then connect the braids or lead wires to a power supply - keep the wheels raised because the motor will spin. Apply more than 3.3V but not more than say 8V - enough to energize the WiFi link. You'll need to ensure your power supply is providing up to about 3 amps, the motor will need some current to start and the WiFi radio consumes some current too.
+Apply some power to the eCom. If it's in a car, then connect the braids or lead wires to a power supply - if you really have to keep the motor attached - keep the wheels raised because the motor will spin. Apply more than 3.3V but not more than say 8V - enough to energize the WiFi link. You'll need to ensure your power supply is providing enough current for the motor -  at least 3 amps, and the WiFi radio consumes some current too. You run a bigger risk the higher the voltage and higher the current (due to a high Kv motor) in destroying the JST cable when you later try to save values. ** BE CAREFUL **
 
 Open the WiFi settings in your client device and find the WiFi link's SSID: ***ESCape32-WiFi-Link***
 
