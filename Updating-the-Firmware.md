@@ -39,21 +39,18 @@ Connect to it - note: it doesn't require a password.
 
 Usually, the default browser on the client device will open to display the WiFi Link page. If it does not, navigate to: [http://escape32.local/](http://escape32.local/) It might take a second or two to refresh the page. Be patient and refresh the browser. When it's connected you'll notice a blue flashing led on the WiFi Link. The browser page [looks like these screenshots](https://github.com/neoxic/ESCape32/wiki/WiFiLink#screenshots).
 
-On the first tab, use the slider and slide it to the left to stop the motor. (Just a precaution)
-
-Click on the third, "Firmware" tab.
-
-Click on "Choose file"
+  - On the first tab, use the slider and slide it to the left to stop the motor. (Just a precaution). 
+  - Click on the third, "Firmware" tab.  
+  - Click on "Choose file”. 
 
 This should open a file selection dialog in the browser. Navigate to where you downloaded the binary, and select the binary.
-
 "Type" should (obviously) be "firmware".
-
 You might want to check "force" - if you get an "incompatible" message.
 
-Click on "Update"
+  - Click on “Update”. 
 
 The process should complete successfully in a few seconds and the name of the updated binary shall now appear at the bottom of the screen.
+
 
 The Remora will reboot, but you might also want to remove and reinstate power to the eCom.
 
