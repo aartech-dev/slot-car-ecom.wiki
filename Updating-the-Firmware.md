@@ -21,7 +21,7 @@ In detail:
 
 You'll need a smart phone or computer with WiFi capability (client device). Open a browser window and navigate to the [github repo that contains the latest binary](https://github.com/neoxic/ESCape32/releases/tag/rel15).
 
-Download the binary files that you want to install - look for the ones named like AART-*.bin and the one named BOOT3_PA2_FE*.bin
+Download the binary files that you want to install - look for the ones named like AART-&ast;.bin and the one named BOOT3_PA2_FE&ast;.bin
 
 Once you've downloaded the binary files, you need to switch your client device to point to the WiFi Link.
 
