@@ -1,4 +1,4 @@
-If you have manufactured a board you'll need to install firmware on it by flashing it. This page describes how to do that. There is also a [new LibrOffice document in git](https://github.com/aartech-dev/Remora2/blob/main/powerwriterprogramming_remora.odg) that describes how to do this too.
+If you have manufactured a board you'll need to install firmware on it by flashing it. This page describes how to do that. There is also a [new LibreOffice document in git](https://github.com/aartech-dev/Remora2/blob/main/powerwriterprogramming_remora.odg) that describes how to do this too.
 
 The simplest way to understand this is to [watch the video](https://drive.proton.me/urls/MAY0D4RGBW#r4zU1gG7NkrO) which describes how to flash a Remora1 using Windows and PowerWriter.
 
