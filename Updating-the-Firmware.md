@@ -29,7 +29,9 @@ Attach the WiFi Link to the eCom using the skinny little JST connector cable. Th
 
 **Disconnect the motor from the Remora - otherwise it’s possible to burn up the JST cable.**
 
-Apply some power to the eCom. If it's in a car, then connect the braids or lead wires to a power supply - if you really have to keep the motor attached - keep the wheels raised because the motor will spin. Apply more than 3.3V but not more than say 8V - enough to energize the WiFi link. You'll need to ensure your power supply is providing enough current for the motor -  at least 3 amps, and the WiFi radio consumes some current too. You run a bigger risk the higher the voltage and higher the current (due to a high Kv motor) in destroying the JST cable when you later try to save values. ** BE CAREFUL **
+Apply some power to the eCom. If it's in a car, then connect the braids or lead wires to a power supply - if you really have to keep the motor attached - keep the wheels raised because the motor will spin. Apply more than 3.3V but not more than say 8V - enough to energize the WiFi link. You'll need to ensure your power supply is providing enough current for the motor -  at least 3 amps, and the WiFi radio consumes some current too. 
+
+If you keep the motor attached you run a bigger risk the higher the voltage and the higher the current especially if it’s a  high (>6,000K<sub>v</sub>) motor. in destroying the JST cable when you later try to save values. **BE CAREFUL**
 
 Open the WiFi settings in your client device and find the WiFi link's SSID: ***ESCape32-WiFi-Link***
 
