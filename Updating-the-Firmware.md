@@ -48,7 +48,7 @@ This should open a file selection dialog in the browser. Navigate to where you d
   - Check "force" - if you get an "incompatible” message if you try to update.
   - Click on “Update”. 
 
-Do this again for the firmware file this time choosing “firmware”.
+Do this again for the firmware file this time choosing Type: “firmware”.
 
 The process should complete successfully in a few seconds and the name of the updated binary shall now appear at the bottom of the screen.
 
