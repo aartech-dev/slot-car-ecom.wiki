@@ -27,7 +27,7 @@ Once you've downloaded the binary files, you need to switch your client device t
 
 Attach the WiFi Link to the eCom using the skinny little JST connector cable. This cable provides power and signal. **DO NOT** connect a USB-C cable to the WiFi Link.
 
-** Disconnect the motor from the Remora - otherwise it’s possible to burn up the JST cable. **
+**Disconnect the motor from the Remora - otherwise it’s possible to burn up the JST cable.**
 
 Apply some power to the eCom. If it's in a car, then connect the braids or lead wires to a power supply - if you really have to keep the motor attached - keep the wheels raised because the motor will spin. Apply more than 3.3V but not more than say 8V - enough to energize the WiFi link. You'll need to ensure your power supply is providing enough current for the motor -  at least 3 amps, and the WiFi radio consumes some current too. You run a bigger risk the higher the voltage and higher the current (due to a high Kv motor) in destroying the JST cable when you later try to save values. ** BE CAREFUL **
 
