@@ -61,9 +61,9 @@ We have provided a “clamp” circuit to prevent destroying WiFi links if a mot
 
 You always find the latest firmware on the [ESCape32 github WiKi releases link](https://github.com/neoxic/ESCape32/releases) if you are looking for them to apply to the board using the WiFi link.
 
-Release 15.0 of the firmware [is this binary file.](https://github.com/neoxic/ESCape32/releases/download/rel15/AART1-rev15.0.bin)
+Release 16.0 of the firmware [is this binary file.](https://github.com/neoxic/ESCape32/releases/download/rel16/AART1-rev16.0.bin)
 
-Release 15.0 of the [bootloader is this file.](https://github.com/neoxic/ESCape32/releases/download/rel15/BOOT3_PA2_FE-rev4.bin)
+Release 16.0 of the [bootloader is this file.](https://github.com/neoxic/ESCape32/releases/download/rel16/BOOT3_PA2_FE-rev4.bin)
 
 ### WiFi Link
 
@@ -83,7 +83,7 @@ Note: it might be possible to reflash the firmware with the motor attached and n
 
 ### Firmware Update
 
-[ESCape32 Rev 14 has been released](https://github.com/neoxic/ESCape32/releases) It would be sensible to apply it. We've been using it and it works fine.
+[ESCape32 Rev 16 has been released](https://github.com/neoxic/ESCape32/releases) It would be sensible to apply it. We've been using it and it works fine.
 
 ### Braking with Power Off
 
