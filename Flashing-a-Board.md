@@ -8,7 +8,7 @@ To flash a board you need:
    - A USB serial interface or "dongle" (different from the WiFi dongle) - we use the [PWLINK2.](https://www.powerwriter.com/index/index/products.html?p=5&c=description). Do a search to find them on AliExpress or you can [pick one up from EBay](https://www.ebay.com/sch/i.html?_from=R40&_trksid=p2332490.m570.l1313&_nkw=pwlink2&_sacat=0) for less than $12. 
    - Pogo pin connectors to connect the dongle to the board, and some connector leads with crocodile clips on the ends.
    - Computer software to flash the board using the dongle - for Windows we use [Power Writer](https://www.powerwriter.com/index/index/products.html?p=5&c=description) or [the OpenOCD fork for Artery MCU's](https://github.com/ArteryTek/openocd)
-   - A locally saved copy of the [bootloader](https://github.com/aartech-dev/slot-car-ecom/blob/main/bin/BOOT3_PA2_FE-rev4.bin) bin file from our own repo, and the [Remora firmware](https://github.com/neoxic/ESCape32/releases) bin file (currently `AART1-rev17.2.bin`) from the [ESCape32 release repo](https://github.com/neoxic/ESCape32/releases/tag/rel17).   
+   - Locally saved copies of the [bootloader](https://github.com/aartech-dev/ESCape32/releases/download/v17.0.1/BOOT3_PA2_FE-rev4.bin) and [Remora firmware](https://github.com/aartech-dev/ESCape32/releases/download/v17.0.1/AART1-rev17.2.bin) bin files that are obtained from our own [ESCape32 release repo](https://github.com/aartech-dev/ESCape32/releases/tag/v17.0.1).   
    - A locally saved copy of the [PowerWriter pkg file that's in git](https://github.com/aartech-dev/slot-car-ecom/blob/main/powerwriter/at32f421x8.pkg).
    - A bench power supply capable of delivering ~4VDC and about 2amps.
 
@@ -80,11 +80,11 @@ Here's the process we used:
   - Load up the binaries into PowerWriter.  
   - Select the Program Memory tab  
   - Click on + Add firmware  
-  - Locate the bootstrap binary BOOT3_PA2_FE-rev4.bin on your computer that you should have [previously downloaded from github](https://github.com/aartech-dev/slot-car-ecom/blob/main/bin/BOOT3_PA2_FE-rev4.bin)  
+  - Locate the bootstrap binary BOOT3_PA2_FE-rev4.bin on your computer that you should have [previously downloaded from github](https://github.com/aartech-dev/ESCape32/releases/download/v17.0.1/BOOT3_PA2_FE-rev4.bin)  
   - Accept the default memory location 08000000  
   - Click OK  
   - Again - click on + Add firmware  
-  - Locate the motor commutator binary - AART1-rev17.2.bin - that you have previously [downloaded from the ESCape32 releases page](https://github.com/neoxic/ESCape32/releases/tag/rel17).
+  - Locate the motor commutator binary - AART1-rev17.2.bin - that you have previously [downloaded from github](https://github.com/aartech-dev/ESCape32/releases/download/v17.0.1/AART1-rev17.2.bin).
   - Give it the location 08001000 - there is a bug in PowerWriter that truncates a zero from the end of the address, just add it.  
   - Hit the checkmark Apply button  
   - You are now ready to flash  

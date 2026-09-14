@@ -61,9 +61,7 @@ We have provided a “clamp” circuit to prevent destroying WiFi links if a mot
 
 ### Link to the Latest Firmware
 
-You'll always find the latest firmware on the [ESCape32 releases page](https://github.com/neoxic/ESCape32/releases) — download the binary named for the Remora 1 (currently [`AART1-rev17.2.bin` under release rel17](https://github.com/neoxic/ESCape32/releases/download/rel17/AART1-rev17.2.bin)) and apply it using the [WiFi Link](https://github.com/aartech-dev/slot-car-ecom/wiki/The-WiFi-Link).
-
-ESCape32 releases don't include a separate bootloader binary. You'll still need one to update over the WiFi Link — get the current bootloader, [`BOOT3_PA2_FE-rev4.bin`](https://github.com/aartech-dev/slot-car-ecom/blob/main/bin/BOOT3_PA2_FE-rev4.bin), from our own repo's [`bin`](https://github.com/aartech-dev/slot-car-ecom/tree/main/bin) folder.
+You'll always find the latest firmware and bootloader on our own [ESCape32 release repo](https://github.com/aartech-dev/ESCape32/releases), which we keep in sync with upstream. Download the binary named for the Remora 1 (currently [`AART1-rev17.2.bin`](https://github.com/aartech-dev/ESCape32/releases/download/v17.0.1/AART1-rev17.2.bin) and bootloader [`BOOT3_PA2_FE-rev4.bin`](https://github.com/aartech-dev/ESCape32/releases/download/v17.0.1/BOOT3_PA2_FE-rev4.bin) under release v17.0.1) and apply it using the [WiFi Link](https://github.com/aartech-dev/slot-car-ecom/wiki/The-WiFi-Link).
 
 ### WiFi Link
 
@@ -83,7 +81,7 @@ Note: it might be possible to reflash the firmware with the motor attached and n
 
 ### Firmware Update
 
-[ESCape32 Rev 17 has been released](https://github.com/neoxic/ESCape32/releases) It would be sensible to apply it. We've been using it and it works fine.
+[ESCape32 Rev 17 has been released](https://github.com/aartech-dev/ESCape32/releases) It would be sensible to apply it. We've been using it and it works fine.
 
 ### Braking with Power Off
 
