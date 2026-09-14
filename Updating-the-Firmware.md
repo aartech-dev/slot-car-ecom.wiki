@@ -3,7 +3,7 @@ In order to update the firmware - do the following:
 The overall process is as follows:
 
 * Make sure your computer or smartphone device is connected to the Internet.
-* Use it to download the both the [boot loader](https://github.com/neoxic/ESCape32/releases/download/rel15/BOOT3_PA2_FE-rev4.bin) and [firmware file](https://github.com/neoxic/ESCape32/releases/download/rel15/AART1-rev15.0.bin) from github. You'll need the ones named: BOOT3_PA2_FE* and AART1-*
+* Use it to download the [boot loader](https://github.com/aartech-dev/slot-car-ecom/blob/main/bin/BOOT3_PA2_FE-rev4.bin) from our own repo, and the [firmware file](https://github.com/neoxic/ESCape32/releases) (currently `AART1-rev17.2.bin`) from the ESCape32 releases page. You'll need the ones named: BOOT3_PA2_FE* and AART1-*
 * **Disconnect the motor from the Remora unless you have put a [clamp](https://github.com/aartech-dev/slot-car-ecom/wiki#preventing-wifi-link-failures) across the power supply.** 
 * Connect the WiFi link to the eCom.
 * Apply a small voltage to the eCom (say <5V).
@@ -19,9 +19,9 @@ The overall process is as follows:
 
 In detail:
 
-You'll need a smart phone or computer with WiFi capability (client device). Open a browser window and navigate to the [github repo that contains the latest binary](https://github.com/neoxic/ESCape32/releases/tag/rel15).
+You'll need a smart phone or computer with WiFi capability (client device). Open a browser window and navigate to the [ESCape32 releases page that contains the latest firmware binary](https://github.com/neoxic/ESCape32/releases) and our own [`bin`](https://github.com/aartech-dev/slot-car-ecom/tree/main/bin) folder for the bootloader.
 
-Download the binary files that you want to install - look for the ones named like AART-&ast;.bin and the one named BOOT3_PA2_FE&ast;.bin
+Download the binary files that you want to install - look for the one named like AART1-&ast;.bin on the ESCape32 releases page, and the one named BOOT3_PA2_FE&ast;.bin in our `bin` folder
 
 Once you've downloaded the binary files, you need to switch your client device to point to the WiFi Link.
 

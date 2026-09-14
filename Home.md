@@ -10,8 +10,6 @@ https://deepwiki.com/neoxic/ESCape32
 
 ## PWM Frequencies
 
-I just put out a couple of Remora 1 binaries in https://github.com/aartech-dev/slot-car-ecom/tree/main/bin that are built from a fork of the ESCape32 git repo. that’s here: https://github.com/adrianblakey/ESCape32 they permit a higher freq_min and freq_max.
-
 ### Why high-Kv motors benefit from higher PWM frequencies
 
 High-Kv motors (low inductance, high pole count) have very short electrical time constants. At lower PWM frequencies, the ripple current per switching cycle is large relative to the average current, causing:
@@ -63,11 +61,9 @@ We have provided a “clamp” circuit to prevent destroying WiFi links if a mot
 
 ### Link to the Latest Firmware
 
-You always find the latest firmware on the [ESCape32 github WiKi releases link](https://github.com/neoxic/ESCape32/releases) if you are looking for them to apply to the board using the WiFi link.
+You'll always find the latest firmware on the [ESCape32 releases page](https://github.com/neoxic/ESCape32/releases) — download the binary named for the Remora 1 (currently [`AART1-rev17.2.bin` under release rel17](https://github.com/neoxic/ESCape32/releases/download/rel17/AART1-rev17.2.bin)) and apply it using the [WiFi Link](https://github.com/aartech-dev/slot-car-ecom/wiki/The-WiFi-Link).
 
-Release 16.0 of the firmware [is this binary file.](https://github.com/neoxic/ESCape32/releases/download/rel16/AART1-rev16.0.bin)
-
-Release 16.0 of the [bootloader is this file.](https://github.com/neoxic/ESCape32/releases/download/rel16/BOOT3_PA2_FE-rev4.bin)
+ESCape32 releases don't include a separate bootloader binary. You'll still need one to update over the WiFi Link — get the current bootloader, [`BOOT3_PA2_FE-rev4.bin`](https://github.com/aartech-dev/slot-car-ecom/blob/main/bin/BOOT3_PA2_FE-rev4.bin), from our own repo's [`bin`](https://github.com/aartech-dev/slot-car-ecom/tree/main/bin) folder.
 
 ### WiFi Link
 
@@ -87,7 +83,7 @@ Note: it might be possible to reflash the firmware with the motor attached and n
 
 ### Firmware Update
 
-[ESCape32 Rev 16 has been released](https://github.com/neoxic/ESCape32/releases) It would be sensible to apply it. We've been using it and it works fine.
+[ESCape32 Rev 17 has been released](https://github.com/neoxic/ESCape32/releases) It would be sensible to apply it. We've been using it and it works fine.
 
 ### Braking with Power Off
 
