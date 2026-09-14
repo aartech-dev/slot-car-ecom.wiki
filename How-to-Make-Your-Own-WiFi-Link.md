@@ -15,21 +15,21 @@ Do a search on Google to find a source for them - they’re available from [Amaz
 
 Place an order with JLCPCB for a similar number of Adapters. The minimum order quantity is 5.
 
-Do this by creating an account on [JLCPCB](https://jlcpcb.com), then create an order for the part. The files you need to do that are [checked in to github](https://github.com/adrianblakey/slot-car-ecom/tree/main/KiCad_ESP32Mini_interface/production)
+Do this by creating an account on [JLCPCB](https://jlcpcb.com), then create an order for the part. The files you need to do that are [checked in to github](https://github.com/aartech-dev/slot-car-ecom/tree/main/KiCad_ESP32Mini_interface/production)
 
- - Upload the [gerber zip file](https://github.com/adrianblakey/slot-car-ecom/blob/main/KiCad_ESP32Mini_interface/production/KiCad_ESP32Mini_interface.zip) first. Then select the defaults to get the board made - choose the cheapest options.  
- - Move on to assembly. It’s a simple single sided board. Upload the [bill of materials file](https://github.com/adrianblakey/slot-car-ecom/blob/main/KiCad_ESP32Mini_interface/production/bom.csv) and the [positions file](https://github.com/adrianblakey/slot-car-ecom/blob/main/KiCad_ESP32Mini_interface/production/positions.csv). 
+ - Upload the [gerber zip file](https://github.com/aartech-dev/slot-car-ecom/blob/main/KiCad_ESP32Mini_interface/production/KiCad_ESP32Mini_interface.zip) first. Then select the defaults to get the board made - choose the cheapest options.  
+ - Move on to assembly. It’s a simple single sided board. Upload the [bill of materials file](https://github.com/aartech-dev/slot-car-ecom/blob/main/KiCad_ESP32Mini_interface/production/bom.csv) and the [positions file](https://github.com/aartech-dev/slot-car-ecom/blob/main/KiCad_ESP32Mini_interface/production/positions.csv). 
  - You might get lucky and get some discount coupons to lower the price.  
  - Complete the order by shopping for shipping options, and pay.  
  - It’ll take a couple of weeks for them to arrive.  
 
 ## Buy JST Connector Cables
 
-[See this.](https://github.com/adrianblakey/slot-car-ecom/wiki/The-Connector-Cable)
+[See this.](https://github.com/aartech-dev/slot-car-ecom/wiki/The-Connector-Cable)
 
 ## Optionally - Make Containers
 
-If you’d like to put your WiFi link in a little box the [lid and box cad files are in github.](https://github.com/adrianblakey/slot-car-ecom/tree/main/WiFi-Link-Encl)
+If you’d like to put your WiFi link in a little box the [lid and box cad files are in github.](https://github.com/aartech-dev/slot-car-ecom/tree/main/WiFi-Link-Encl)
 
 Upload these to [JLCPCB](https://jlc3dp.com/) to get them made, or if you or a friend have a 3D printer you can DIY.
 
@@ -39,7 +39,7 @@ Once you receive the ESP32 S2 boards you need to flash them. To do that you’ll
 
 You can flash the boards on a machine running either Windows, MacOS or Linux.
 
-Download the lastest [firmware from ESCape32.](https://github.com/neoxic/ESCape32-WiFi-Link/releases/download/1.5/ESCape32-WiFi-Link-1.5-ESP32-S2.bin) and follow [our flashing instructions.](https://github.com/adrianblakey/slot-car-ecom/wiki/Flashing-the-WiFi-Link)
+Download the lastest [firmware from ESCape32.](https://github.com/neoxic/ESCape32-WiFi-Link/releases/download/1.5/ESCape32-WiFi-Link-1.5-ESP32-S2.bin) and follow [our flashing instructions.](https://github.com/aartech-dev/slot-car-ecom/wiki/Flashing-the-WiFi-Link)
 
 ## Solder the Headers on the ESP32 S2
 

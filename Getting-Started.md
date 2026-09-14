@@ -9,7 +9,7 @@ As of July 2024 the bootloader and firmware binaries are built and distributed b
 There are a couple of different parts to the Remora1. They are:
 
 1. The Remora1 eCom.
-1. The [WiFi Link](https://github.com/adrianblakey/slot-car-ecom/wiki/The-WiFi-Link), with its adapter and cable.   
+1. The [WiFi Link](https://github.com/aartech-dev/slot-car-ecom/wiki/The-WiFi-Link), with its adapter and cable.   
 1. A 3D printed enclosure for the WiFi link. 
 1. A small crocodile clip. 
 1. A 3D printed board carrier. 
@@ -18,7 +18,7 @@ There are a couple of different parts to the Remora1. They are:
 
 If you are already familiar with brushless motors and slot cars then the Remora1 is no different from what you already know - connect it and use it. It's that simple.
 
-The Remora1 works out-of-the-box. [Solder a couple of wires](https://github.com/adrianblakey/slot-car-ecom/wiki/Soldering-The-Pads) on its input power pads and connect a motor to the output phase pads, and as the voltage rises above about 1.2V the motor will run up to its maximum rpm for the applied voltage.
+The Remora1 works out-of-the-box. [Solder a couple of wires](https://github.com/aartech-dev/slot-car-ecom/wiki/Soldering-The-Pads) on its input power pads and connect a motor to the output phase pads, and as the voltage rises above about 1.2V the motor will run up to its maximum rpm for the applied voltage.
 
 ## Connecting the Lead Wires
 
@@ -36,7 +36,7 @@ The board is small enough to fit conveniently in a chassis. We have 3D-printed b
 
 Before attaching the three motor phase wires you might want to use a couple of leads with crocodile clips on each end to rig the wires to the pads to ensure the motor rotates in the correct direction. You'll notice the board has the characters "U", "V" and "W" printed next to a pad. These indicate the corresponding motor phase that the pad drives. For a lot of motors you'll find the wires are lined up in this order.
 
-There is a fifty/fifty chance that you'll connect the motor so that it spins in the desired anti-clockwise direction, to move the car forward. If the motor runs in the opposite direction either: reverse two motor wires, or [change the motor's direction](https://github.com/adrianblakey/slot-car-ecom/wiki/Changing-The-Motor-Direction) in the settings.
+There is a fifty/fifty chance that you'll connect the motor so that it spins in the desired anti-clockwise direction, to move the car forward. If the motor runs in the opposite direction either: reverse two motor wires, or [change the motor's direction](https://github.com/aartech-dev/slot-car-ecom/wiki/Changing-The-Motor-Direction) in the settings.
 
 You'll notice that the motor phase soldering pads are drilled to accept connectors to help you if you'd like to use them. So, instead of soldering wires to the power pads you could solder on connectors. If you choose to do this, make sure the connectors you choose have appropriate mechanical and electrical properties. Note: the board itself is capable of carrying up to 18V, and current of 18amps - for a short duration. Slot car motors are capable of drawing a lot of current especially when they start especially if they do not synchronize. 
 
@@ -44,10 +44,10 @@ Soldering is a better solution because it's electrically and mechanically sound.
 
 ## Connecting a High K<sub>v</sub> Motor
 
-Motors up to 22,000K<sub>v</sub> will work without any changes to the Remora1. However, when you first connect a motor, **DO NOT** immediately apply full power. Work up to doing this until you know the motor will successfully synchronize on start. If a motor "cogs" or stutters when it starts, or this happens after it's running - **STOP APPLYING POWER IMMEDIATELY** and try [increasing the timing](https://github.com/adrianblakey/slot-car-ecom/wiki/Increasing-the-Timing). Very high K<sub>v</sub> (say 22,000K<sub>v</sub> and above) motors are hard to start because they generate a very low back emf (BEMF). The BEMF is used to synchronize and start a motor, and if this value is low it's hard to measure and difficult to start a motor. The greater a motor's K<sub>v</sub> the greater the number of revolutions needed to generate a volt of electricity.
+Motors up to 22,000K<sub>v</sub> will work without any changes to the Remora1. However, when you first connect a motor, **DO NOT** immediately apply full power. Work up to doing this until you know the motor will successfully synchronize on start. If a motor "cogs" or stutters when it starts, or this happens after it's running - **STOP APPLYING POWER IMMEDIATELY** and try [increasing the timing](https://github.com/aartech-dev/slot-car-ecom/wiki/Increasing-the-Timing). Very high K<sub>v</sub> (say 22,000K<sub>v</sub> and above) motors are hard to start because they generate a very low back emf (BEMF). The BEMF is used to synchronize and start a motor, and if this value is low it's hard to measure and difficult to start a motor. The greater a motor's K<sub>v</sub> the greater the number of revolutions needed to generate a volt of electricity.
 
 If you continue to power the motor when it's stuttering both the motor and eCom will get hot, because the motor will draw a huge amount of current and you run the risk of burning out not only the motor, but also the eCom. 
 
 ## What Next?
 
-You might want to know about the [WiFi Link](https://github.com/adrianblakey/slot-car-ecom/wiki/The-WiFi-Link) so you can make changes to the parameters.
+You might want to know about the [WiFi Link](https://github.com/aartech-dev/slot-car-ecom/wiki/The-WiFi-Link) so you can make changes to the parameters.

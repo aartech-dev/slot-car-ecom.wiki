@@ -6,7 +6,7 @@ The simple fixes are:
 
   1. Disable the complementary PWM to allow the motor to coast when it's stopped - but this is probably not a desirable permanent setting and it’s a catch 22, you need to attach and save the setting first.  
   1. Disconnect the motor from the board.   
-  1. Put a “clamp” on the power supplied to the board. We have designed a simple clamp circuit, we have only a couple left for sale on https://aart.dev The [KiCad files to make one are in github](https://github.com/adrianblakey/slot-car-ecom/tree/main/OVclampKiCad). 
+  1. Put a “clamp” on the power supplied to the board. We have designed a simple clamp circuit, we have only a couple left for sale on https://aart.dev The [KiCad files to make one are in github](https://github.com/aartech-dev/slot-car-ecom/tree/main/OVclampKiCad). 
 
 # The Device 
 
@@ -19,8 +19,8 @@ The WiFi Link connects to the Remora using a very small cable. The cable provide
 There are a couple of different sources for the WiFi Link, namely:
 
 1. Buy one from us at [https://aart.dev](https://aart.dev) 
-2. Make one yourself, by buying a ESP32 S2 mini, flashing it, and optionally, either buying or [making](https://github.com/adrianblakey/slot-car-ecom/tree/main/KiCad_ESP32Mini_interface) the [adapter shield](https://github.com/adrianblakey/slot-car-ecom/wiki/The-ESP32-S2-WiFi-Link-Adapter-(Shield)).  
-3. Buy an [ESCape32 WiFi Dongle](https://github.com/adrianblakey/slot-car-ecom/wiki/The-ESCape32-WiFi-Link-Dongle) and obtain and solder on a [connector cable](https://github.com/adrianblakey/slot-car-ecom/wiki/The-Connector-Cable) to attach it to the Remora1.  
+2. Make one yourself, by buying a ESP32 S2 mini, flashing it, and optionally, either buying or [making](https://github.com/aartech-dev/slot-car-ecom/tree/main/KiCad_ESP32Mini_interface) the [adapter shield](https://github.com/aartech-dev/slot-car-ecom/wiki/The-ESP32-S2-WiFi-Link-Adapter-(Shield)).  
+3. Buy an [ESCape32 WiFi Dongle](https://github.com/aartech-dev/slot-car-ecom/wiki/The-ESCape32-WiFi-Link-Dongle) and obtain and solder on a [connector cable](https://github.com/aartech-dev/slot-car-ecom/wiki/The-Connector-Cable) to attach it to the Remora1.  
 
 ## Quick Start
 
@@ -32,12 +32,12 @@ There are a couple of different sources for the WiFi Link, namely:
 1. Open the WiFi settings in your intelligent device and connect to: ***ESCape32-WiFi-Link*** (there is no password)
 1. If your device hasn't opened a web browser at the URL: escape32.local then open a browser on the device and open the link [escape32.local](escape32.local)
 1. It will open a three tabbed display like these: [screenshots](https://github.com/neoxic/ESCape32/wiki/WiFiLink#screenshots)
-1. Use the first tab to [change the settings](https://github.com/adrianblakey/slot-car-ecom/wiki/Suggested-Settings).
-1. Use the third tab to [update the firmware](https://github.com/adrianblakey/slot-car-ecom/wiki/Updating-the-Firmware).
+1. Use the first tab to [change the settings](https://github.com/aartech-dev/slot-car-ecom/wiki/Suggested-Settings).
+1. Use the third tab to [update the firmware](https://github.com/aartech-dev/slot-car-ecom/wiki/Updating-the-Firmware).
 
 ## The Enclosure 
 
-The latest WiFi links come in a 3D-printed enclosure, it's quite usable without one. If you'd like one, you can buy one from us at [https://aart.dev](https://aart.dev), or make some yourself. The STL files to print them are in [the git repo](https://github.com/adrianblakey/slot-car-ecom/tree/main/WiFi-Link-Encl) - [JLCPCB's 3D printing service can help](https://jlc3dp.com/).
+The latest WiFi links come in a 3D-printed enclosure, it's quite usable without one. If you'd like one, you can buy one from us at [https://aart.dev](https://aart.dev), or make some yourself. The STL files to print them are in [the git repo](https://github.com/aartech-dev/slot-car-ecom/tree/main/WiFi-Link-Encl) - [JLCPCB's 3D printing service can help](https://jlc3dp.com/).
 
 ## Connecting a WiFi dongle to the Remora
 
@@ -50,15 +50,15 @@ If you look very closely at the Remora you'll see a very small .6mm, 4 pin JST c
 
 Hint: For details - look at page 3 of the KiCad schematic - top right J1.
 
-The [connector cable](https://github.com/adrianblakey/slot-car-ecom/wiki/The-Connector-Cable) we supply is correctly wired to connect this socket on the Remora1 to the WiFi link and you'll notice one of the signal wires is deliberately crossed over.
+The [connector cable](https://github.com/aartech-dev/slot-car-ecom/wiki/The-Connector-Cable) we supply is correctly wired to connect this socket on the Remora1 to the WiFi link and you'll notice one of the signal wires is deliberately crossed over.
 
-If you choose to use the [ESCape32 WiFi Link Dongle](https://github.com/adrianblakey/slot-car-ecom/wiki/The-ESCape32-WiFi-Link-Dongle), you'll need to cut off one end of the connector cable, carefully strip a couple of millimeters of insulation off the wires and then solder them on to the corresponding pins on the dongle.
+If you choose to use the [ESCape32 WiFi Link Dongle](https://github.com/aartech-dev/slot-car-ecom/wiki/The-ESCape32-WiFi-Link-Dongle), you'll need to cut off one end of the connector cable, carefully strip a couple of millimeters of insulation off the wires and then solder them on to the corresponding pins on the dongle.
 
 ## Attaching it to the Remora1
 
 The WiFi link attaches to a Remora1 by a very fine four wire cable terminated by very small (.6mm) JST connectors. The connector socket on the Remora1 is a small black part located on the top left side of the Remora1. The other end of the cable plugs into a similar socket on a voltage regulator card on our WiFi link which is mounted on an "off-the-shelf" ESP32 S2 mini board.
 
-It's very easy to break [the cable](https://github.com/adrianblakey/slot-car-ecom/wiki/The-Connector-Cable) and its connector socket - we are working on a better solution. You can replace the cable by buying one from an electronics parts supplier, or ask us for one - it's a standard part. To make it easier to insert and remove the connector into the board, we have found that a very small [crocodile clip](https://github.com/adrianblakey/slot-car-ecom/wiki/The-Crocodile-Clip) with one end bent over, makes the task simpler and less error prone.
+It's very easy to break [the cable](https://github.com/aartech-dev/slot-car-ecom/wiki/The-Connector-Cable) and its connector socket - we are working on a better solution. You can replace the cable by buying one from an electronics parts supplier, or ask us for one - it's a standard part. To make it easier to insert and remove the connector into the board, we have found that a very small [crocodile clip](https://github.com/aartech-dev/slot-car-ecom/wiki/The-Crocodile-Clip) with one end bent over, makes the task simpler and less error prone.
 
 ## Connecting the Cable
 
@@ -110,7 +110,7 @@ Do ***not*** apply any power to the WiFi link itself using a USB cable!
 
 If the SSID does not appear in your available WiFi access points on you device, then remove the power from the eCom (or slot car) and check the JST cables are properly inserted. They are very small and sometimes it takes a couple of attempts to make sure they are properly located in the socket. When you apply power make sure the blue led on the WiFi Link flashes.
 
-It's also possible that the cable has broken, or the little socket on the WiFi Link adapter or on the eCom itself have broken off their solder pads - they are all very delicate and easy to break. If you need another cable try the links here: https://github.com/adrianblakey/slot-car-ecom/wiki/The-Connector-Cable If you need a new adapter or eCom try: https://www.aart.dev/
+It's also possible that the cable has broken, or the little socket on the WiFi Link adapter or on the eCom itself have broken off their solder pads - they are all very delicate and easy to break. If you need another cable try the links here: https://github.com/aartech-dev/slot-car-ecom/wiki/The-Connector-Cable If you need a new adapter or eCom try: https://www.aart.dev/
 
 Make sure you are supplying enough power to the eCom and in turn the WiFi link. The WiFi link's radio needs at least an amp - check your power supply is capable of supplying this current and is not restricted. If you have the eCom, motor and WiFi link attached - make sure you have say 3A or more available. Also it's import to provide about 7V, again to power the eCom (and motor if it's attached). The WiFi link needs 3.3V, but can tolerate a lot more due to the adapter circuit which will protect the board from higher voltages.
 
@@ -126,7 +126,7 @@ We've also had reports that updating firmware from a browser has issues. One thi
 
 ## Removing the Connector
 
-The easiest and safest way to remove the connector from the socket on the board is to use a [2mm crocodile clip](https://github.com/adrianblakey/slot-car-ecom/wiki/The-Crocodile-Clip) with one end bent over at 90º. We should have provided you with one if you bought a WiFi Link from us. It's also helpful to have a slightly long thumbnail if you don't have a crocodile clip.
+The easiest and safest way to remove the connector from the socket on the board is to use a [2mm crocodile clip](https://github.com/aartech-dev/slot-car-ecom/wiki/The-Crocodile-Clip) with one end bent over at 90º. We should have provided you with one if you bought a WiFi Link from us. It's also helpful to have a slightly long thumbnail if you don't have a crocodile clip.
 
 Open the clip, and carefully clasp the top of the tiny bit of the protruding plug with the bent down portion of the clip and apply a small amount of pressure to the plug. This pressure will press down on a portion of the connector that locates in the socket and will release it. Then carefully pull the plug out.
 

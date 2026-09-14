@@ -4,7 +4,7 @@ The overall process is as follows:
 
 * Make sure your computer or smartphone device is connected to the Internet.
 * Use it to download the both the [boot loader](https://github.com/neoxic/ESCape32/releases/download/rel15/BOOT3_PA2_FE-rev4.bin) and [firmware file](https://github.com/neoxic/ESCape32/releases/download/rel15/AART1-rev15.0.bin) from github. You'll need the ones named: BOOT3_PA2_FE* and AART1-*
-* **Disconnect the motor from the Remora unless you have put a [clamp](https://github.com/adrianblakey/slot-car-ecom/wiki#preventing-wifi-link-failures) across the power supply.** 
+* **Disconnect the motor from the Remora unless you have put a [clamp](https://github.com/aartech-dev/slot-car-ecom/wiki#preventing-wifi-link-failures) across the power supply.** 
 * Connect the WiFi link to the eCom.
 * Apply a small voltage to the eCom (say <5V).
 * Open “WiFi” on your device, and select the ESCape32-WiFi-Link access point (no password).

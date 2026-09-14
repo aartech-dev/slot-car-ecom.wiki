@@ -9,7 +9,7 @@ The firmware is [open source](https://en.wikipedia.org/wiki/Open_source) softwar
 
 If you want to flash the Remora1 or simply update the motor controller (or rather unlikely - the bootloader), you have a couple of different options. You'll need binary versions of the code that are created by compiling the original source code using a specific process to do that.
 
-You can either obtain the binary files from this git repo, which are maintained in the [bin directory](https://github.com/adrianblakey/slot-car-ecom/tree/main/bin). 
+You can either obtain the binary files from this git repo, which are maintained in the [bin directory](https://github.com/aartech-dev/slot-car-ecom/tree/main/bin). 
 
 Or, you can "[git](https://en.wikipedia.org/wiki/Git) clone" the ESCape32 sources, and compile them yourself. To do that you'll need a computer running Linux, macOS or Windows with some additional software installed. There is a bit of complexity to set up the process and it's helpful to already have some software and programming skills to do this. But don't fear, we've explained all that below.
 
@@ -74,7 +74,7 @@ Note: The firmware has NOT been compiled with the "ANALOG" option so that the bo
 
 You may connect a computer to the eCom and use the [command line interface (CLI) on the ESCape32 WiKi.](https://github.com/neoxic/ESCape32/wiki/WiFiLink), however it's much simpler to connect a WiFi Link dongle using the .6mm connector installed on the Remora1 board. Then use a Web browser to make configuration changes. The [WiFi link](https://github.com/neoxic/ESCape32/wiki/WiFiLink) is described on the github WiKi.
 
-You can also obtain a "WiFi Link" board from Arseny and solder a connection to it, or you can buy a very inexpensive (~$5) [ESP32 S2 board from Amazon](https://www.amazon.co.uk/dp/B0CB27MGZK) or Ebay and flash a [supplied image](https://github.com/neoxic/ESCape32-WiFi-Link/releases) onto it. The only significant difference between the two is some additional protection circuitry on the WiFi Link board. To make the ESP32 S2 safe to use at higher voltages we have implemented an adapter board, the [KiCad files](https://github.com/adrianblakey/slot-car-ecom/tree/main/KiCad_ESP32Mini_interface) for which are distributed too, if you want to make your own.
+You can also obtain a "WiFi Link" board from Arseny and solder a connection to it, or you can buy a very inexpensive (~$5) [ESP32 S2 board from Amazon](https://www.amazon.co.uk/dp/B0CB27MGZK) or Ebay and flash a [supplied image](https://github.com/neoxic/ESCape32-WiFi-Link/releases) onto it. The only significant difference between the two is some additional protection circuitry on the WiFi Link board. To make the ESP32 S2 safe to use at higher voltages we have implemented an adapter board, the [KiCad files](https://github.com/aartech-dev/slot-car-ecom/tree/main/KiCad_ESP32Mini_interface) for which are distributed too, if you want to make your own.
 
 # Building the Firmware
 
@@ -242,7 +242,7 @@ To use the PWLINK2 you'll either need a Windows computer on which to run the Pow
 
 Power Writer PWLINK2 that has the capability to flash the Artery F421 MCU as well as several other types of MCU. The ESCape32 WiKi mentions the STLINK device however it's only useful for flashing STM MCU's and we are using the Artery. There is more information on the [ESCape32 WiKi about flashing](https://github.com/neoxic/ESCape32/wiki/Installation)
 
-To connect the PWLINK2 to the board we have some connectors that have very fine spring loaded pins on the ends to touch down on the single wire debug pads on the board (look at the picture in the [test document](https://github.com/adrianblakey/slot-car-ecom/blob/main/docs/Remora1ProductionTests.odt) in the docs directory to find these on the board). They are fiddly to use and I don't yet have a link to where to obtain them. If you find a link to buy them - please file a defect and tell us :-). Obviously a better flashing solution is needed.
+To connect the PWLINK2 to the board we have some connectors that have very fine spring loaded pins on the ends to touch down on the single wire debug pads on the board (look at the picture in the [test document](https://github.com/aartech-dev/slot-car-ecom/blob/main/docs/Remora1ProductionTests.odt) in the docs directory to find these on the board). They are fiddly to use and I don't yet have a link to where to obtain them. If you find a link to buy them - please file a defect and tell us :-). Obviously a better flashing solution is needed.
 
 Power Writer has options to flash a board that has existing software on it. If you are flashing for the first time and do not need to reset the option bytes OpenOCD is a good solution. The official [OpenOCD fork for Artery MCU's is in github.](https://github.com/ArteryTek/openocd) I haven't tried using it yet therefore if you do please file a defect and provide some explicit instructions.
 

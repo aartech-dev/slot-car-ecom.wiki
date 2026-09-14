@@ -5,7 +5,7 @@ You might want to do this for a couple of different reasons, namely:
 1. You want to improve braking - by lowering this value.
 1. You are running a high K<sub>v</sub> motor (>15,000K<sub>v</sub>) - by raising this value.
 
-Use the [WiFi link](https://github.com/adrianblakey/slot-car-ecom/wiki/The-WiFi-Link) to accomplish this task.
+Use the [WiFi link](https://github.com/aartech-dev/slot-car-ecom/wiki/The-WiFi-Link) to accomplish this task.
 
 The "[timing](https://github.com/neoxic/ESCape32/wiki/Settings#timing-16)" parameter setting is set by default to 16. The timing can be set to a value of 1 through 31. Each increment represents about a degree (15˚/16) of advance. This should be suitable for a wide variety of motors.
 

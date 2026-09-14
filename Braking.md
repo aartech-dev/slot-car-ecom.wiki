@@ -26,11 +26,11 @@ The voltage at the Remora should be higher than the hand-controller voltage, so 
 
 During accelerating or running at constant speed the back EMF is lower than the supply voltage, so it plays no part in keeping the Remora alive, it is just used for sensing the motor position to maintain synchronisation. But during braking, back EMF can keep the Remora alive for a while as the MOSFET output bridge acts like a 3-phase rectifier feeding power back to the Remora supply rail. See the two wave forms below. 
 
-![Braking - no motor](https://github.com/adrianblakey/slot-car-ecom/blob/main/images/braking1.png)
+![Braking - no motor](https://github.com/aartech-dev/slot-car-ecom/blob/main/images/braking1.png)
 
 Picture: The Remora internal supply voltage: 2V/division, 200ms/division ***NO motor connected***. Note: The supply drops quickly in 13ms from 12V to about 1V because there is no back EMF.
 
-![Braking - with motor](https://github.com/adrianblakey/slot-car-ecom/blob/main/images/braking2.png)
+![Braking - with motor](https://github.com/aartech-dev/slot-car-ecom/blob/main/images/braking2.png)
 
 Picture: The Remora internal supply voltage: 2V/division, 200ms/division ***WITH unloaded motor connected***. Note: The supply now takes nearly 1 second to drop from 12V to just over 1V. The discontinuity at about 1V is at the point where the Remora stops working. If a braking resistor had been connected, the back EMF would still try to keep Remora alive but the supply rail voltage would drop much more quickly.
 
@@ -60,4 +60,4 @@ The default timing advance of 16 works well for most motors. The effect of incre
 
 It might be worth trying different timing advance settings to find out if it makes any difference to braking. Current is flowing in the opposite direction during braking, therefore braking might be improved by decreasing the timing for better braking performance to the slight detriment of rpm. If this does have a useful effect perhaps the firmware could dynamically adjust the timing by increasing the timing to a specific maximum value on acceleration and constant speed, and retarding the timing on braking - perhaps retarding the timing advance to a negative value.
 
-Here's a plot of how this might work. ![a plot](https://github.com/adrianblakey/slot-car-ecom/blob/main/images/settings-and-drag-brake.png) 
+Here's a plot of how this might work. ![a plot](https://github.com/aartech-dev/slot-car-ecom/blob/main/images/settings-and-drag-brake.png) 

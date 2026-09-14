@@ -10,7 +10,7 @@ https://deepwiki.com/neoxic/ESCape32
 
 ## PWM Frequencies
 
-I just put out a couple of Remora 1 binaries in https://github.com/adrianblakey/slot-car-ecom/tree/main/bin that are built from a fork of the ESCape32 git repo. that’s here: https://github.com/adrianblakey/ESCape32 they permit a higher freq_min and freq_max.
+I just put out a couple of Remora 1 binaries in https://github.com/aartech-dev/slot-car-ecom/tree/main/bin that are built from a fork of the ESCape32 git repo. that’s here: https://github.com/adrianblakey/ESCape32 they permit a higher freq_min and freq_max.
 
 ### Why high-Kv motors benefit from higher PWM frequencies
 
@@ -57,7 +57,7 @@ However, the firmware's *real* ceiling is lower for a different reason:
 
 ### Preventing WiFi Link Failures
 
-We have provided a “clamp” circuit to prevent destroying WiFi links if a motor is attached. The [schematic is in git](https://github.com/adrianblakey/slot-car-ecom/blob/main/docs/PSUclamp.pdf), and we have made a [very small number to sell.](https://aart.dev) There is now a [KiCad design to make one in git.](https://github.com/adrianblakey/slot-car-ecom/tree/main/OVclampKiCad)
+We have provided a “clamp” circuit to prevent destroying WiFi links if a motor is attached. The [schematic is in git](https://github.com/aartech-dev/slot-car-ecom/blob/main/docs/PSUclamp.pdf), and we have made a [very small number to sell.](https://aart.dev) There is now a [KiCad design to make one in git.](https://github.com/aartech-dev/slot-car-ecom/tree/main/OVclampKiCad)
 
 **Do not attempt to update a Remora using the WiFi link if you have a motor attached to the board unless you have a clamp.**
 
@@ -91,7 +91,7 @@ Note: it might be possible to reflash the firmware with the motor attached and n
 
 ### Braking with Power Off
 
-There are [two types of brakes](https://github.com/adrianblakey/slot-car-ecom/wiki/Braking):
+There are [two types of brakes](https://github.com/aartech-dev/slot-car-ecom/wiki/Braking):
 
 1. Controller braking.
 1. Motor braking.
@@ -147,9 +147,9 @@ This board is very similar to the Remora1 we produced. It runs the same firmware
 
 This is where you can find out everything about the Remora1 slot car brushless motor, eCom.
 
-If you are new to this try: [Getting Started](https://github.com/adrianblakey/slot-car-ecom/wiki/Getting-Started)
+If you are new to this try: [Getting Started](https://github.com/aartech-dev/slot-car-ecom/wiki/Getting-Started)
 
-If you want to know [the details ...](https://github.com/adrianblakey/slot-car-ecom/wiki/The-(Devil-is-in)-Details)
+If you want to know [the details ...](https://github.com/aartech-dev/slot-car-ecom/wiki/The-(Devil-is-in)-Details)
 
 The best place to get information is [Discord](https://discord.gg/7V5UPWzVCH).
 

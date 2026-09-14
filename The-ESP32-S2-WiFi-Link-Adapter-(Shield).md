@@ -12,6 +12,6 @@ Size of the board is 29.4mm wide so female headers match ESP32 S2 hole positions
 
 If you choose to connect the ESP32 S2 and the Remora1 together directly just using a cable then you **MUST** ensure you do not apply more than 3.3V to the Remora1 - hence the need for the adapter.
 
-If you want to make your own adapter the KiCad design for these boards is located here [https://github.com/adrianblakey/slot-car-ecom/tree/main/KiCad_ESP32Mini_interface](https://github.com/adrianblakey/slot-car-ecom/tree/main/KiCad_ESP32Mini_interface)
+If you want to make your own adapter the KiCad design for these boards is located here [https://github.com/aartech-dev/slot-car-ecom/tree/main/KiCad_ESP32Mini_interface](https://github.com/aartech-dev/slot-car-ecom/tree/main/KiCad_ESP32Mini_interface)
 
 Send these off to JLCPCB to get parts made - we made 20 for about $75.

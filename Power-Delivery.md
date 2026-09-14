@@ -8,7 +8,7 @@ The default value for duty_min is 1% - probably not what you want. So you might 
 
 Do this using the WiFi link.
 
-In its default setting the power is scaled up from the duty_min value to the duty_max value starting at the ANALOG_MIN voltage to the ANALOG_MAX voltage. You can find these voltages from the [firmware you are running](https://github.com/adrianblakey/slot-car-ecom/wiki/Understanding-the-Firmware). As the voltage increases - so does the duty cycle. This scaling is quadratic, not linear. So you'll experience. greater increase in power the more power is applied.
+In its default setting the power is scaled up from the duty_min value to the duty_max value starting at the ANALOG_MIN voltage to the ANALOG_MAX voltage. You can find these voltages from the [firmware you are running](https://github.com/aartech-dev/slot-car-ecom/wiki/Understanding-the-Firmware). As the voltage increases - so does the duty cycle. This scaling is quadratic, not linear. So you'll experience. greater increase in power the more power is applied.
 
 So how does this feel on the track?..
 A lower duty_min value will give you less speed increase per band in the lower range of your controller but you will notice a quick increase in speed at the higher controller bands. This can be used to have more control on the slower parts of the track.

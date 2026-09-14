@@ -6,7 +6,7 @@ I am very slow answering email - be patient.
 
 FaceBook - [do not make me angry :-)](https://www.amazon.co.uk/Age-Surveillance-Capitalism-Future-Frontier/dp/B07MJH8N3R?ref_=ast_author_mpb)
 
-Post an issue on [git.](https://github.com/adrianblakey/slot-car-ecom/issues)
+Post an issue on [git.](https://github.com/aartech-dev/slot-car-ecom/issues)
 
 If you are having issue with the board or firmware - ***WE WANT TO KNOW ABOUT IT.***
 

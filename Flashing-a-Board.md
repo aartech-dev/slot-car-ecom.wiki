@@ -9,7 +9,7 @@ To flash a board you need:
    - Pogo pin connectors to connect the dongle to the board, and some connector leads with crocodile clips on the ends.
    - Computer software to flash the board using the dongle - for Windows we use [Power Writer](https://www.powerwriter.com/index/index/products.html?p=5&c=description) or [the OpenOCD fork for Artery MCU's](https://github.com/ArteryTek/openocd)
    - Locally saved copies of the [bootloader](https://github.com/neoxic/ESCape32/releases/download/rel11/BOOT3_PA2_AF-rev2.bin) and [Remora firmware](https://github.com/neoxic/ESCape32/releases/download/rel11/AART1-rev11.bin) bin files that are obtained from the [ESCape32 release repo](https://github.com/neoxic/ESCape32/releases/tag/rel11).   
-   - A locally saved copy of the [PowerWriter pkg file that's in git](https://github.com/adrianblakey/slot-car-ecom/blob/main/powerwriter/at32f421x8.pkg).
+   - A locally saved copy of the [PowerWriter pkg file that's in git](https://github.com/aartech-dev/slot-car-ecom/blob/main/powerwriter/at32f421x8.pkg).
    - A bench power supply capable of delivering ~4VDC and about 2amps.
 
 To use the PWLINK2 USB dongle you'll either need a Windows computer on which to run the PowerWriter software, or a Linux/macOS machine to run the OpenOCD software.
@@ -18,7 +18,7 @@ The PowerWriter software and the PWLINK2 dongle have the capability to flash the
  
 You could also try the [Artery AT-LINK device](https://www.arterychip.com/en/news/220808_eng.jsp) and their UM_ICP_Programmer. There's more info in the [F421 getting started document.](https://www.arterychip.com/download/APNOTE/AN0024_AT32F421_Get_started_guide_EN_V2.0.4.pdf) [The AT-LINK is available here](https://www.lcsc.com/product-detail/Raspberry-Pi_ARTERY-AT-Link_C3294500.html). If you use this, please tell us how it went.
 
-We have tried some different solutions to connect the PWLINK2 to the board. All of them employ very fine spring loaded "pogo" pins which touch down on the single wire debug pads on the board. These are the pads marked 'I' and 'C' on the top side of the board. To locate them look at the picture in the [test document](https://github.com/adrianblakey/slot-car-ecom/blob/main/docs/Remora1ProductionTests.odt) in the docs directory, or open up KiCad and use the PCB editor to find them.
+We have tried some different solutions to connect the PWLINK2 to the board. All of them employ very fine spring loaded "pogo" pins which touch down on the single wire debug pads on the board. These are the pads marked 'I' and 'C' on the top side of the board. To locate them look at the picture in the [test document](https://github.com/aartech-dev/slot-car-ecom/blob/main/docs/Remora1ProductionTests.odt) in the docs directory, or open up KiCad and use the PCB editor to find them.
 
 Pogo pins are expensive (over priced?) especially the good quality ones. The following are good quality ones. They are available in packs of five and you'll need about 11 pins and springs in total if you want to connect to all the pads and the power pads.
 
@@ -37,8 +37,8 @@ We improved the above flashing solution using a 3D-printed jig to support the po
 
 Our latest solution is a couple of pcb's - one for the top another for the bottom, that have pin locations corresponding to the pin locations on the board. These are checked in to git. Our plan is to put these in a clamp. These designs can be sent to JLCPCB and made at very low cost. The gerbers for them are here:
 
-    https://github.com/adrianblakey/slot-car-ecom/blob/main/PogoPower_KiCad8/production/PogoPower_KiCad8.zip   
-    https://github.com/adrianblakey/slot-car-ecom/blob/main/PogoSignal_KiCad8/production/PogoSignal_KiCad8.zip  
+    https://github.com/aartech-dev/slot-car-ecom/blob/main/PogoPower_KiCad8/production/PogoPower_KiCad8.zip   
+    https://github.com/aartech-dev/slot-car-ecom/blob/main/PogoSignal_KiCad8/production/PogoSignal_KiCad8.zip  
 
 We are planning on improving the board layout to make flashing simpler. :-)
 
@@ -80,11 +80,11 @@ Here's the process we used:
   - Load up the binaries into PowerWriter.  
   - Select the Program Memory tab  
   - Click on + Add firmware  
-  - Locate the bootstrap binary BOOT3_PA2_XF-rev2.bin on your computer that you should have [previously downloaded from github](https://github.com/adrianblakey/slot-car-ecom/blob/main/bin/BOOT3_PA2_XF-rev2.bin)  
+  - Locate the bootstrap binary BOOT3_PA2_XF-rev2.bin on your computer that you should have [previously downloaded from github](https://github.com/aartech-dev/slot-car-ecom/blob/main/bin/BOOT3_PA2_XF-rev2.bin)  
   - Accept the default memory location 08000000  
   - Click OK  
   - Again - click on + Add firmware  
-  - Locate the motor commutator binary - REMORA_rev11.bin - that you have previously [downloaded from github](https://github.com/adrianblakey/slot-car-ecom/blob/main/bin/REMORA-rev11.bin).
+  - Locate the motor commutator binary - REMORA_rev11.bin - that you have previously [downloaded from github](https://github.com/aartech-dev/slot-car-ecom/blob/main/bin/REMORA-rev11.bin).
   - Give it the location 08001000 - there is a bug in PowerWriter that truncates a zero from the end of the address, just add it.  
   - Hit the checkmark Apply button  
   - You are now ready to flash  
@@ -115,4 +115,4 @@ The most common mistake is not attaching the GND connections on the PWLINK2 to t
 
 The pads are very small and the pogo pins delicate and imprecise. It's sometimes hard to get a good electrical connection. Try delicately "scratching" the tip of the pogo pin on the pad.
 
-If you suspect bad hardware (which we have found to be extremely rare if you've used JLCPCB) run the hardware tests that are specified in the [testing document](https://github.com/adrianblakey/slot-car-ecom/blob/main/docs/Remora1ProductionTests.odt).
+If you suspect bad hardware (which we have found to be extremely rare if you've used JLCPCB) run the hardware tests that are specified in the [testing document](https://github.com/aartech-dev/slot-car-ecom/blob/main/docs/Remora1ProductionTests.odt).
