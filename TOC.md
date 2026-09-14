@@ -1,6 +1,8 @@
 
 [Getting Started ](https://github.com/adrianblakey/slot-car-ecom/wiki/Getting-Started)
 
+[Tuning Guide: What Do You Want to Achieve?](https://github.com/aartech-dev/slot-car-ecom/wiki/Tuning-Guide-What-Do-You-Want-To-Achieve)
+
 [Home](https://github.com/adrianblakey/slot-car-ecom/wiki)
 
 [Changing the motor direction](https://github.com/adrianblakey/slot-car-ecom/wiki/Changing-The-Motor-Direction)

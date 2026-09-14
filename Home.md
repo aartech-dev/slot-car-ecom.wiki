@@ -1,5 +1,9 @@
 # The Remora1 eCom
 
+## 🏁 Want to Tune Your Remora 1?
+
+New here, or just want to know what to change to get a specific result (quicker off the line, better braking, more top speed, a motor that won't stutter)? Start with the **[Tuning Guide: What Do You Want to Achieve?](https://github.com/aartech-dev/slot-car-ecom/wiki/Tuning-Guide-What-Do-You-Want-To-Achieve)** — no electronics knowledge required.
+
 ## Insight into ESCape32
 
 https://deepwiki.com/neoxic/ESCape32
